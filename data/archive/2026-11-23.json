@@ -144,7 +144,8 @@
 "2026-11-25",
 "2026-11-26",
 "2026-11-27",
-"2026-11-28"
+"2026-11-28",
+"2026-11-29"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -383,6 +384,12 @@
 "score": 4,
 "reason": "涉及问诊 AI 安全事件的报道，仅标题、无具体信息",
 "processing": "model-enriched",
-"day": "2026-11-23"
+"day": "2026-11-23",
+"also": [
+{
+"source": "维科号",
+"link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1fajFKLTBfNTdNQTFUb2JWcWFuckxHb2ZwMFFRSjI3T2JRTVY1YVZZaTRWUkMtU3FZeFVmZjliRUQwc2pRZVdfWFdZVTBmaTg?oc=5"
+}
+]
 }
 ]
