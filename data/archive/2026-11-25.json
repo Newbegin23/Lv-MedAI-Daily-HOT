@@ -436,9 +436,10 @@
 "2026-11-27",
 "2026-11-28",
 "2026-11-29",
-"2026-11-30"
+"2026-11-30",
+"2026-12-01"
 ],
-"abstract_err": "springer: empty; page: no abstract in meta (220019 bytes; title: Publisher Correction: Generational gains in cognitive capaci; text: Publisher Correction: Generational gains in cognitive capacity and dementia incidence rates in Weste); europepmc: The read operation timed out; openalex: empty"
+"abstract_err": "springer: empty; page: no abstract in meta (220925 bytes; title: Publisher Correction: Generational gains in cognitive capaci; text: Publisher Correction: Generational gains in cognitive capacity and dementia incidence rates in Weste); europepmc: empty; openalex: empty"
 },
 {
 "title": "AI Medical Devices Advance Diagnostic Accuracy and Personalized Patient Care in Review",
