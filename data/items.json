@@ -1,5 +1,392 @@
 [
  {
+  "title": "An interpretable multimodal neuroimaging framework for Alzheimer's disease diagnosis with evidence-grounded personalized clinical reporting: a multi-cohort validation study.",
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43138099/",
+  "date": "2026-12-04T00:00:00+00:00",
+  "badge": "DOI 10.1109/TMI.2026.3760491",
+  "source": "PubMed · IEEE transactions on medical imaging",
+  "source_group": "PubMed · 重点期刊",
+  "home": "",
+  "evidence_hint": "同行评审",
+  "thin_src": false,
+  "thin": false,
+  "pop": null,
+  "id": "33e07ef10d4f",
+  "keep": true,
+  "zh_title": "可解释多模态神经影像用于阿尔茨海默病诊断",
+  "summary": "原型引导框架融合多模态MRI与临床变量，在三个独立队列中实现分类与个体化报告生成。",
+  "key_points": [
+   "纳入超2000名受试者、跨亚欧三队列",
+   "原型网络输出分类与连续严重度评分",
+   "检索文献生成有证据支撑的个体化报告"
+  ],
+  "section": "影像与病理",
+  "type": "论文",
+  "tags": [
+   "医学影像",
+   "多模态",
+   "可解释性"
+  ],
+  "evidence": "同行评审",
+  "score": 7,
+  "reason": "同行评审，三独立队列跨人群外部验证、样本超两千，属重要档",
+  "processing": "model-enriched",
+  "abstract": "[IEEE transactions on medical imaging] Artificial intelligence (AI) shows promise for neuroimaging-based diagnosis of Alzheimer's disease (AD) and mild cognitive impairment, yet clinical translation is hindered by limited interpretability. We develop a prototype-guided framework integrating multimodal magnetic resonance imaging features with clinical variables from over 2,000 participants across three independent cohorts spanning Asian and Western populations. A deep prototype-based network learns class-specific representations, enabling categorical diagnosis and a continuous disease severity score. Learned prototypes serve as semantic anchors between latent representations and neurobiological patterns, guiding literature retrieval for individualized report generation. Using prototype-derived explanations as semantic anchors, this module retrieves evidence from over 27,000 AD-related publications to generate patient-specific clinical reports with traceable citations. The framework demonstrates diagnostic performance consistent with robust cross-center generalization, avoiding the inflated performance estimates commonly reported in prior neuroimaging AI studies. Generated reports are rated highly by neurologists, and ablation analysis confirms prototype-derived features are necessary for individualized reporting. By bridging the gap between black-box prediction and evidence-based reasoning, this framework provides a practical pathway for integrating neuroimaging AI into routine clinical workflows.",
+  "zh_abstract": "[IEEE transactions on medical imaging] 人工智能（AI）在基于神经影像的阿尔茨海默病（AD）和轻度认知障碍诊断中显示出前景，但可解释性有限阻碍了临床转化。我们开发了一个原型引导框架，整合了来自亚洲和西方人群三个独立队列、超过2,000名参与者的多模态磁共振成像（MRI）特征与临床变量。基于原型的深度网络学习类别特异性表征，支持分类诊断和连续的疾病严重程度评分。学习到的原型作为潜在表征与神经生物学模式之间的语义锚点，指导文献检索以生成个体化报告。该模块以原型衍生的解释作为语义锚点，从超过27,000篇AD相关出版物中检索证据，生成具有可追溯引用的患者特异性临床报告。该框架展现出与稳健的跨中心泛化相一致的诊断性能，避免了既往神经影像AI研究中常见的性能高估。生成的报告获得神经科医师高度评价，消融分析证实原型衍生特征对于个体化报告是必要的。通过弥合黑箱预测与循证推理之间的差距，该框架为将神经影像AI整合到常规临床工作流程提供了实用路径。",
+  "day": "2026-12-05"
+ },
+ {
+  "title": "Uncovering the hidden language of ECG and PPG for disease prediction",
+  "link": "https://www.nature.com/articles/s41746-026-03571-9",
+  "date": "2026-12-04T00:00:00+00:00",
+  "source": "npj Digital Medicine",
+  "source_group": "npj Digital Medicine",
+  "home": "",
+  "evidence_hint": "同行评审",
+  "thin_src": false,
+  "thin": false,
+  "badge": "DOI 10.1038/s41746-026-03571-9",
+  "pop": null,
+  "id": "0cd9dfaca2b9",
+  "keep": true,
+  "zh_title": "ECG与PPG波形中的深度学习与疾病预测",
+  "summary": "评述深度学习从心电与光电容积波形中挖掘多系统疾病预测信息，并强调基准与临床获益证据。",
+  "key_points": [
+   "波形AI已显现超越人眼的诊断潜力",
+   "落地需稳健基准与不确定性建模",
+   "临床获益证据决定其能否成为生物标志物"
+  ],
+  "section": "临床预测与决策",
+  "type": "观点",
+  "tags": [
+   "生理信号",
+   "临床预测"
+  ],
+  "evidence": "同行评审",
+  "score": 5,
+  "reason": "生理信号AI述评，观点有价值但无新数据，属值得一看档",
+  "processing": "model-enriched",
+  "abstract": "Electrocardiography (ECG) and photoplethysmography (PPG) have been in use since the early 20th century, but recent advances in deep learning have revealed hidden insights in their waveforms, enabling diagnostics that exceed human abilities and multi-system disease prediction. Yet translating these signals into better care requires more than model accuracy. Robust benchmarking, uncertainty-aware predictions and evidence of clinical benefit will determine whether AI-enabled waveforms become useful biomarkers or remain promising algorithms.",
+  "zh_abstract": "心电图（ECG）和光电容积脉搏波描记法（PPG）自20世纪初以来一直被使用，但深度学习的最新进展揭示了其波形中的隐藏信息，使诊断能够超越人类能力并实现多系统疾病预测。然而，将这些信号转化为更好的照护需要的不仅仅是模型准确性。稳健的基准评估、不确定性感知预测和临床获益证据将决定AI赋能的波形是成为有用的生物标志物，还是仍停留在有前景的算法阶段。",
+  "day": "2026-12-05"
+ },
+ {
+  "title": "Artificial intelligence and machine learning models for COPD exacerbation prediction: a systematic literature review and gap analysis.",
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43126512/",
+  "date": "2026-12-02T00:00:00+00:00",
+  "badge": "DOI 10.1183/16000617.0207-2026",
+  "source": "PubMed · European respiratory review : an official journal of the European Respiratory Society",
+  "source_group": "PubMed",
+  "home": "",
+  "evidence_hint": "同行评审",
+  "thin_src": false,
+  "thin": false,
+  "pop": null,
+  "id": "b3184d816867",
+  "keep": true,
+  "zh_title": "COPD急性加重预测AI模型的系统综述与差距分析",
+  "summary": "系统综述AI/ML预测COPD急性加重的模型，提出临床导向分类框架并指出实施差距。",
+  "key_points": [
+   "按PRISMA 2020开展系统文献综述",
+   "提出面向临床的模型分类框架",
+   "识别临床适用与落地环节的缺口"
+  ],
+  "section": "临床预测与决策",
+  "type": "论文",
+  "tags": [
+   "临床预测",
+   "临床落地"
+  ],
+  "evidence": "同行评审",
+  "score": 6,
+  "reason": "系统综述并提出分类框架，但无新模型或结局数据，属综述上限档",
+  "processing": "model-enriched",
+  "abstract": "[European respiratory review : an official journal of the European Respiratory Society] Acute exacerbation of COPD (AECOPD) is associated with accelerated disease progression and substantial morbidity, mortality and healthcare burden. Artificial intelligence and machine learning (AI/ML) models have increasingly been developed to predict AECOPD using diverse clinical and digital data sources; however, challenges regarding their clinical applicability and implementation remain. This review aimed to synthesise AI/ML-based AECOPD prediction models, propose a clinically oriented classification framework and identify implementation gaps. A systematic literature review was conducted in MEDLINE and Embase according to Preferred Reporting Items for Systematic Reviews and Meta-Analyses 2020 and Synthesis Without Meta-analysis guidance. Primary studies involving patients with COPD were included if they developed and/or validated AI/ML models for predicting AECOPD using data from clinical trial, real-world or mixed datasets and were published as full-text articles in English. Studies published through February 2026 were included. Extracted data covered prediction horizons, exacerbation definitions, predictors, validation strategies, AI/ML approaches and performance metrics. Models were categorised into care escalation-supporting and patient management-supporting groups through clinical expert consensus. Reporting quality was assessed using the TRIPOD+AI guideline. The review was registered with PROSPERO (CRD420251061633). 52 studies comprising 237 AI/ML models were included. Models were distributed relatively evenly between care escalation-supporting (50.2%) and patient management-supporting (49.8%) approaches. Care escalation-supporting models primarily focused on short-term prediction and dynamic physiological predictors, whereas patient management-supporting models more commonly incorporated broader clinical and healthcare utilisation data. Considerable heterogeneity was observed across exacerbation definitions, predictors, algorithms and validation strategies. External validation (eight studies, 31 models) and prospective clinical validation (six studies, 38 models) remained uncommon, and no model underwent both. AI/ML-based AECOPD prediction models differ substantially in clinical focus, prediction horizons and methodological approaches. The proposed framework may support a clinically contextualised interpretation of existing AI/ML models, while the identified gaps may help guide future development and implementation efforts in COPD care.",
+  "zh_abstract": "[European respiratory review : an official journal of the European Respiratory Society] 慢性阻塞性肺疾病急性加重（AECOPD）与疾病进展加速以及显著的发病率、死亡率和医疗负担相关。人工智能和机器学习（AI/ML）模型越来越多地被开发用于利用多样的临床和数字数据源预测AECOPD；然而，其临床适用性和实施方面仍存在挑战。本综述旨在综合基于AI/ML的AECOPD预测模型，提出一个面向临床的分类框架，并识别实施差距。按照系统评价和荟萃分析首选报告项目2020（Preferred Reporting Items for Systematic Reviews and Meta-Analyses 2020）以及无荟萃分析综合（Synthesis Without Meta-analysis）指南，在MEDLINE和Embase中进行了系统性文献综述。纳入涉及COPD患者、使用临床试验、真实世界或混合数据集开发 and/or 验证AI/ML模型预测AECOPD、并以英文全文文章发表的原始研究。纳入截至2026年2月发表的研究。提取的数据涵盖预测时间范围、加重定义、预测因子、验证策略、AI/ML方法和性能指标。通过临床专家共识，将模型分为支持照护升级和支持患者管理两组。使用TRIPOD+AI指南评估报告质量。本综述已在PROSPERO注册（CRD420251061633）。共纳入52项研究，包含237个AI/ML模型。模型在支持照护升级（50.2%）和支持患者管理（49.8%）方法之间分布相对均衡。支持照护升级的模型主要关注短期预测和动态生理预测因子，而支持患者管理的模型更常纳入更广泛的临床和医疗利用数据。在加重定义、预测因子、算法和验证策略方面观察到相当大的异质性。外部验证（8项研究，31个模型）和前瞻性临床验证（6项研究，38个模型）仍不常见，且没有任何模型同时接受两者。基于AI/ML的AECOPD预测模型在临床关注点、预测时间范围和方法学方法上存在显著差异。所提出的框架可能有助于对现有AI/ML模型进行结合临床背景的解读，而所识别的差距可能有助于指导COPD照护中未来的开发和实施工作。",
+  "day": "2026-12-05"
+ },
+ {
+  "title": "google/medgemma-2-26B-A4B-it",
+  "link": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
+  "date": "2026-12-01T10:30:53.000Z",
+  "pop": "♥ 284",
+  "source": "Hugging Face",
+  "source_group": "Hugging Face",
+  "home": "",
+  "evidence_hint": "",
+  "thin_src": false,
+  "thin": false,
+  "badge": "",
+  "id": "32db6589726b",
+  "also": [
+   {
+    "source": "Hugging Face",
+    "link": "https://huggingface.co/google/medgemma-2-E4B-it"
+   }
+  ],
+  "keep": true,
+  "zh_title": "谷歌发布MedGemma-2-26B-A4B-it医学多模态模型",
+  "summary": "谷歌在Hugging Face发布MedGemma-2-26B-A4B-it医学图文对话模型，条目仅提供模型标签，未含评测或验证信息。",
+  "key_points": [
+   "模型支持图像-文本输入的多模态对话",
+   "以transformers、safetensors格式发布权重",
+   "条目未提供性能、数据或临床验证细节"
+  ],
+  "section": "大模型与智能体",
+  "type": "模型",
+  "tags": [
+   "医学大模型",
+   "多模态"
+  ],
+  "evidence": "新闻",
+  "score": 6,
+  "reason": "头部机构开源医学多模态模型，但条目仅有标签无评测，属值得一档",
+  "processing": "model-enriched",
+  "abstract": "Hugging Face model; tags: transformers, safetensors, gemma4, image-text-to-text, conversational, arxiv:2604.05081, arxiv:2405.03162, arxiv:2601.13918, arxiv:2308.16458, arxiv:2410.21591, arxiv:2605.20176, arxiv:2506.04405, arxiv:2505.11733, arxiv:2412.19260, arxiv:2203.14371",
+  "zh_abstract": "Hugging Face 模型；标签：transformers、safetensors、gemma4、image-text-to-text、conversational、arxiv:2604.05081、arxiv:2405.03162、arxiv:2601.13918、arxiv:2308.16458、arxiv:2410.21591、arxiv:2605.20176、arxiv:2506.04405、arxiv:2505.11733、arxiv:2412.19260、arxiv:2203.14371",
+  "day": "2026-12-05"
+ },
+ {
+  "title": "Whose Voice Is the History? Ambient AI Scribes and the Framing of Emergency Department Histories",
+  "link": "https://www.medrxiv.org/content/10.64898/2026.11.30.26369324v1?rss=1",
+  "date": "2026-12-02T00:00:00+00:00",
+  "source": "medRxiv",
+  "source_group": "medRxiv",
+  "home": "",
+  "evidence_hint": "预印本",
+  "thin_src": false,
+  "thin": false,
+  "badge": "DOI 10.64898/2026.11.30.26369324",
+  "pop": null,
+  "id": "9f89c242b336",
+  "keep": true,
+  "zh_title": "环境AI书记员如何塑造急诊病史措辞",
+  "summary": "斯坦福回顾性研究逾10万份急诊病史，发现AI参与时更常把阴性发现写成患者自述，并在Mayo Clinic外部检验。",
+  "key_points": [
+   "107,742份病史中10,120份有AI参与",
+   "AI参与时阴性发现更常写为「患者自述无」",
+   "比对1,033次就诊的AI草稿、签名记录与转录并外部验证"
+  ],
+  "section": "大模型与智能体",
+  "type": "论文",
+  "tags": [
+   "临床NLP",
+   "电子病历",
+   "临床落地"
+  ],
+  "evidence": "预印本",
+  "score": 7,
+  "reason": "大样本回顾性加独立机构外部验证，涉及文书与监督流程，属重要档",
+  "processing": "model-enriched",
+  "abstract": "Background: Ambient artificial intelligence (AI) scribes are widely deployed, but their effect on the wording of the clinical record, and on clinicians' oversight of it, is unknown. Methods: We conducted a retrospective study of histories of present illness at a tertiary academic emergency department at Stanford. Phrases distinguishing histories with and without ambient AI contribution were identified in notes from February through August 2025 and tested in notes from September 2025 through September 2026 with clinician fixed-effects models. We also compared raw AI drafts, signed notes and visit transcripts in 1,033 encounters. The four primary outcomes were then tested at Mayo Clinic, which uses other ambient AI scribes. Results: Of 107,742 histories by 122 clinicians, 10,120 had AI contribution. These more often framed negative findings as the patient's report (\"reports no\"; 63.4% vs 2.2%; adjusted difference, 62.4 percentage points; 95% CI, 57.3 to 67.5) and less often used \"denies\" (15.5% vs 48.9%; -36.7; 95% CI, -40.1 to -33.1). Experience and attribution wording increased (59.5 and 12.5 points), as did plain negation; explicit doubt markers were rare. None of the visit transcripts contained the \"reports no\" phrasing found in 738 AI drafts, yet about 90% of signed notes retained it. At Mayo Clinic (150 physicians; 176,946 histories), experience and attribution wording also increased (50.0 and 7.7 points), but \"denies\" decreased less (-10.2 points), giving way mainly to plain negation (14.0 points) rather than \"reports no\" framing (6.0 points). Conclusions: Ambient AI contribution was associated with differences in how emergency department histories attributed the patient's account: \"denies\" was largely replaced by plain negation and by \"reports no\" and experience framing, a convention of the model rather than the clinician, and clinicians kept that framing. With other scribes at Mayo Clinic, experience and attribution framing also appeared, but \"reports no\" did not.",
+  "zh_abstract": "【背景】环境式人工智能（AI）记录助手已被广泛部署，但其对临床记录措辞以及临床医生对记录监督的影响尚不清楚。【方法】我们在斯坦福一家三级学术型急诊科开展了一项现病史回顾性研究。我们从 2025 年 2 月至 8 月的病历中识别出区分有无环境式 AI 参与的现病史短语，并在 2025 年 9 月至 2026 年 9 月的病历中使用临床医生固定效应模型进行检验。我们还比较了 1,033 次就诊中的原始 AI 草稿、已签署病历和就诊转录文本。随后在 Mayo Clinic 检验了四项主要结局，该机构使用其他环境式 AI 记录助手。【结果】在 122 名临床医生撰写的 107,742 份现病史中，10,120 份有 AI 参与。这些现病史更常将阴性发现表述为患者报告（“reports no”；63.4% 对 2.2%；校正差异为 62.4 个百分点；95% CI，57.3 至 67.5），较少使用“denies”（15.5% 对 48.9%；-36.7；95% CI，-40.1 至 -33.1）。体验与归因表述增加（59.5 和 12.5 个百分点），单纯否定也增加；明确怀疑标记罕见。就诊转录文本中没有任何一份包含 738 份 AI 草稿中出现的“reports no”表述，但约 90% 的已签署病历保留了该表述。在 Mayo Clinic（150 名医生；176,946 份现病史），体验与归因表述也增加（50.0 和 7.7 个百分点），但“denies”下降较少（-10.2 个百分点），主要让位于单纯否定（14.0 个百分点），而非“reports no”框架（6.0 个百分点）。【结论】环境式 AI 参与与急诊科现病史如何归因患者陈述的差异相关：“denies”在很大程度上被单纯否定以及“reports no”和体验框架所取代，这是模型的惯例而非临床医生的惯例，而临床医生保留了该框架。在 Mayo Clinic 使用其他记录助手时，体验与归因框架也出现了，但“reports no”没有出现。",
+  "day": "2026-12-05"
+ },
+ {
+  "title": "ProALIGN-Net: Enhancing prostate tumor delineation via anatomically constrained joint alignment and cross-modal adaptive frequency fusion",
+  "link": "https://www.sciencedirect.com/science/article/pii/S1361841526004834?dgcid=rss_sd_all",
+  "date": "2026-12-05T04:35:31.105917+00:00",
+  "source": "Medical Image Analysis",
+  "source_group": "Medical Image Analysis",
+  "home": "",
+  "evidence_hint": "同行评审",
+  "thin_src": false,
+  "thin": false,
+  "badge": "",
+  "pop": null,
+  "id": "04e8745c5d77",
+  "_abs_err": "page: HTTP Error 403: Forbidden",
+  "keep": true,
+  "zh_title": "ProALIGN-Net：解剖约束联合对齐的前列腺肿瘤勾画",
+  "summary": "提出结合解剖约束联合对齐与跨模态自适应频率融合的前列腺肿瘤勾画方法，刊于医学图像分析。",
+  "key_points": [
+   "面向前列腺肿瘤的靶区勾画方法",
+   "采用解剖约束联合对齐策略",
+   "引入跨模态自适应频率融合"
+  ],
+  "section": "影像与病理",
+  "type": "论文",
+  "tags": [
+   "医学影像",
+   "肿瘤"
+  ],
+  "evidence": "同行评审",
+  "score": 4,
+  "reason": "仅标题与期刊信息，无验证设计与性能细节，属增量档",
+  "processing": "model-enriched",
+  "day": "2026-12-05",
+  "abstract_days": [
+   "2026-12-05"
+  ],
+  "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
+ },
+ {
+  "title": "SleepVLM: A Rule-Grounded Vision-Language Model for Auditable Sleep Staging",
+  "link": "https://huggingface.co/papers/2603.26738",
+  "date": "2026-12-02T00:00:00.000Z",
+  "pop": "▲ 1 upvotes",
+  "badge": "arXiv 2603.26738",
+  "source": "Hugging Face Daily Papers",
+  "source_group": "Hugging Face Daily Papers",
+  "home": "",
+  "evidence_hint": "预印本",
+  "thin_src": false,
+  "thin": false,
+  "id": "1435e40ceeaa",
+  "keep": true,
+  "zh_title": "SleepVLM：规则锚定的可审计睡眠分期视觉语言模型",
+  "summary": "将多导睡眠波形渲染为图像做视觉推理，输出分期结果及对应判读规则与可审计理由。",
+  "key_points": [
+   "以波形图像为输入的视觉语言模型",
+   "两阶段训练：波形预训练加规则微调",
+   "每帧输出分期、AASM规则与可审计依据"
+  ],
+  "section": "大模型与智能体",
+  "type": "模型",
+  "tags": [
+   "生理信号",
+   "多模态",
+   "可解释性"
+  ],
+  "evidence": "预印本",
+  "score": 5,
+  "reason": "预印本，方法有新意但证据有限，未经同行评审，属值得一看档",
+  "processing": "model-enriched",
+  "abstract": "Sleep staging is essential for sleep assessment and disorder diagnosis. In recent years, automatic sleep staging systems have achieved accuracy approaching that of human experts, but the black-box nature of their predictions hinders clinical trust and adoption. Existing interpretability methods offer partial insight into model behavior, but their outputs still require expert reinterpretation and do not provide a direct basis for auditing individual predictions. We present SleepVLM, a vision-language model that casts sleep staging as visual reasoning over rendered polysomnography waveform images. For each epoch, SleepVLM outputs a stage together with the applicable American Academy of Sleep Medicine rules and an auditable rationale. The model is trained using a two-stage framework: waveform-perceptual pre-training followed by rule-grounded supervised fine-tuning over a mixture of fine-grained and coarse annotations. Experiments on four test sets show that SleepVLM achieves classification performance comparable to state-of-the-art methods. An automated rule audit shows that the rationales affirm the stage-defining criteria, and two trained sleep technologists gave them mostly good or excellent ratings. Attention and occlusion analyses show that the model relies mainly on the channels and epochs that the rules indicate. By coupling comparable performance with transparent, rule-grounded rationales, SleepVLM may improve the auditability of automated sleep staging in clinical workflows. To facilitate further research, we construct and release MASS-EX, an expert-annotated dataset for rule-grounded sleep staging with rule annotations and, for a subset of epochs, rationales. The code, model weights, and dataset are publicly available at https://github.com/Deng-GuiFeng/SleepVLM.",
+  "zh_abstract": "睡眠分期对于睡眠评估和睡眠障碍诊断至关重要。近年来，自动睡眠分期系统已达到接近人类专家的准确率，但其预测的黑箱性质阻碍了临床信任与采纳。现有的可解释性方法能部分揭示模型行为，但其输出仍需专家重新解读，且不能为审计单个预测提供直接依据。我们提出 SleepVLM，一种视觉-语言模型，将睡眠分期转化为对渲染后的多导睡眠图（polysomnography, PSG）波形图像的视觉推理。对于每个 epoch，SleepVLM 输出一个分期，同时输出适用的美国睡眠医学会（American Academy of Sleep Medicine, AASM）规则和可审计的推理依据。该模型采用两阶段框架训练：先进行波形感知预训练，然后在细粒度与粗粒度标注的混合数据上进行以规则为依据的监督微调。在四个测试集上的实验表明，SleepVLM 的分类性能与最先进方法相当。一项自动化规则审计显示，这些推理依据确证了定义分期的标准，两名受过训练的睡眠技师对其大多给出良好或优秀评级。注意力和遮挡分析显示，模型主要依赖规则所指示的通道和 epoch。通过将可比性能与透明、以规则为依据的推理依据相结合，SleepVLM 可能改善临床工作流程中自动睡眠分期的可审计性。为促进进一步研究，我们构建并发布了 MASS-EX，这是一个专家标注数据集，用于以规则为依据的睡眠分期，包含规则标注，并为一个 epoch 子集提供推理依据。代码、模型权重和数据集已在 https://github.com/Deng-GuiFeng/SleepVLM 公开。",
+  "day": "2026-12-05"
+ },
+ {
+  "title": "特朗普政府公布医疗人工智能付费路线图",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOT2p0QlRPOTBqUXItVjkzLTZwUV9YZXlIQkNPMG0yWElQdktmb0huc29xZkhKYWxUSmp5aG0zVFhXSi1MYzhDMkFDNVlfRDlQRVhBc2cxajFQWm1jQkx2Vm5RVERnREpna2VTbEVQWGE2dnR4RTBkdmp0WEpoa0poQ0tFV1Q2UDNBcXoyWUZrX0p5d0VCbTNTZGlJYXI1TVg1cHY3ZTg5R1MtQQ?oc=5",
+  "date": "2026-12-02T04:38:00+00:00",
+  "source": "Mezha.net",
+  "source_group": "Google News · 中文医疗AI融资",
+  "home": "https://mezha.net",
+  "evidence_hint": "",
+  "thin_src": true,
+  "thin": true,
+  "badge": "",
+  "pop": null,
+  "id": "714a4c0f5e52",
+  "keep": true,
+  "zh_title": "特朗普政府公布医疗AI付费路线图",
+  "summary": "特朗普政府公布面向医疗人工智能的付费路线图。",
+  "key_points": [],
+  "section": "落地与监管",
+  "type": "监管",
+  "tags": [
+   "监管政策",
+   "临床落地"
+  ],
+  "evidence": "新闻",
+  "score": 6,
+  "reason": "涉及医保支付层面的监管动向，属实质性政策信号；仅标题无细节，按标题上限6分",
+  "processing": "model-enriched",
+  "day": "2026-12-05"
+ },
+ {
+  "title": "PsyCogSim: Creating and Evaluating Psychiatry Interview Transcript Generation using Cognitive Model based Synthetic Patient Simulation",
+  "link": "https://arxiv.org/abs/2612.04775",
+  "date": "2026-12-03T00:52:02+00:00",
+  "source": "arXiv",
+  "source_group": "arXiv",
+  "home": "",
+  "evidence_hint": "预印本",
+  "thin_src": false,
+  "thin": false,
+  "badge": "arXiv 2612.04775",
+  "pop": null,
+  "id": "0bfaccc38177",
+  "keep": true,
+  "zh_title": "PsyCogSim：基于认知模型的精神科访谈文本生成",
+  "summary": "多智能体精神科访谈模拟系统，以CBT认知模型调控患者表达，并用LLM评审在11个维度比较有无认知模型条件的配对文本。",
+  "key_points": [
+   "认知模型调控情绪评估、回避、防御与应对",
+   "同一患者画像生成有无CM条件的配对访谈文本",
+   "LLM评审11个序数维度，用累积连接混合模型分析"
+  ],
+  "section": "大模型与智能体",
+  "type": "论文",
+  "tags": [
+   "医学大模型",
+   "心理健康",
+   "智能体"
+  ],
+  "evidence": "预印本",
+  "score": 5,
+  "reason": "有新意的多智能体模拟方法，仅LLM评审、无临床结局，属值得一档",
+  "processing": "model-enriched",
+  "abstract": "Large Language Model (LLM) based simulated patients can scale psychiatric interview research and training, but many lack stable psychological mechanisms across turns. We present PsyCogSim, a multi-agent synthetic psychiatric interview system that uses a cognitive behavioral therapy (CBT)-informed cognitive model. The cognitive model guides emotional appraisal, disclosure, avoidance, defensiveness, coping, and interpersonal sensitivity. We generate matched transcripts with and without the cognitive-model (CM) conditioning from identical patient profiles and evaluate them across 11 ordinal dimensions, including relational integration, developmental linkage, embodied affect, and functional specificity using LLM judges. We fit cumulative link mixed models, accounting for patient profile clustering, evaluation temperature, and transcript length. CM conditioning was associated with better ordinal ratings as per our pre-defined evaluation rubric in 10 of 11 dimensions, with estimated odds ratios ranging from 1.78 to 15.29 (median: 2.94). Transcript length showed small associations with ratings in 10 of 11 dimensions, with odds ratios ranging from 0.98 to 1.06. We benchmarked PsyCogSim against Carl Rogers psychotherapy transcripts, PsyCo Diagnosis synthetic transcripts, and National Public Radio transcripts. PsyCogSim yielded mixed results against Carl Rogers' transcripts: higher ratings in 2 of 11 dimensions, lower in 4, and no significant difference in 5. PsyCogSim received higher ratings than PsyCo Diagnosis transcripts in all 11 dimensions and higher ratings than generalist NPR transcripts in 9 of 11 dimensions. Findings suggest that CBT-informed cognitive formulations can increase the psychological coherence and depth of multi-turn synthetic psychiatric interviews. Given the reliance on LLM judges and small comparator samples, independent validation by clinical raters is needed.",
+  "zh_abstract": "基于大语言模型（Large Language Model, LLM）的模拟患者可以扩大精神科访谈研究和培训的规模，但许多模型缺乏跨轮次稳定的心理机制。我们提出 PsyCogSim，一个多智能体合成精神科访谈系统，使用受认知行为疗法（cognitive behavioral therapy, CBT）启发的认知模型。该认知模型指导情绪评估、自我披露、回避、防御、应对和人际敏感性。我们从相同的患者档案生成有和无认知模型（cognitive-model, CM）条件的匹配转录文本，并使用 LLM 评判者在 11 个有序维度上评估它们，包括关系整合、发展性联结、具身情感和功能特异性。我们拟合累积链接混合模型，并考虑患者档案聚类、评估温度和转录文本长度。根据我们预先定义的评估量表，CM 条件与 11 个维度中 10 个维度的更优有序评分相关，估计比值比范围为 1.78 至 15.29（中位数：2.94）。转录文本长度在 11 个维度中 10 个维度上与评分呈小关联，比值比范围为 0.98 至 1.06。我们将 PsyCogSim 与 Carl Rogers 心理治疗转录文本、PsyCo Diagnosis 合成转录文本以及 National Public Radio 转录文本进行了基准比较。与 Carl Rogers 的转录文本相比，PsyCogSim 结果不一：在 11 个维度中 2 个维度评分更高，4 个维度更低，5 个维度无显著差异。PsyCogSim 在全部 11 个维度上评分高于 PsyCo Diagnosis 转录文本，并在 11 个维度中 9 个维度上高于通用型 NPR 转录文本。研究结果表明，受 CBT 启发的认知概念化可以提高多轮合成精神科访谈的心理连贯性和深度。鉴于依赖 LLM 评判者且对照样本较小，仍需临床评分者进行独立验证。",
+  "day": "2026-12-05"
+ },
+ {
+  "title": "A Data- and AI-Driven Multimodal Model for Precision Medicine in Cervical Cancer",
+  "link": "https://clinicaltrials.gov/study/NCT07974746",
+  "date": "2026-12-04T00:00:00+00:00",
+  "badge": "NCT07974746",
+  "source": "ClinicalTrials.gov",
+  "source_group": "ClinicalTrials.gov",
+  "home": "",
+  "evidence_hint": "",
+  "thin_src": false,
+  "thin": false,
+  "pop": null,
+  "id": "e5a389020030",
+  "keep": true,
+  "zh_title": "宫颈癌精准医学的多模态AI模型研究",
+  "summary": "福建肿瘤医院注册多中心观察研究，拟纳入1000例构建并验证宫颈癌多模态AI模型。",
+  "key_points": [
+   "回顾加前瞻多中心观察设计，拟入1000例",
+   "融合影像、病理、分子与临床信息",
+   "目标是预测免疫治疗获益与耐药"
+  ],
+  "section": "临床预测与决策",
+  "type": "论文",
+  "tags": [
+   "多模态",
+   "肿瘤",
+   "临床预测"
+  ],
+  "evidence": "新闻",
+  "score": 4,
+  "reason": "仅为新注册研究方案、尚无结果，属增量档",
+  "processing": "model-enriched",
+  "abstract": "[Newly registered clinical trial, no results yet; sponsor: Fujian Cancer Hospital; conditions: Cervical Cancer, Immunotherapy, Radiotherapy, Artifical Intelligence; type: OBSERVATIONAL; enrollment: 1000; status: RECRUITING] Cervical cancer is the fourth most common cancer among women worldwide, with approximately 660,000 new cases and 350,000 deaths in 2022. Patients vary in disease characteristics, treatment response, and prognosis. As immunotherapy becomes more widely used, identifying patients likely to benefit and predicting treatment resistance are important goals. Clinical information, medical imaging, digital pathology, and molecular biomarkers provide complementary information that may improve these predictions. This multicenter observational study combines retrospective and prospective cohorts to develop and validate an artificial intelligence-based multimodal model for cervical cancer precision medicine. Existing patient records will support model development and validation, while newly enrolled patients will be followed prospectively to evaluate predictive performance. The study will integrate clinical, imaging, pathological, laboratory, and available molecular data to predict treatment response, radiotherapy sensitivity, recurrence, metastasis, and survival. It will also explore associations between immune-related features and immunotherapy response or resistance, providing evidence to support patient stratification and individualized care.",
+  "zh_abstract": "[新注册临床试验，尚无结果；申办方：福建省肿瘤医院；疾病/条件：宫颈癌、免疫治疗、放疗、人工智能；类型：观察性；入组人数：1000；状态：招募中] 宫颈癌是全球女性第四大常见癌症，2022年约有660,000例新发病例和350,000例死亡。患者在疾病特征、治疗反应和预后方面存在差异。随着免疫治疗日益广泛应用，识别可能获益的患者和预测治疗耐药是重要目标。临床信息、医学影像、数字病理学和分子生物标志物提供互补信息，可能改善这些预测。这项多中心观察性研究结合回顾性和前瞻性队列，旨在开发并验证用于宫颈癌精准医学的基于人工智能的多模态模型。现有患者记录将支持模型开发和验证，而新入组患者将接受前瞻性随访以评估预测性能。该研究将整合临床、影像、病理、实验室和可获得的分子数据，以预测治疗反应、放疗敏感性、复发、转移和生存。它还将探索免疫相关特征与免疫治疗反应或耐药之间的关联，为支持患者分层和个体化照护提供证据。",
+  "day": "2026-12-05"
+ },
+ {
+  "title": "Hospital use of generative AI explodes, data show",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdVVVclhSdC15VVhValJOazVEVlJPemtpTTlGUl9IRkx5TjFqLTFlWEhLQnlKQ0kyVWgzeFRJeGwxbW4tek9IRUdUbDZSU3d3SFhHWUtMazR1b0JRaEJ2M0NXbVJLYlVJOHhzSUF3UWtxTWJzTW9kTUNvSzg0VUpkY2JkSWMzMmx2a3d0azhDOEJ1elFJdUJWRkJNVQ?oc=5",
+  "date": "2026-12-03T16:30:37+00:00",
+  "source": "STAT",
+  "source_group": "Google News · FDA AI",
+  "home": "https://www.statnews.com",
+  "evidence_hint": "",
+  "thin_src": true,
+  "thin": true,
+  "badge": "",
+  "pop": null,
+  "id": "fedda29b3351",
+  "keep": true,
+  "zh_title": "数据显示医院使用生成式AI激增",
+  "summary": "STAT 报道称数据显示医院使用生成式 AI 的情况快速增加。",
+  "key_points": [],
+  "section": "落地与监管",
+  "type": "新闻",
+  "tags": [
+   "临床落地",
+   "生成模型"
+  ],
+  "evidence": "新闻",
+  "score": 4,
+  "reason": "仅标题，反映生成式AI在医院的采用动向；无正文数据，按标题类上限与信息不足下调",
+  "processing": "model-enriched",
+  "day": "2026-12-05"
+ },
+ {
   "title": "A versatile foundation model for AI-enabled mammogram interpretation",
   "link": "https://www.nature.com/articles/s41551-026-01799-0",
   "date": "2026-12-02T00:00:00+00:00",
@@ -425,7 +812,8 @@
   "processing": "model-enriched",
   "day": "2026-12-04",
   "abstract_days": [
-   "2026-12-04"
+   "2026-12-04",
+   "2026-12-05"
   ],
   "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
  },
@@ -670,7 +1058,13 @@
   "score": 5,
   "reason": "监管基础设施合同而非批准，标题信息有限，属值得一看档",
   "processing": "model-enriched",
-  "day": "2026-12-04"
+  "day": "2026-12-04",
+  "also": [
+   {
+    "source": "AI Weekly",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMk1lR215TnI5MUs1ODE4elU4eGFBUGE3SkZlcWpUSDFfVmxhcmJxbHQwLS1SREZCTHpLRkl1RHl5b2hsU09kWUd4RTIxcHVtZUw3US04cFVyb3Y2RzJxNHBQaFpCQmJGakUwZjNBQXpXdlhnZzdVU1N3dWxkU21pSzBCT2Fjc1J2Zmcxcw?oc=5"
+   }
+  ]
  },
  {
   "title": "litert-community/medgemma-2-e4b-it-litert-lm",
@@ -1458,7 +1852,8 @@
   "abstract_days": [
    "2026-12-01",
    "2026-12-03",
-   "2026-12-04"
+   "2026-12-04",
+   "2026-12-05"
   ],
   "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
  },
@@ -1789,7 +2184,8 @@
    "2026-11-30",
    "2026-12-01",
    "2026-12-03",
-   "2026-12-04"
+   "2026-12-04",
+   "2026-12-05"
   ],
   "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
  },
@@ -2323,7 +2719,8 @@
    "2026-11-30",
    "2026-12-01",
    "2026-12-03",
-   "2026-12-04"
+   "2026-12-04",
+   "2026-12-05"
   ],
   "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
  },
@@ -2753,7 +3150,8 @@
    "2026-11-30",
    "2026-12-01",
    "2026-12-03",
-   "2026-12-04"
+   "2026-12-04",
+   "2026-12-05"
   ],
   "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
  },
@@ -2796,7 +3194,8 @@
    "2026-11-30",
    "2026-12-01",
    "2026-12-03",
-   "2026-12-04"
+   "2026-12-04",
+   "2026-12-05"
   ],
   "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
  },
@@ -4921,7 +5320,13 @@
   "score": 3,
   "reason": "标题仅表达观点，无研究数据或方法细节，属常规观点文章档",
   "processing": "model-enriched",
-  "day": "2026-11-24"
+  "day": "2026-11-24",
+  "also": [
+   {
+    "source": "Technology Org",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUlR1M2dXOHl1ZkwzX3ZBQk5JZEFHQjJMRlotRWdXMGk0OXVib2tmcm9wVWpvY2VCMWtQT24yWmMwUnNVZEdlT25IWHlTQnM5Wnk2VjRlWi1TOXZXT3UwS0xQbWVoZDllMXNvdS1vSDV2MGVjU3pmVVgtRGxDSEFraFJ5VzNBcE1zMDFtRGNCajZNNk5GcXlQbkY3RFY2bXMzR3FRbg?oc=5"
+   }
+  ]
  },
  {
   "title": "生物药集采正式启幕；AI新方法或有助优化败血症急诊救治流程",
@@ -4986,7 +5391,13 @@
   "processing": "model-enriched",
   "abstract": "Patient portal messaging carries a substantial share of outpatient communication, and rising message volume has slowed clinical response to urgent concerns embedded in routine traffic. Whether large language models (LLMs) can triage these messages, and whether locally hosted open-weight models can match cloud-hosted ones, remains unclear. We evaluated six LLMs (GPT-4o, GPT-5, GPT-5 Mini, Llama 4 Scout, GPT-OSS 20B, Gemma 3 27B) against a physician reference standard in three cohorts: 500 primary care messages enriched for urgent cases, 503 epilepsy clinic messages from the same health system, and 300 patient-authored messages from public platforms outside it. Under Majority adjudication in primary care, GPT-5 missed no urgent message, and four of six models, including one deployable on-premises, reached sensitivity 0.97 or higher and negative predictive value 0.98 or higher. Rank ordering held across cohorts. Both cloud-hosted and on-premise LLMs can rule out urgent messages with high sensitivity, though specificity remained limited.",
   "zh_abstract": "患者门户消息（patient portal messaging）在门诊沟通中占有相当大的比例，而消息量的上升已减缓临床对常规信息流中紧急关切的响应。大型语言模型（LLMs）能否对这些消息进行分诊，以及本地托管的开放权重模型能否与云端托管模型相匹敌，仍不明确。我们在三个队列中，参照医生参考标准评估了六种 LLM（GPT-4o、GPT-5、GPT-5 Mini、Llama 4 Scout、GPT-OSS 20B、Gemma 3 27B）：500 条针对紧急病例富集的初级保健消息、来自同一医疗系统的 503 条癫痫门诊消息，以及来自该系统之外公共平台的 300 条患者撰写消息。在初级保健的多数裁决（Majority adjudication）下，GPT-5 未漏掉任何紧急消息，六种模型中有四种（包括一种可本地部署的模型）达到灵敏度 0.97 或更高、阴性预测值 0.98 或更高。排序在各队列中保持一致。云端托管和本地部署的 LLM 均能以高灵敏度排除紧急消息，但特异度仍有限。",
-  "day": "2026-11-23"
+  "day": "2026-11-23",
+  "also": [
+   {
+    "source": "PubMed · JMIR medical informatics",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43138608/"
+   }
+  ]
  },
  {
   "title": "Epidemiology-informed graph neural networks for predicting and interpreting transmissible hospital-acquired infections",
@@ -16077,743 +16488,5 @@
   "abstract": "This repository includes the codes that implement a clutter removal neural network for microwave medical imaging proposed in the paper \"Physics-Guided Coupled Neural Networks for Clutter Extraction in Medical Microwave Sensing\" written by Lei Guo, Alina Bialkowski, Indu Rajmohan, Syed Naqvi, and Amin Abbosh in 2026 (language: Python, homepage: , topics: )",
   "zh_abstract": "该代码库包含实现论文《Physics-Guided Coupled Neural Networks for Clutter Extraction in Medical Microwave Sensing》中提出的用于微波医学成像的杂波去除神经网络的代码，该论文由 Lei Guo、Alina Bialkowski、Indu Rajmohan、Syed Naqvi 和 Amin Abbosh 于 2026 年撰写（语言：Python，主页：，主题：）。",
   "day": "2026-11-05"
- },
- {
-  "title": "[Articles] CT-based AI risk support for cystic renal masses: multicenter validation, reader study, and a randomized implementation study",
-  "link": "https://www.thelancet.com/journals/eclinm/article/PIIS2589-5370(26)00532-8/fulltext?rss=yes",
-  "date": "2026-11-03T09:13:59+00:00",
-  "source": "eClinicalMedicine",
-  "source_group": "eClinicalMedicine",
-  "home": "",
-  "evidence_hint": "同行评审",
-  "thin_src": false,
-  "thin": false,
-  "badge": "",
-  "pop": null,
-  "id": "afb031fc03e1",
-  "keep": true,
-  "zh_title": "CT影像AI辅助肾囊性肿块风险分层：多中心验证与随机实施研究",
-  "summary": "基于CT的AI风险支持工具KITE-CRM在多中心验证与阅片者研究中改善辅助判读和报告效率，随机实施研究未确立其特异性临床优效性。",
-  "key_points": [
-   "完成多中心外部验证并开展阅片者研究",
-   "随机实施研究显示报告效率提升",
-   "作者称不能替代Bosniak评估与临床判断"
-  ],
-  "section": "影像与病理",
-  "type": "论文",
-  "tags": [
-   "医学影像",
-   "临床落地",
-   "临床决策支持"
-  ],
-  "evidence": "同行评审",
-  "score": 7,
-  "reason": "多中心外部验证加随机实施研究，但未证明长期肿瘤学安全",
-  "processing": "model-enriched",
-  "abstract": "KITE-CRM improved assisted interpretation and reporting efficiency. Management findings do not establish long-term oncologic safety or CRM-specific clinical superiority. The model complements, rather than replaces, Bosniak assessment, indicated multiphase CT or magnetic resonance imaging (MRI), and clinical judgment. Broader prospective evaluation is needed.",
-  "zh_abstract": "KITE-CRM 提高了辅助判读和报告效率。管理相关发现不能确立长期肿瘤学安全性或 CRM 特异性临床优越性。该模型补充而非替代 Bosniak 评估、有指征的多期 CT 或磁共振成像（MRI）以及临床判断。需要更广泛的前瞻性评估。",
-  "day": "2026-11-04"
- },
- {
-  "title": "A multi-guideline clinical agent for vascular surgery: architecture, implementation, and benchmark evaluation.",
-  "link": "https://pubmed.ncbi.nlm.nih.gov/42978152/",
-  "date": "2026-11-03T00:00:00+00:00",
-  "badge": "DOI 10.1093/jamia/ocag178",
-  "source": "PubMed · Journal of the American Medical Informatics Association : JAMIA",
-  "source_group": "PubMed · 重点期刊",
-  "home": "",
-  "evidence_hint": "同行评审",
-  "thin_src": false,
-  "thin": false,
-  "pop": null,
-  "id": "9e79d65a6488",
-  "keep": true,
-  "zh_title": "血管外科多指南临床智能体的架构与基准评测",
-  "summary": "JAMIA 刊文介绍覆盖 ESVS 全部 14 部指南的血管外科临床智能体架构，并用 55 个案例做自动基准评测。",
-  "key_points": [
-   "覆盖 ESVS 14 部指南约 1100 页内容",
-   "含指南路由、上下文门控与双通道检索",
-   "55 个案例，2 名盲法 LLM 评审 3 轮"
-  ],
-  "section": "大模型与智能体",
-  "type": "论文",
-  "tags": [
-   "医学大模型",
-   "智能体",
-   "临床决策支持"
-  ],
-  "evidence": "同行评审",
-  "score": 6,
-  "reason": "同行评审且为完整系统，但仅小样本案例基准、LLM 评审，无外部临床验证，属值得一看档",
-  "processing": "model-enriched",
-  "abstract": "[Journal of the American Medical Informatics Association : JAMIA] The clinical practice guidelines (CPGs) published by the European Society for Vascular Surgery (ESVS) span approximately 1100 pages whose simultaneous cross-referencing is impractical at the point of care. Unguarded large language models (LLMs) carry hallucination risk, motivating a guideline-locked design. We describe the architecture and development of a context-aware clinical agent encompassing the full ESVS corpus of 14 CPGs. The system extends a validated single-guideline GraphRAG prototype with an LLM-driven Guideline Router, an embedded Context Gate that withholds retrieval when decision-critical parameters are absent, dual-channel retrieval, and GPT-5 synthesis under a mandatory citation template. An automated benchmark assessed the final system on 55 vignettes, scored by 2 blinded LLM judges over 3 runs (330 judgments), with clinician adjudication of every flagged claim. The system stayed within its locked corpus, declined all out-of-scope queries, and achieved 98.4% guideline-routing recall. The Context Gate showed 91.9% specificity and 78.6% sensitivity for underspecified queries, and all 259 cited recommendations were verifiable within the locked corpus. Automated judges flagged an unsupported claim in 18.2% of items under a sensitive screening definition; on adjudication by 2 vascular surgeons, 7.3% of items contained a clinically consequential error, none graded capable of causing harm. Clinical acceptability of complete answers was not scored and is reserved for prospective expert evaluation. These results support the feasibility of a multi-guideline context-aware clinical agent for vascular surgery; citation traceability and locked-corpus provenance facilitate future auditability.",
-  "zh_abstract": "《美国医学信息学协会杂志：JAMIA》欧洲血管外科学会（European Society for Vascular Surgery, ESVS）发布的临床实践指南（clinical practice guidelines, CPGs）约达1100页，在诊疗现场同时交叉检索并不切实际。未加防护的大型语言模型（large language models, LLMs）存在幻觉风险，这促使采用指南锁定设计。我们描述了一个涵盖ESVS全部14部CPG的上下文感知临床智能体的架构与开发。该系统扩展了一个经过验证的单指南GraphRAG原型，加入了由LLM驱动的指南路由器（Guideline Router）、一个嵌入式上下文门控（Context Gate，在缺少决策关键参数时暂缓检索）、双通道检索，以及在强制引用模板下由GPT-5进行综合。自动化基准在55个情景案例（vignettes）上评估最终系统，由2名盲法LLM评审者在3次运行中评分（共330次判定），并对每一条被标记的声明进行临床医生裁定。系统始终处于其锁定语料库范围内，拒绝了所有超出范围的查询，并达到98.4%的指南路由召回率。上下文门控对信息不充分查询的特异性为91.9%，敏感性为78.6%，且所有259条被引用的推荐意见均可在锁定语料库内验证。在敏感筛查定义下，自动评审者标记18.2%的条目存在无支持声明；经2名血管外科医生裁定，7.3%的条目含有具有临床后果的错误，无一被评定为可能造成伤害。完整答案的临床可接受性未予评分，留待前瞻性专家评估。这些结果支持用于血管外科的多指南上下文感知临床智能体的可行性；引用可追溯性和锁定语料库来源有助于未来的可审计性。",
-  "day": "2026-11-04"
- },
- {
-  "title": "RETBind: a patient-level multimodal foundation model for unified cross-modal retinal representation learning",
-  "link": "https://www.nature.com/articles/s41746-026-03426-3",
-  "date": "2026-11-03T00:00:00+00:00",
-  "source": "npj Digital Medicine",
-  "source_group": "npj Digital Medicine",
-  "home": "",
-  "evidence_hint": "同行评审",
-  "thin_src": false,
-  "thin": false,
-  "badge": "DOI 10.1038/s41746-026-03426-3",
-  "pop": null,
-  "id": "55ab07a6b6f0",
-  "_abs_err": "springer: Client Challenge (bot check) from citation-needed.springer.c; page: Client Challenge (bot check) from www.nature.com",
-  "keep": true,
-  "zh_title": "RETBind：患者级多模态视网膜基础模型",
-  "summary": "npj Digital Medicine 发表患者级多模态眼科基础模型 RETBind，用配对 OCT 与超广角眼底图统一编码器预训练。",
-  "key_points": [
-   "统一编码器学习 OCT 与超广角眼底的跨模态对应",
-   "采用患者级配对影像做预训练策略",
-   "针对现有眼科基础模型单模态编码的局限"
-  ],
-  "section": "影像与病理",
-  "type": "模型",
-  "tags": [
-   "眼科",
-   "多模态",
-   "医学影像"
-  ],
-  "evidence": "同行评审",
-  "score": 6,
-  "reason": "同行评审新基础模型方法，摘要未提外部验证或多中心，属值得一看档",
-  "processing": "model-enriched",
-  "day": "2026-11-04",
-  "abstract": "Medical artificial intelligence (AI) holds considerable promise across a wide range of ophthalmic tasks, offering a practical path to patient-level diagnostic support. Foundation models further extend this potential by learning generalizable representations from large-scale unlabeled data, alleviating the burden of extensive manual annotation. However, existing ophthalmic foundation models largely rely on single-modality or modality-specific encoders, failing to capture patient-level cross-modal correspondence in real-world multimodal clinical workflows. To address these gaps, we propose RETBind, a patient-level multimodal foundation model with a unified encoder that explicitly learns cross-modal correspondence from paired clinical imaging using patient-level paired optical coherence tomography (OCT) and ultra-widefield (UWF) fundus imaging. This patient-level paired pretraining strategy enables the model to learn unified cross-modal representations of complementary information, improv-ing performance and robustness beyond single-modality approaches. Across nine benchmark datasets spanning ocular disease classification and segmentation tasks, RETBind achieved consistent improvements, particularly enhancing AUPR in clinically relevant imbalanced settings. Exploratory analyses further examined the potential of RETBind for systemic disease prediction from retinal imaging, collectively highlighting its ability to learn unified cross-modal representations within a single shared encoder, enabling direct interaction between modalities and supporting transfer across diverse retinal imaging tasks.",
-  "zh_abstract": "医学人工智能（AI）在广泛眼科任务中具有相当大的前景，为患者级诊断支持提供了一条实用路径。基础模型通过从大规模无标注数据中学习可泛化表征，进一步扩展了这种潜力，减轻了大量人工标注的负担。然而，现有眼科基础模型在很大程度上依赖单模态或模态特异性编码器，未能捕捉真实世界多模态临床工作流程中的患者级跨模态对应关系。为弥补这些空白，我们提出RETBind，一种具有统一编码器的患者级多模态基础模型，其利用患者级配对的光学相干断层扫描（OCT）和超广角（UWF）眼底成像，从配对临床影像中显式学习跨模态对应关系。这种患者级配对预训练策略使模型能够学习互补信息的统一跨模态表征，超越单模态方法提升性能和稳健性。在涵盖眼病分类和分割任务的九个基准数据集上，RETBind取得了持续改善，尤其在临床相关的失衡设置中提升了AUPR。探索性分析进一步考察了RETBind基于视网膜影像预测系统性疾病的能力，共同凸显了其在单一共享编码器内学习统一跨模态表征的能力，使模态之间能够直接交互，并支持在多样视网膜成像任务间迁移。"
- },
- {
-  "title": "MIMIC-Note-Extract: A Large-Scale Structured Dataset Extracted from MIMIC-IV-Note Discharge Summaries",
-  "link": "https://arxiv.org/abs/2611.04685",
-  "date": "2026-11-03T11:08:51+00:00",
-  "source": "arXiv",
-  "source_group": "arXiv",
-  "home": "",
-  "evidence_hint": "预印本",
-  "thin_src": false,
-  "thin": false,
-  "badge": "arXiv 2611.04685",
-  "pop": null,
-  "id": "9f9f37a58aea",
-  "keep": true,
-  "zh_title": "MIMIC-Note-Extract：出院小结结构化大型数据集",
-  "summary": "预印本发布从 MIMIC-IV-Note 的 300,720 份出院小结中抽取 16 个章节结构化为表格的大型公开数据集。",
-  "key_points": [
-   "覆盖 300,720 份出院小结的 16 个章节",
-   "确定性解析与模式引导 LLM 混合抽取",
-   "病史条目为原结构化数据约 10 倍"
-  ],
-  "section": "大模型与智能体",
-  "type": "论文",
-  "tags": [
-   "数据集",
-   "电子病历",
-   "临床NLP"
-  ],
-  "evidence": "预印本",
-  "score": 7,
-  "reason": "规模大且可公开获取的电子病历结构化数据集，属重要档；但为预印本未经同行评审",
-  "processing": "model-enriched",
-  "abstract": "MIMIC is one of the most widely used public hospital datasets for machine learning on electronic health records, yet clinically important information, such as past medical history, allergies, and diagnostic findings, remains confined to free-text discharge summaries. Studies requiring this information must therefore build their own extraction pipelines, duplicating substantial effort across projects. We release MIMIC-Note-Extract (MNE), a large-scale dataset that uses a hybrid extraction pipeline combining deterministic parsing with schema-guided large language model generation to transform 16 sections from 300,720 discharge summaries into structured tables. MNE adds information that has no structured MIMIC counterpart and enriches related tables with broader coverage and greater clinical detail, including 10 times more patient-history entries and medication histories for more than twice as many admissions. Validation by medical doctors confirms extraction accuracy above 92% across sections. Using MNE, we construct a clinical decision-making benchmark for LLM agents, demonstrating how reusable structured representations of clinical narratives reduce data curation effort.",
-  "zh_abstract": "MIMIC是用于电子健康记录机器学习的最广泛使用的公共医院数据集之一，然而临床上重要的信息，如既往病史、过敏史和诊断发现，仍局限于自由文本出院小结中。因此，需要这些信息的研究必须构建自己的提取流程，导致跨项目重复大量工作。我们发布MIMIC-Note-Extract（MNE），这是一个大规模数据集，使用结合确定性解析与模式引导的大型语言模型生成的混合提取流程，将300,720份出院小结中的16个部分转换为结构化表格。MNE增加了MIMIC中没有结构化对应项的信息，并以更广覆盖和更多临床细节丰富相关表格，包括多10倍的患者病史条目，以及覆盖超过两倍住院次数的用药史。由医生进行的验证确认各部分的提取准确率高于92%。使用MNE，我们为LLM智能体构建了一个临床决策基准，展示了临床叙述的可复用结构化表示如何减少数据整理工作。",
-  "day": "2026-11-04"
- },
- {
-  "title": "The TEMPO program and the future of digital mental health regulation in the US",
-  "link": "https://www.nature.com/articles/s41746-026-03464-x",
-  "date": "2026-11-03T00:00:00+00:00",
-  "source": "npj Digital Medicine",
-  "source_group": "npj Digital Medicine",
-  "home": "",
-  "evidence_hint": "同行评审",
-  "thin_src": false,
-  "thin": false,
-  "badge": "DOI 10.1038/s41746-026-03464-x",
-  "pop": null,
-  "id": "92b3308ce5c8",
-  "_abs_err": "springer: Client Challenge (bot check) from citation-needed.springer.c; page: Client Challenge (bot check) from www.nature.com",
-  "keep": true,
-  "zh_title": "TEMPO试点与数字心理健康监管走向",
-  "summary": "评论文章探讨FDA-CMS的TEMPO试点项目，为AI心理健康设备在未获上市前许可时开辟监管中间地带。",
-  "key_points": [
-   "传统FDA clearance负担重，AI心理健康设备多流向未监管消费市场",
-   "TEMPO允许企业在质量管理体系下先行商业化",
-   "该项目被视为积累真实世界数据的监管沙盒"
-  ],
-  "section": "落地与监管",
-  "type": "观点",
-  "tags": [
-   "监管政策",
-   "心理健康",
-   "医疗器械"
-  ],
-  "evidence": "同行评审",
-  "score": 4,
-  "reason": "监管评论文章，非正式指南或审批决定，属观点类增量档",
-  "processing": "model-enriched",
-  "day": "2026-11-04",
-  "abstract": "The high burden of traditional FDA clearance drives many novel, AI-enabled mental health devices into unregulated consumer markets. The new FDA-CMS TEMPO pilot program establishes a vital regulatory middle ground, allowing companies to commercialize using a Quality Management System without immediate premarket authorization. This commentary explores how TEMPO serves as a sandbox for real-world data, offering a blueprint to reshape the future of US digital health regulation.",
-  "zh_abstract": "传统FDA许可的高负担促使许多新型、人工智能赋能的精神健康设备进入不受监管的消费市场。新的FDA-CMS TEMPO试点项目建立了一个至关重要的监管中间地带，允许公司使用质量管理体系（Quality Management System）进行商业化，而无需立即获得上市前授权。本评论探讨TEMPO如何作为真实世界数据的沙盒，为重塑美国数字健康监管的未来提供蓝图。"
- },
- {
-  "title": "Emerging applications of machine learning and AI for predictive modeling in precision medicine",
-  "link": "https://www.nature.com/articles/s41746-026-03393-9",
-  "date": "2026-11-03T00:00:00+00:00",
-  "source": "npj Digital Medicine",
-  "source_group": "npj Digital Medicine",
-  "home": "",
-  "evidence_hint": "同行评审",
-  "thin_src": false,
-  "thin": false,
-  "badge": "DOI 10.1038/s41746-026-03393-9",
-  "pop": null,
-  "id": "c0330a2c0879",
-  "_abs_err": "springer: Client Challenge (bot check) from citation-needed.springer.c; page: Client Challenge (bot check) from www.nature.com",
-  "keep": true,
-  "zh_title": "机器学习与 AI 在精准医学预测建模中的新兴应用",
-  "summary": "社论汇总 31 篇论文，主张精准医学 AI 需在训练前整合领域知识并转向人机协同与群体公平。",
-  "key_points": [
-   "社论总结 31 篇精准医学 AI 预测建模研究",
-   "提出机制可解释、协同界面、群体干预三项转变",
-   "强调纯数据驱动模型不足支撑临床采用"
-  ],
-  "section": "临床预测与决策",
-  "type": "观点",
-  "tags": [
-   "临床预测",
-   "可解释性",
-   "公平与安全"
-  ],
-  "evidence": "同行评审",
-  "score": 4,
-  "reason": "社论性综述，无新数据或验证，观点为主，属增量档",
-  "processing": "model-enriched",
-  "day": "2026-11-04",
-  "abstract": "Pure data-driven artificial intelligence (AI) is insufficient for clinical adoption. This editorial summarizes 31 papers showing that precision medicine requires integrating structural domain knowledge before model training. We identify three necessary transitions: anchoring algorithms in biological laws for mechanistic interpretability; designing collaborative, human-centered clinical interfaces; and scaling equitable, population-level interventions. These shifts advance medical AI from technical novelty toward trustworthy, clinically grounded, and ethically deployed foundational science.",
-  "zh_abstract": "纯数据驱动的人工智能（AI）不足以用于临床采纳。这篇社论总结了 31 篇论文，表明精准医学需要在模型训练之前整合结构性领域知识。我们确定三项必要转变：将算法锚定于生物学规律以实现机制可解释性；设计协作式、以人为中心的临床界面；以及扩大公平的、人群层面的干预。这些转变推动医学 AI 从技术新奇走向可信、具有临床基础且符合伦理部署的基础科学。",
-  "also": [
-   {
-    "source": "PubMed · NPJ digital medicine",
-    "link": "https://pubmed.ncbi.nlm.nih.gov/42977730/"
-   }
-  ]
- },
- {
-  "title": "STAT+: FDA, CMS look to collaborate with states on health AI",
-  "link": "https://www.statnews.com/2026/11/03/fda-cms-collaborate-with-states-on-ai-heath-tech/?utm_campaign=rss",
-  "date": "2026-11-03T14:51:12+00:00",
-  "source": "STAT News",
-  "source_group": "STAT News",
-  "home": "",
-  "evidence_hint": "",
-  "thin_src": false,
-  "thin": false,
-  "badge": "",
-  "pop": null,
-  "id": "2b50f5b771fd",
-  "also": [
-   {
-    "source": "STAT",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWElCQUtMWUk4QzFVY0w0ekpOVkZ6VVZ1ZEttcGtyS05nSkx1VkVVenBuZXY3cTJhUjJGekZrRHBfeGM1MDE0YmtJVkpZMEZKR19FN3J3d1I2RUlydGVjS0pPTlF2OFBkbHRHSko3Z3p5WkRqQXJybDcxTTZOTmpuc2EzSnVUSnV6OTZtbVp3?oc=5"
-   }
-  ],
-  "_abs_err": "page: no abstract in meta (181573 bytes; title: STAT Health Tech: FDA, CMS look to collaborate with states o; text: STAT Health Tech: FDA, CMS look to collaborate with states on regulating AI Skip to Main Content Man)",
-  "keep": true,
-  "zh_title": "FDA与CMS拟与各州合作监管医疗AI",
-  "summary": "STAT健康科技通讯称，联邦官员正寻求与州层面协作监管医疗AI，并讨论医生使用AI的责任保护问题。",
-  "key_points": [
-   "FDA与CMS拟与州政府合作监管医疗AI",
-   "讨论为医生使用AI提供责任保护",
-   "内容为通讯综述，无具体规则文本"
-  ],
-  "section": "落地与监管",
-  "type": "监管",
-  "tags": [
-   "监管政策",
-   "临床落地",
-   "公平与安全"
-  ],
-  "evidence": "新闻",
-  "score": 6,
-  "reason": "联邦监管层面动向，属指南/协作信号，但仅为通讯转述无细则，重要档偏下",
-  "processing": "model-enriched",
-  "day": "2026-11-04"
- },
- {
-  "title": "A nested optimization framework for sound speed imaging and uncertainty estimation in ultrasound computed tomography via Mamba-regularized full waveform inversion",
-  "link": "https://www.sciencedirect.com/science/article/pii/S136184152600410X?dgcid=rss_sd_all",
-  "date": "2026-11-04T03:05:31.110010+00:00",
-  "source": "Medical Image Analysis",
-  "source_group": "Medical Image Analysis",
-  "home": "",
-  "evidence_hint": "同行评审",
-  "thin_src": false,
-  "thin": false,
-  "badge": "",
-  "pop": null,
-  "id": "f5f9a99fdf6e",
-  "_abs_err": "page: HTTP Error 403: Forbidden",
-  "keep": true,
-  "zh_title": "超声计算断层成像声速成像的Mamba正则化全波形反演框架",
-  "summary": "提出嵌套优化框架，以Mamba正则化全波形反演实现超声计算断层成像的声速成像与不确定性估计。",
-  "key_points": [
-   "面向超声计算断层成像声速重建",
-   "采用Mamba正则化全波形反演",
-   "方法同时输出不确定性估计"
-  ],
-  "section": "影像与病理",
-  "type": "论文",
-  "tags": [
-   "医学影像"
-  ],
-  "evidence": "同行评审",
-  "score": 4,
-  "reason": "纯成像方法学，未涉及临床验证或结局，属增量档",
-  "processing": "model-enriched",
-  "abstract": "Publication date: January 2027 Source: Medical Image Analysis, Volume 115 Author(s): Weicheng Yan, Yun Wu, Xiaolu Zeng, Qiude Zhang, Zesong Wang, Hui Zhang, Zhaohui Liu, Hongrui Tan, Zhitao Cheng, Mingyue Ding, Ming Yuchi, Wu Qiu",
-  "zh_abstract": "出版日期：2027年1月；来源：Medical Image Analysis，第115卷；作者：Weicheng Yan, Yun Wu, Xiaolu Zeng, Qiude Zhang, Zesong Wang, Hui Zhang, Zhaohui Liu, Hongrui Tan, Zhitao Cheng, Mingyue Ding, Ming Yuchi, Wu Qiu",
-  "day": "2026-11-04"
- },
- {
-  "title": "Micro-ultrasound super-resolution with geometry-driven consistency models",
-  "link": "https://www.sciencedirect.com/science/article/pii/S1361841526004020?dgcid=rss_sd_all",
-  "date": "2026-11-04T11:21:00.745283+00:00",
-  "source": "Medical Image Analysis",
-  "source_group": "Medical Image Analysis",
-  "home": "",
-  "evidence_hint": "同行评审",
-  "thin_src": false,
-  "thin": false,
-  "badge": "",
-  "pop": null,
-  "id": "0232bbba1c67",
-  "_abs_err": "page: HTTP Error 403: Forbidden",
-  "keep": true,
-  "zh_title": "几何驱动一致性模型的微超声超分辨率",
-  "summary": "仅有标题与作者信息，显示 Medical Image Analysis 将发表基于几何驱动一致性模型的微超声超分辨率研究。",
-  "key_points": [],
-  "section": "影像与病理",
-  "type": "论文",
-  "tags": [
-   "医学影像"
-  ],
-  "evidence": "同行评审",
-  "score": 4,
-  "reason": "仅有标题与出处，无摘要与方法细节，信息量有限，属增量档",
-  "processing": "model-enriched",
-  "abstract": "Publication date: January 2027 Source: Medical Image Analysis, Volume 115 Author(s): Kaifeng Pang, Kai Zhao, Qi Miao, Alex Ling Yu Hung, Changsuk Oh, Raymi Ramirez, Qiudi He, Jordan Klein, Wei Shao, Wayne Brisbane, Kyunghyun Sung",
-  "zh_abstract": "出版日期：2027年1月；来源：Medical Image Analysis，第115卷；作者：Kaifeng Pang, Kai Zhao, Qi Miao, Alex Ling Yu Hung, Changsuk Oh, Raymi Ramirez, Qiudi He, Jordan Klein, Wei Shao, Wayne Brisbane, Kyunghyun Sung",
-  "day": "2026-11-04"
- },
- {
-  "title": "Development and cross-cohort evaluation of a multimodal deep-learning model for ER, PR and HER2 status classification in breast cancer",
-  "link": "https://www.biorxiv.org/content/10.64898/2026.11.01.761587v1?rss=1",
-  "date": "2026-11-03T00:00:00+00:00",
-  "source": "bioRxiv",
-  "source_group": "bioRxiv",
-  "home": "",
-  "evidence_hint": "预印本",
-  "thin_src": false,
-  "thin": false,
-  "badge": "DOI 10.64898/2026.11.01.761587",
-  "pop": null,
-  "id": "a4c30883c559",
-  "keep": true,
-  "zh_title": "乳腺癌ER/PR/HER2多模态深度学习分型跨队列评估",
-  "summary": "预印本在TCGA开发结合全切片图像与转录组的多模态模型预测乳腺癌ER/PR/HER2状态，并在CPTAC外部队列评估判别与校准。",
-  "key_points": [
-   "TCGA开发约1000例，CPTAC外部验证120例",
-   "分析去除HER2转录本后的增量价值",
-   "考察外部队列校准与再校准"
-  ],
-  "section": "影像与病理",
-  "type": "论文",
-  "tags": [
-   "病理",
-   "多模态",
-   "肿瘤"
-  ],
-  "evidence": "预印本",
-  "score": 6,
-  "reason": "有独立外部队列验证与校准分析，但外部样本仅120例且为预印本",
-  "processing": "model-enriched",
-  "abstract": "Background. Estrogen receptor (ER), progesterone receptor (PR) and HER2 status guide systemic treatment in breast cancer. Multimodal models are rarely benchmarked against key biomarker molecular baselines or evaluated for cross-cohort calibration. We assessed incremental value, dependence on label-proximal HER2 transcripts, and transport of discrimination and calibration. Methods. A model combining whole-slide images, transcriptomes, age and stage was developed in TCGA-BRCA (1051 patients; ER/PR/HER2 analysis sets: 1001/998/1006) and evaluated in CPTAC-BRCA (120 patients; 118/113/95). CPTAC had been observed during earlier development and included 13 HER2-positive cases. Analyses included paired model comparisons, transcript removal, alternative loss functions and recalibration. Internal discrimination used pooled out-of-fold predictions; external discrimination used fold-mean estimates, with ensemble calibration reported separately. Internal calibration and macro-AUC uncertainty were interpreted as exploratory. Results. Internal AUCs were 0.943 for ER, 0.901 for PR, and 0.860 for HER2; external AUCs were 0.952, 0.937, and 0.918, respectively. External macro-AUC was 0.936 for the multimodal model and 0.957 for logistic regression using ESR1, PGR, and ERBB2 (difference -0.021). Removal of the extended 29-transcript 17q12-q21 region changed HER2 AUC by -0.035 [-0.058 to -0.013] (95% CI) internally and by -0.042 [-0.089 to -0.007] externally relative to the baseline multimodal model. For external 15-model ensemble predictions, recalibrated HER2 expected calibration error (ECE) was 0.236, exceeding the ECE reference ceiling of 0.125, while calibration-in-the-large was -1.657 [-2.373 to -1.023] (profile-likelihood 95% CI), indicating systematic overprediction. ER and PR also showed overprediction. In paired fold-mean comparisons, HER2 ECE and Brier score favoured the three-transcript model (ESR1, PGR, and ERBB2). Conclusions. A multimodal deep-learning model achieved high discrimination across cohorts but did not demonstrate clear incremental value over a parsimonious three-transcript baseline, while cross-cohort calibration remained a substantial challenge. These findings highlight the importance of evaluating incremental value, calibration, and clinical utility alongside discrimination when assessing AI-based prediction models for medical use.",
-  "zh_abstract": "【背景】雌激素受体（ER）、孕激素受体（PR）和 HER2 状态指导乳腺癌的系统治疗。多模态模型很少与关键生物标志物的分子基线进行基准比较，也很少评估跨队列校准。我们评估了增量价值、对标签邻近 HER2 转录本的依赖，以及判别力和校准的可迁移性。【方法】在 TCGA-BRCA（1051例患者；ER/PR/HER2 分析集：1001/998/1006）中开发了一个结合全切片图像、转录组、年龄和分期的模型，并在 CPTAC-BRCA（120例患者；118/113/95）中评估。CPTAC 曾在早期开发过程中被观察到，并包括13例 HER2 阳性病例。分析包括配对模型比较、转录本移除、替代损失函数和重新校准。内部判别力使用汇总的折外预测；外部判别力使用折均值估计，集成校准另行报告。内部校准和 macro-AUC 不确定性被解释为探索性。【结果】内部 AUC 为 ER 0.943、PR 0.901、HER2 0.860；外部 AUC 分别为0.952、0.937和0.918。外部 macro-AUC 在多模态模型中为0.936，在使用 ESR1、PGR 和 ERBB2 的逻辑回归中为0.957（差值 -0.021）。相对于基线多模态模型，移除扩展的29个转录本 17q12-q21 区域使 HER2 AUC 在内部变化 -0.035 [-0.058 至 -0.013]（95% CI），在外部变化 -0.042 [-0.089 至 -0.007]。对于外部15个模型的集成预测，重新校准后的 HER2 期望校准误差（ECE）为0.236，超过 ECE 参考上限0.125，而大范围校准（calibration-in-the-large）为 -1.657 [-2.373 至 -1.023]（轮廓似然95% CI），表明存在系统性高估。ER 和 PR 也显示高估。在配对的折均值比较中，HER2 ECE 和 Brier 评分支持三转录本模型（ESR1、PGR 和 ERBB2）。【结论】一个多模态深度学习模型在各队列中实现了高判别力，但相较于简约的三转录本基线未显示出明确的增量价值，而跨队列校准仍是一个重大挑战。这些发现强调了在评估用于医学用途的 AI 预测模型时，除判别力外，评估增量价值、校准和临床效用很重要。",
-  "day": "2026-11-04"
- },
- {
-  "title": "Looser Health IT Certification Requirements Shift Oversight to Health Systems",
-  "link": "https://medcitynews.com/2026/11/looser-health-it-certification-requirements-shift-oversight-to-health-systems/",
-  "date": "2026-11-03T14:00:00+00:00",
-  "source": "MedCity News",
-  "source_group": "MedCity News",
-  "home": "",
-  "evidence_hint": "",
-  "thin_src": false,
-  "thin": false,
-  "badge": "",
-  "pop": null,
-  "id": "db1a87b98d47",
-  "keep": true,
-  "zh_title": "HHS放宽健康IT认证要求，监管责任转向医院",
-  "summary": "HHS撤销多项健康IT认证要求，或降低开发商认证成本，但医院需自行评估所购AI工具的安全与性能。",
-  "key_points": [
-   "HHS放宽多项健康IT认证要求",
-   "开发商认证成本可能下降",
-   "医院承担更多AI工具评估责任"
-  ],
-  "section": "落地与监管",
-  "type": "监管",
-  "tags": [
-   "监管政策",
-   "临床落地",
-   "医疗器械"
-  ],
-  "evidence": "新闻",
-  "score": 6,
-  "reason": "监管政策实质调整并改变AI工具评估责任归属，但报道细节有限",
-  "processing": "model-enriched",
-  "abstract": "The U.S. Department of Health and Human Services (HHS) is rolling back several health IT certification requirements that could reduce certification costs for technology developers. But they may leave hospitals and health systems holding more responsibility for evaluating the safety and performance of the AI tools they purchase. The post Looser Health IT Certification Requirements Shift Oversight to Health Systems appeared first on MedCity News .",
-  "zh_abstract": "美国卫生与公众服务部（HHS）正在撤销若干健康信息技术（health IT）认证要求，此举可能降低技术开发者的认证成本。但这可能使医院和医疗系统在评估其购买的 AI 工具的安全性和性能方面承担更多责任。这篇题为《更宽松的健康信息技术认证要求将监管责任转移给医疗系统》（Looser Health IT Certification Requirements Shift Oversight to Health Systems）的文章首发于 MedCity News。",
-  "day": "2026-11-04"
- },
- {
-  "title": "Balancing innovation and ethics: responsible governance of artificial intelligence hallucinations in healthcare.",
-  "link": "https://pubmed.ncbi.nlm.nih.gov/42972332/",
-  "date": "2026-11-02T00:00:00+00:00",
-  "badge": "DOI 10.1186/s13010-026-00237-y",
-  "source": "PubMed · Philosophy, ethics, and humanities in medicine : PEHM",
-  "source_group": "PubMed",
-  "home": "",
-  "evidence_hint": "同行评审",
-  "thin_src": false,
-  "thin": false,
-  "pop": null,
-  "id": "8233bd8802f7",
-  "keep": true,
-  "zh_title": "平衡创新与伦理：医疗AI幻觉的负责任治理",
-  "summary": "以生命伦理四原则分析医疗生成式AI幻觉的四条风险路径，并提出四维治理框架。",
-  "key_points": [
-   "识别知情同意弱化、信任侵蚀等四类风险",
-   "以生物医学伦理四原则作为分析工具",
-   "引入负责任研究与创新构建治理框架"
-  ],
-  "section": "落地与监管",
-  "type": "观点",
-  "tags": [
-   "公平与安全",
-   "生成模型",
-   "医学大模型"
-  ],
-  "evidence": "同行评审",
-  "score": 4,
-  "reason": "伦理治理类观点文章，有分析框架但无实证数据，属增量档",
-  "processing": "model-enriched",
-  "abstract": "[Philosophy, ethics, and humanities in medicine : PEHM] Generative artificial intelligence (AI) is increasingly used in healthcare and may improve efficiency in clinical support, health management, and doctor-patient communication. Yet its tendency to hallucinate, that is, to generate medical information that appears plausible but is false, can create systemic ethical risks in high-risk medical settings. This paper addresses two questions: what distinctive ethical risks are created by medical AI hallucinations, and what governance mechanisms can respond to them? Using the four principles of biomedical ethics as an analytical tool, the paper identifies four risk pathways: weakened informed consent, erosion of doctor-patient trust, harm to life and health, and unfair responsibility allocation. It then introduces responsible research and innovation (RRI) to build a four-dimensional framework of anticipation, inclusion, reflexivity, and responsiveness. The main contribution of the paper is to integrate biomedical ethical principles with RRI governance tools in the specific context of medical AI hallucinations, developing a closed-loop governance matrix across technology development, clinical application, and regulatory oversight. This provides an operational pathway for moving medical AI from technical feasibility towards ethical trustworthiness.",
-  "zh_abstract": "[Philosophy, ethics, and humanities in medicine : PEHM] 生成式人工智能（AI）正越来越多地用于医疗保健，并可能提高临床支持、健康管理和医患沟通的效率。然而，其产生幻觉的倾向，即生成看似合理但虚假的医疗信息，可能在高风险医疗环境中造成系统性伦理风险。本文探讨两个问题：医疗 AI 幻觉会带来哪些独特的伦理风险，以及哪些治理机制可以应对这些风险？本文以生物医学伦理四原则为分析工具，识别出四条风险路径：知情同意被削弱、医患信任被侵蚀、生命与健康受到伤害，以及责任分配不公。随后，本文引入负责任研究与创新（responsible research and innovation, RRI），构建由预见、包容、反思和响应构成的四维框架。本文的主要贡献在于，在医疗 AI 幻觉的具体情境中将生物医学伦理原则与 RRI 治理工具相结合，开发出一个跨越技术开发、临床应用和监管监督的闭环治理矩阵。这为医疗 AI 从技术可行性迈向伦理可信性提供了一条可操作路径。",
-  "day": "2026-11-04"
- },
- {
-  "title": "PhenoMe: An interactive AI framework for interpretable, microscopy-driven phenotyping",
-  "link": "https://www.biorxiv.org/content/10.64898/2026.10.29.762637v1?rss=1",
-  "date": "2026-11-03T00:00:00+00:00",
-  "source": "bioRxiv",
-  "source_group": "bioRxiv",
-  "home": "",
-  "evidence_hint": "预印本",
-  "thin_src": false,
-  "thin": false,
-  "badge": "DOI 10.64898/2026.10.29.762637",
-  "pop": null,
-  "id": "552c9fd6eeac",
-  "keep": true,
-  "zh_title": "PhenoMe：可解释的显微图像表型分析开源框架",
-  "summary": "bioRxiv 预印本发布开源、模型无关框架 PhenoMe，将基础模型提取的显微图像嵌入与定量图像属性、实验元数据结合，支持可视化、降维聚类与相似性检索等交互分析。",
-  "key_points": [
-   "开源且模型无关，兼容多种预训练基础模型嵌入",
-   "整合嵌入可视化、降维、聚类与相似性检索工作流",
-   "同时纳入定量图像属性与实验元数据",
-   "预印本，未经同行评审"
-  ],
-  "section": "影像与病理",
-  "type": "模型",
-  "tags": [
-   "多模态",
-   "可解释性"
-  ],
-  "evidence": "预印本",
-  "score": 5,
-  "reason": "新开源框架工具有基线意义，但无外部验证与对照，属值得一看档",
-  "processing": "model-enriched",
-  "abstract": "Extracting meaningful biological patterns from microscopy image datasets requires tools that quantitatively connect visual similarities and experimental context. Deep learning models, and in particular novel foundation models, have the capacity to translate images into high-dimensional embeddings that can better represent complex visual patterns. Using these complex representations analytically and linking them to experimental information, it is possible to build advanced exploratory and phenotyping capabilities. Here, we present PhenoMe, an open-source, model-agnostic framework to handle pretrained foundation model-derived image representations alongside quantitative image properties and experimental metadata. PhenoMe integrates multiple scriptable and interactive workflows for embedding space visualisation, dimensionality reduction and clustering, similarity-based comparison and retrieval of representative images for each phenotype, among others. It also supports correlation analyses that link the embedding structure to interpretable image properties. We demonstrate PhenoMe's capabilities on seven public microscopy datasets, ranging from cell painting assays, nanoscale synaptic images, drug-response analyses and dynamic cell-phenotyping. These case studies show how readily available image representations can support data contextualisation, curation and analysis. Through guided notebooks, reproducible configurations, extensible model wrappers and a napari plugin, PhenoMe makes representation-based microscopy exploration accessible to researchers without dedicated technical expertise. PhenoMe lays the groundwork for applying foundation models and representation learning to microscopy data analysis.",
-  "zh_abstract": "从显微图像数据集中提取有意义的生物学模式，需要能够将视觉相似性与实验背景定量关联起来的工具。深度学习模型，尤其是新型基础模型（foundation models），能够将图像转换为高维嵌入（embeddings），从而更好地表征复杂的视觉模式。通过分析性地使用这些复杂表征并将其与实验信息关联，可以构建先进的探索性和表型分析能力。在此，我们提出 PhenoMe，一个开源、模型无关的框架，用于处理预训练基础模型衍生的图像表征，以及定量图像属性和实验元数据。PhenoMe 整合了多个可脚本化和交互式工作流，用于嵌入空间可视化、降维与聚类、基于相似性的比较以及为每种表型检索代表性图像等。它还支持将嵌入结构与可解释图像属性关联的相关性分析。我们在七个公开显微图像数据集上展示了 PhenoMe 的能力，涵盖细胞 painting  assays、纳米尺度突触图像、药物反应分析和动态细胞表型分析。这些案例研究表明， readily available 图像表征如何支持数据情境化、整理和分析。通过引导式笔记本、可复现配置、可扩展模型包装器和 napari 插件，PhenoMe 使不具备专门技术专长的研究人员也能开展基于表征的显微图像探索。PhenoMe 为将基础模型和表征学习应用于显微图像数据分析奠定了基础。",
-  "day": "2026-11-04"
- },
- {
-  "title": "Benchmark of THReD: Evaluating an LLM Agent and Its Preprocessing Tools for Turning Electronic Health Records into AI-Ready Datasets",
-  "link": "https://arxiv.org/abs/2611.02484",
-  "date": "2026-11-02T03:58:54+00:00",
-  "source": "arXiv",
-  "source_group": "arXiv",
-  "home": "",
-  "evidence_hint": "预印本",
-  "thin_src": false,
-  "thin": false,
-  "badge": "arXiv 2611.02484",
-  "pop": null,
-  "id": "da5e06e423ce",
-  "keep": true,
-  "zh_title": "THReD基准：评估EHR预处理LLM智能体",
-  "summary": "预印本发布THReD基准，用141项任务、超2550次运行评估LLM智能体将电子病历转为AI-ready数据集的可靠性。",
-  "key_points": [
-   "7类141项任务，含提示注入与失败恢复",
-   "Claude Haiku 5.5首答完成率92.7%",
-   "所有步骤需用户确认后才执行"
-  ],
-  "section": "大模型与智能体",
-  "type": "论文",
-  "tags": [
-   "智能体",
-   "电子病历",
-   "基准"
-  ],
-  "evidence": "预印本",
-  "score": 5,
-  "reason": "针对临床数据预处理智能体的新基准，设计有新意但为预印本、单一模型评测",
-  "processing": "model-enriched",
-  "abstract": "LLM agents are increasingly built into data-analysis software, yet little evidence shows how reliably they preprocess clinical data or whether the tools they invoke give correct, reproducible output. We report a benchmark of THReD, a web-based system that turns electronic health record (EHR) extracts into AI-ready datasets through a chat agent whose proposed steps run only after user confirmation. The agent benchmark has 141 tasks (100 templates) in seven categories, including goal-level requests, failure recovery, requests calling for no action, schema variation and prompt injection through the data, on synthetic tables calibrated to a regional health information exchange; success is judged by checks on the produced data. Over 2,550 episodes with Claude Haiku 5.5 in four context configurations, the deployed agent completed 92.7% (95% CI 88.1-96.4) of tasks on its first answer, abstained on every advice request, recovered from every injected fault, and never proposed an action requested by planted text. Without the data profile, completion fell to 58.0%; goal-level requests were hardest (80.6%). Six experiments on real records of two chronic-disease cohorts and on synthetic data at scale validate the tools: 91-92% of inferred patient classes and 99.7-99.8% of inferred vital-sign labels were correct in masked reconstruction; a dictionary builder combining curated dictionaries with LLM suggestions mapped 99.0% of 2,208 raw variants correctly; all 2,176 replays of 128 saved pipelines gave byte-identical files under pinned dependencies; subgroup differences in inference accuracy vanished within facility and lookup key; and the same-day consolidation rule changed 90-day emergency revisit rates by up to 3.2 points without shifting cohort composition by more than one point. Processing time grew roughly linearly to 5.5 million records while the prompt stayed at about 13 thousand tokens.",
-  "zh_abstract": "LLM 智能体正越来越多地被内置到数据分析软件中，但很少有证据表明它们预处理临床数据的可靠性如何，或它们调用的工具是否给出正确、可复现的输出。我们报告了 THReD 的基准测试；THReD 是一个基于网络的系统，通过一个聊天智能体将电子健康记录（EHR）提取数据转换为可供 AI 使用的数据集，该智能体提出的步骤仅在用户确认后运行。该智能体基准测试包含七类共141项任务（100个模板），涵盖目标级请求、故障恢复、要求不采取行动的请求、模式变异以及通过数据进行的提示注入，测试基于校准至区域健康信息交换的合成表；成功与否由对生成数据的检查判定。在使用 Claude Haiku 5.5、四种上下文配置的超过2,550个回合中，已部署智能体在首次回答时完成了92.7%（95% CI 88.1-96.4）的任务，对每个建议请求均弃权，从每个注入故障中恢复，并且从未提出植入文本所请求的行动。在没有数据概况的情况下，完成率降至58.0%；目标级请求最难（80.6%）。在来自两个慢性病队列的真实记录以及规模化合成数据上进行的六项实验验证了这些工具：在掩码重建中，91-92%的推断患者类别和99.7-99.8%的推断生命体征标签是正确的；一个将精选词典与 LLM 建议相结合的词典构建器正确映射了2,208个原始变异中的99.0%；在固定依赖下，128个已保存流程的全部2,176次重放均产生字节完全相同的文件；推断准确性的亚组差异在机构与查找键内消失；同日合并规则使90天急诊复诊率变化最多达3.2个百分点，而未使队列构成变化超过1个百分点。处理时间随记录数增至550万条大致呈线性增长，而提示词保持在约1.3万个 token。",
-  "day": "2026-11-04"
- },
- {
-  "title": "Senate Draft Bill Seeks Inputs on Healthcare AI Oversight",
-  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU1VCd3NyV01jODBTMS1ET3FIRFk0TVk5cFl0XzE5TmpQQnhRVUZ0dW9GY1c2cG9LZXVPMl92WVhySTlDYVdXZ3hIcm1RQ0stYkpzSjd6LVNvVE9EaUh6Wll0amNnVzBlVTN3YXJobk9Odnk0ZDUyZE9nS21CY3dnOHhodU45LUNwUG5TSVpqc3h3Mllz?oc=5",
-  "date": "2026-11-03T22:08:00+00:00",
-  "source": "ExecutiveGov",
-  "source_group": "Google News · FDA AI",
-  "home": "https://www.executivegov.com",
-  "evidence_hint": "",
-  "thin_src": true,
-  "thin": true,
-  "badge": "",
-  "pop": null,
-  "id": "3bfb5dd62170",
-  "keep": true,
-  "zh_title": "美国参议院就医疗AI监管草案征求意见",
-  "summary": "据标题，美国参议院一份医疗AI监管草案正在公开征求意见。",
-  "key_points": [],
-  "section": "落地与监管",
-  "type": "监管",
-  "tags": [
-   "监管政策"
-  ],
-  "evidence": "新闻",
-  "score": 5,
-  "reason": "立法草案征求意见属监管实质进展，但仅有标题、细节缺失，限6分内取下档",
-  "processing": "model-enriched",
-  "day": "2026-11-04"
- },
- {
-  "title": "Palantir医疗AI平台遭质疑：29家NHS信托机构或未真正使用-人工智能",
-  "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5jaFkzUTFSQ2tsOGp4Rll6TmtZTkQyQmtsR0NpRU96MjJrR0J0elh1Q1kzZTFxZjB3Q3gzcF8zWThrZ3J1NlphbWZhQlRjRFVhcTJiQnRJNGJPTFRLd3c?oc=5",
-  "date": "2026-11-03T13:46:02+00:00",
-  "source": "至顶网",
-  "source_group": "Google News · 中文医疗AI",
-  "home": "https://www.zhiding.cn",
-  "evidence_hint": "",
-  "thin_src": true,
-  "thin": true,
-  "badge": "",
-  "pop": null,
-  "id": "1cbca4a188db",
-  "keep": true,
-  "zh_title": "Palantir医疗AI平台遭质疑：29家NHS信托或未实际使用",
-  "summary": "据标题，报道质疑Palantir医疗AI平台在29家NHS信托机构的实际使用情况。",
-  "key_points": [],
-  "section": "落地与监管",
-  "type": "新闻",
-  "tags": [
-   "临床落地",
-   "监管政策"
-  ],
-  "evidence": "新闻",
-  "score": 5,
-  "reason": "涉及大规模部署真实使用与治理争议，但仅有标题无证据细节，属值得一看档",
-  "processing": "model-enriched",
-  "day": "2026-11-04"
- },
- {
-  "title": "Midstream Health nabs $20M series A to help hospitals recover lost margin",
-  "link": "https://www.fiercehealthcare.com/ai-and-machine-learning/midstream-health-nabs-20m-ai-financial-platform-improve-hospital-margins",
-  "date": "2026-11-04T03:05:31.110010+00:00",
-  "source": "Fierce Healthcare",
-  "source_group": "Fierce Healthcare",
-  "home": "",
-  "evidence_hint": "",
-  "thin_src": false,
-  "thin": false,
-  "badge": "",
-  "pop": null,
-  "id": "6f5cba6e06cd",
-  "keep": true,
-  "zh_title": "Midstream Health获2000万美元A轮融资",
-  "summary": "初创公司Midstream Health获2000万美元A轮融资，用AI帮助医院从合同与交易中找回既有利润空间。",
-  "key_points": [
-   "A轮融资2000万美元",
-   "定位为医院挽回已赚取利润",
-   "属营收管理而非临床AI"
-  ],
-  "section": "产业动态",
-  "type": "融资",
-  "tags": [
-   "融资与并购"
-  ],
-  "evidence": "新闻",
-  "score": 4,
-  "reason": "小额融资且偏医院营收管理，AI临床相关性有限，属增量动态",
-  "processing": "model-enriched",
-  "abstract": "Health systems are losing margins they’ve already earned, according to Sumit Kadakia, CEO and co-founder of Midstream Health. | Health systems are losing margins they’ve already earned, according to Sumit Kadakia, CEO and co-founder of Midstream Health. The startup bets that artificial intelligence can improve hospital margins by finding money that is already embedded in contracts and transactions.",
-  "zh_abstract": "Midstream Health 首席执行官兼联合创始人 Sumit Kadakia 表示，医疗系统正在失去它们本已赚到的利润。| Midstream Health 首席执行官兼联合创始人 Sumit Kadakia 表示，医疗系统正在失去它们本已赚到的利润。这家初创公司押注人工智能能够通过找出已嵌入合同和交易中的资金，来改善医院的利润率。",
-  "day": "2026-11-04"
- },
- {
-  "title": "Comparing Machine Learning Methods for Detecting Caregiver Burden in Transcribed Conversations with Clinicians",
-  "link": "https://www.medrxiv.org/content/10.64898/2026.10.30.26366925v1?rss=1",
-  "date": "2026-11-02T00:00:00+00:00",
-  "source": "medRxiv",
-  "source_group": "medRxiv",
-  "home": "",
-  "evidence_hint": "预印本",
-  "thin_src": false,
-  "thin": false,
-  "badge": "DOI 10.64898/2026.10.30.26366925",
-  "pop": null,
-  "id": "68525908265d",
-  "keep": true,
-  "zh_title": "临床对话转写中照护者负担检测方法比较",
-  "summary": "medRxiv 预印本在 COPE in PACE 研究的去标识照护者—临床医生对话转写中比较四种机器学习与 LLM 方法的负担检测效果。",
-  "key_points": [
-   "以 Zarit 负担评分为参照标签",
-   "LLM 提示 precision/F1 为 0.43/0.60",
-   "朴素基线 precision/F1 为 0.40/0.57"
-  ],
-  "section": "大模型与智能体",
-  "type": "论文",
-  "tags": [
-   "临床NLP",
-   "心理健康"
-  ],
-  "evidence": "预印本",
-  "score": 4,
-  "reason": "预印本小规模方法比较，提升幅度有限，无外部验证，属增量档",
-  "processing": "model-enriched",
-  "abstract": "Dementia caregivers' elevated burden is associated with earlier patient institutionalization and greater caregiver morbidity, yet no standardized, objective method exists for detecting burden during routine clinical encounters. We compared four machine learning and AI approaches for detecting caregiver burden in de-identified caregiver-clinician transcripts from the COPE in PACE study using Zarit burden scores. A naive baseline predicting burden in every transcript achieved precision/F1 = 0.40/0.57. LLM prompting achieved precision/F1 = 0.43/0.60. Weak supervision achieved precision/F1 = 0.48/0.58. The fully supervised model, trained on sentence-level labels with only 1.1% burden-positive sentences, achieved precision/F1=0.19/0.25; this result is not directly comparable because of different labels and units of analysis. LLM prompting modestly outperformed weak supervision and naive baseline without fine-tuning, while class imbalance limited fully supervised sentence-level classification. Larger annotated corpora and refined labeling strategies are needed for clinical deployment.",
-  "zh_abstract": "痴呆照护者的负担升高与患者更早被机构化安置以及照护者发病率更高相关，然而在常规临床接触中尚无标准化、客观的方法来检测负担。我们使用Zarit负担评分，在COPE in PACE研究中去标识化的照护者-临床医生转录文本中，比较了四种机器学习和AI方法检测照护者负担。一个对每份转录文本都预测存在负担的朴素基线达到精确率/F1 = 0.40/0.57。LLM提示达到精确率/F1 = 0.43/0.60。弱监督达到精确率/F1 = 0.48/0.58。全监督模型在句子级标签上训练，其中仅1.1%的句子为负担阳性，达到精确率/F1=0.19/0.25；由于标签和分析单位不同，该结果不能直接比较。LLM提示无需微调即小幅优于弱监督和朴素基线，而类别不平衡限制了全监督句子级分类。临床部署需要更大的标注语料库和更精细的标注策略。",
-  "day": "2026-11-04"
- },
- {
-  "title": "Tennessee orthopedic practice cuts surgical coding costs 80% with AI",
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUDRQa1BIOE5FQ1FyNkxiWndjWmRCOXhnUEdmR0ExMkFYTTF6aEdBTkdpUXBIOXVhTzQ2WUs2c1lPdERobmgyNVhPZnBJMHAwZ2ZDSXFGaG1ORFVhYVBJVUx0M0ZsbzVMd1pYd09KYjJScGlLNXk3MzMyUEo1OXgtbFUzYkFvdVNTaWNOMG0waTRJWkNkcHJCWG5Sdk9RSWtvVUE?oc=5",
-  "date": "2026-11-03T16:24:01+00:00",
-  "source": "Healthcare IT News",
-  "source_group": "Google News · 行业媒体",
-  "home": "https://www.healthcareitnews.com",
-  "evidence_hint": "",
-  "thin_src": true,
-  "thin": true,
-  "badge": "",
-  "pop": null,
-  "id": "93c165ed4a0e",
-  "keep": true,
-  "zh_title": "美国田纳西州骨科诊所称AI使手术编码成本降八成",
-  "summary": "据标题，美国田纳西州一家骨科诊所借助AI将手术编码成本削减80%。",
-  "key_points": [],
-  "section": "落地与监管",
-  "type": "新闻",
-  "tags": [
-   "临床落地"
-  ],
-  "evidence": "新闻",
-  "score": 3,
-  "reason": "单机构成本节约宣传性报道，仅有标题无细节，属增量档",
-  "processing": "model-enriched",
-  "day": "2026-11-04"
- },
- {
-  "title": "Mental Health Care Was Never Built for Everyone — AI Won’t Fix That",
-  "link": "https://medcitynews.com/2026/11/mental-health-care-was-never-built-for-everyone-ai-wont-fix-that/",
-  "date": "2026-11-02T14:07:00+00:00",
-  "source": "MedCity News",
-  "source_group": "MedCity News",
-  "home": "",
-  "evidence_hint": "",
-  "thin_src": false,
-  "thin": false,
-  "badge": "",
-  "pop": null,
-  "id": "637d3bf87832",
-  "keep": true,
-  "zh_title": "观点：AI 无法修补心理健康服务的不公平设计",
-  "summary": "MedCity News 评论指出，企业在心理健康领域快速嵌入 AI，却未审视既有标准，可能把边缘群体长期遭遇的系统性问题固化进工具。",
-  "key_points": [
-   "企业加速将 AI 嵌入心理健康服务",
-   "未检验的既有标准可能被编码进工具",
-   "关注边缘群体的系统性公平问题"
-  ],
-  "section": "落地与监管",
-  "type": "观点",
-  "tags": [
-   "心理健康",
-   "公平与安全"
-  ],
-  "evidence": "新闻",
-  "score": 3,
-  "reason": "常规评论文章，无新数据或方法，属增量档",
-  "processing": "model-enriched",
-  "abstract": "Companies aren’t slowing down to ask if AI is ready for mental health; they’re racing to build it in. Encoding the same unexamined standards into these tools means repeating the systemic issues marginalized groups have lived with for far too long. The post Mental Health Care Was Never Built for Everyone — AI Won’t Fix That appeared first on MedCity News .",
-  "zh_abstract": "企业并没有慢下来询问 AI 是否已为心理健康做好准备；它们正竞相将其构建进去。将这些未经审视的相同标准编码进这些工具，意味着重复边缘群体长期以来所承受的系统性问题。文章《心理健康照护从未为所有人而建——AI 也无法修复这一点》最初发表于 MedCity News。",
-  "day": "2026-11-04"
- },
- {
-  "title": "lexthirteen-ai/orinyx-mcp",
-  "link": "https://github.com/lexthirteen-ai/orinyx-mcp",
-  "date": "2026-10-28T21:43:57Z",
-  "pop": "★ 5",
-  "image": "https://avatars.githubusercontent.com/u/68760578?v=4",
-  "shot": "https://opengraph.githubassets.com/1/lexthirteen-ai/orinyx-mcp",
-  "source": "GitHub",
-  "source_group": "GitHub",
-  "home": "",
-  "evidence_hint": "",
-  "thin_src": false,
-  "thin": false,
-  "badge": "",
-  "id": "fe52c7e5615c",
-  "keep": true,
-  "zh_title": "Orinyx MCP：对照FDA标签评测医疗AI智能体",
-  "summary": "GitHub 上发布官方 Orinyx MCP 服务器，用于依据带引用的 FDA 标签测试医疗健康 AI 智能体，判定过程确定性强、不在裁决环节调用大模型。",
-  "key_points": [
-   "面向医疗 AI 智能体的合规评测工具",
-   "以带引用的 FDA 标签作为对照依据",
-   "裁决过程不依赖大模型，强调确定性"
-  ],
-  "section": "落地与监管",
-  "type": "模型",
-  "tags": [
-   "智能体",
-   "基准"
-  ],
-  "evidence": "新闻",
-  "score": 3,
-  "reason": "仅仓库简介、信息有限，属工具类小更新档",
-  "processing": "model-enriched",
-  "abstract": "Official Orinyx MCP server: test healthcare AI agents against cited FDA labels. Deterministic, no LLM in the verdict. (language: Python, homepage: https://orinyx.io/developers, topics: ai-agents, clinical-ai, fda, healthcare-ai, llm-evaluation, mcp, mcp-server, model-context-protocol, python)",
-  "zh_abstract": "官方 Orinyx MCP 服务器：针对引用的 FDA 标签测试医疗保健 AI 代理。确定性，裁决中不使用 LLM。（语言：Python，主页：https://orinyx.io/developers，主题：ai-agents、clinical-ai、fda、healthcare-ai、llm-evaluation、mcp、mcp-server、model-context-protocol、python）",
-  "day": "2026-11-04"
  }
 ]

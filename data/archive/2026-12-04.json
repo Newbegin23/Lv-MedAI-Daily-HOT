@@ -425,7 +425,8 @@
 "processing": "model-enriched",
 "day": "2026-12-04",
 "abstract_days": [
-"2026-12-04"
+"2026-12-04",
+"2026-12-05"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -670,7 +671,13 @@
 "score": 5,
 "reason": "监管基础设施合同而非批准，标题信息有限，属值得一看档",
 "processing": "model-enriched",
-"day": "2026-12-04"
+"day": "2026-12-04",
+"also": [
+{
+"source": "AI Weekly",
+"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMk1lR215TnI5MUs1ODE4elU4eGFBUGE3SkZlcWpUSDFfVmxhcmJxbHQwLS1SREZCTHpLRkl1RHl5b2hsU09kWUd4RTIxcHVtZUw3US04cFVyb3Y2RzJxNHBQaFpCQmJGakUwZjNBQXpXdlhnZzdVU1N3dWxkU21pSzBCT2Fjc1J2Zmcxcw?oc=5"
+}
+]
 },
 {
 "title": "litert-community/medgemma-2-e4b-it-litert-lm",

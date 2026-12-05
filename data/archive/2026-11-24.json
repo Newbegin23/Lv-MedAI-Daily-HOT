@@ -347,7 +347,13 @@
 "score": 3,
 "reason": "标题仅表达观点，无研究数据或方法细节，属常规观点文章档",
 "processing": "model-enriched",
-"day": "2026-11-24"
+"day": "2026-11-24",
+"also": [
+{
+"source": "Technology Org",
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUlR1M2dXOHl1ZkwzX3ZBQk5JZEFHQjJMRlotRWdXMGk0OXVib2tmcm9wVWpvY2VCMWtQT24yWmMwUnNVZEdlT25IWHlTQnM5Wnk2VjRlWi1TOXZXT3UwS0xQbWVoZDllMXNvdS1vSDV2MGVjU3pmVVgtRGxDSEFraFJ5VzNBcE1zMDFtRGNCajZNNk5GcXlQbkY3RFY2bXMzR3FRbg?oc=5"
+}
+]
 },
 {
 "title": "生物药集采正式启幕；AI新方法或有助优化败血症急诊救治流程",

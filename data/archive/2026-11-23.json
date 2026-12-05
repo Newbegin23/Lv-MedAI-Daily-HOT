@@ -33,7 +33,13 @@
 "processing": "model-enriched",
 "abstract": "Patient portal messaging carries a substantial share of outpatient communication, and rising message volume has slowed clinical response to urgent concerns embedded in routine traffic. Whether large language models (LLMs) can triage these messages, and whether locally hosted open-weight models can match cloud-hosted ones, remains unclear. We evaluated six LLMs (GPT-4o, GPT-5, GPT-5 Mini, Llama 4 Scout, GPT-OSS 20B, Gemma 3 27B) against a physician reference standard in three cohorts: 500 primary care messages enriched for urgent cases, 503 epilepsy clinic messages from the same health system, and 300 patient-authored messages from public platforms outside it. Under Majority adjudication in primary care, GPT-5 missed no urgent message, and four of six models, including one deployable on-premises, reached sensitivity 0.97 or higher and negative predictive value 0.98 or higher. Rank ordering held across cohorts. Both cloud-hosted and on-premise LLMs can rule out urgent messages with high sensitivity, though specificity remained limited.",
 "zh_abstract": "患者门户消息（patient portal messaging）在门诊沟通中占有相当大的比例，而消息量的上升已减缓临床对常规信息流中紧急关切的响应。大型语言模型（LLMs）能否对这些消息进行分诊，以及本地托管的开放权重模型能否与云端托管模型相匹敌，仍不明确。我们在三个队列中，参照医生参考标准评估了六种 LLM（GPT-4o、GPT-5、GPT-5 Mini、Llama 4 Scout、GPT-OSS 20B、Gemma 3 27B）：500 条针对紧急病例富集的初级保健消息、来自同一医疗系统的 503 条癫痫门诊消息，以及来自该系统之外公共平台的 300 条患者撰写消息。在初级保健的多数裁决（Majority adjudication）下，GPT-5 未漏掉任何紧急消息，六种模型中有四种（包括一种可本地部署的模型）达到灵敏度 0.97 或更高、阴性预测值 0.98 或更高。排序在各队列中保持一致。云端托管和本地部署的 LLM 均能以高灵敏度排除紧急消息，但特异度仍有限。",
-"day": "2026-11-23"
+"day": "2026-11-23",
+"also": [
+{
+"source": "PubMed · JMIR medical informatics",
+"link": "https://pubmed.ncbi.nlm.nih.gov/43138608/"
+}
+]
 },
 {
 "title": "Epidemiology-informed graph neural networks for predicting and interpreting transmissible hospital-acquired infections",

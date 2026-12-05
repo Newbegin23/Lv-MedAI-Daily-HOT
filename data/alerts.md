@@ -1,9 +1,9 @@
 以下数据源连续 3 次以上抓取为 0：
 
-- Cell Reports Medicine: 连续 18 次，最近错误: None
-- Google News · AI 公司动态: 连续 8 次，最近错误: None
-- FDA 新闻稿: 连续 71 次，最近错误: None
-- EMA: 连续 71 次，最近错误: None
-- WHO: 连续 71 次，最近错误: None
+- Cell Reports Medicine: 连续 19 次，最近错误: None
+- Google News · AI 公司动态: 连续 9 次，最近错误: None
+- FDA 新闻稿: 连续 72 次，最近错误: None
+- EMA: 连续 72 次，最近错误: None
+- WHO: 连续 72 次，最近错误: None
 
-(run 2026-12-04T11:36:17.829946+00:00)
+(run 2026-12-05T04:35:31.105917+00:00)
