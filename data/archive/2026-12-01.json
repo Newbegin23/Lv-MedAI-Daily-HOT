@@ -33,7 +33,13 @@
 "processing": "model-enriched",
 "abstract": "Digital organs are artificial intelligence frameworks that learn to forecast disease progression from large-scale clinical and molecular data, and represent a promising approach for predicting the long-term course of complex, multifactorial diseases in individual patients. Here we present a digital organ for the prostate, the digital prostate model (DPM). Our DPM was developed and evaluated using data from over 200,000 individuals from a large multi-centre consortium and externally validated on public datasets; it integrates clinical records, multi-omics, magnetic resonance imaging and digital pathology into a single model spanning the full spectrum of prostate health. The model was highly accurate in diagnosis, staging, prediction of future disease onset, patient-specific treatment efficacy and stratified long-term cancer prognosis, and further largely retained performance on external validation. More broadly, the DPM provides a generalizable blueprint for organ-specific digital models, pointing towards more personalized, data-driven clinical decision-making across medicine.",
 "zh_abstract": "数字器官是人工智能框架，可从大规模临床和分子数据中学习以预测疾病进展，是预测个体患者复杂、多因素疾病长期病程的一种有前景的方法。在此，我们提出了前列腺的数字器官——数字前列腺模型（digital prostate model，DPM）。我们的DPM使用来自大型多中心联盟的20多万人的数据进行开发和评估，并在公共数据集上进行外部验证；它将临床记录、多组学、磁共振成像和数字病理整合到一个涵盖前列腺健康全谱的单一模型中。该模型在诊断、分期、未来疾病发作预测、患者特异性治疗疗效以及分层长期癌症预后方面高度准确，并且在外部验证中进一步大体保持了性能。更广泛地说，DPM为器官特异性数字模型提供了可推广的蓝图，指向整个医学领域更个性化、数据驱动的临床决策。",
-"day": "2026-12-01"
+"day": "2026-12-01",
+"also": [
+{
+"source": "PubMed · Nature biomedical engineering",
+"link": "https://pubmed.ncbi.nlm.nih.gov/43120043/"
+}
+]
 },
 {
 "title": "A blinded randomized non-inferiority evaluation of artificial intelligence-generated replies to patient-portal messages in adult neurology.",
@@ -174,7 +180,8 @@
 "2026-12-01",
 "2026-12-03",
 "2026-12-04",
-"2026-12-05"
+"2026-12-05",
+"2026-12-06"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },

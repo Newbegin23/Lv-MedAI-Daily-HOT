@@ -426,9 +426,16 @@
 "day": "2026-12-04",
 "abstract_days": [
 "2026-12-04",
-"2026-12-05"
+"2026-12-05",
+"2026-12-06"
 ],
-"abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
+"abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID",
+"also": [
+{
+"source": "PubMed · Medical image analysis",
+"link": "https://pubmed.ncbi.nlm.nih.gov/43131603/"
+}
+]
 },
 {
 "title": "Beyond Competence: On the Delegability of Expert Work to AI Agents A Study in Clinical Research",
@@ -777,7 +784,13 @@
 "score": 4,
 "reason": "专科大模型产品发布，无外部验证与细节，属增量档",
 "processing": "model-enriched",
-"day": "2026-12-04"
+"day": "2026-12-04",
+"also": [
+{
+"source": "新浪网",
+"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xTk40N0ZTd1kzNm4yc2VROFVYYWxuQ3JMdVczb0lYRXpWZ25DQmVmVFpyeG5wNzhKR1BlcmwybDBzUWU0akFfVmhodk14bTQ1RGVkRHNZZTJybzU1MGJ2bkp6Y3FiUTNLVWxzVEplazRFd2lPVmozYURvcmNCMk0?oc=5"
+}
+]
 },
 {
 "title": "juntaoJianggavin/Radev",
