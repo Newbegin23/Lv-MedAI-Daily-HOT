@@ -269,7 +269,13 @@
 "score": 5,
 "reason": "监管层面对AI器械上市后监测的实质动作，但仅有标题，信息量有限",
 "processing": "model-enriched",
-"day": "2026-12-06"
+"day": "2026-12-06",
+"also": [
+{
+"source": "Today's Medical Developments",
+"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbkY1cEpxR3dYZlhFU2MxNTRsZGFUaXdHSU9iOFZoWDlBV0N1ZTFiM1FzS3phVF9HVWlzV1haS0lBbWFnWnJSa2pGQzhwMXBDN2xHLWRCeGZxdlRJNUlnT3VIay05bnZoVjVhYmw5YWpQTzZrUkd1QnRkYlk5SExPNms3UTZkY1RBWGZudEQwdjdaenNINUVkREo1LUg4MUN4dlZybmRhLXBEY2FlaHhCZ1N0WmViSVcteElZ?oc=5"
+}
+]
 },
 {
 "title": "Artificial intelligence applications in hepatocellular carcinoma: current evidence, clinical implications, and future directions.",

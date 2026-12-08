@@ -136,7 +136,8 @@
 "processing": "model-enriched",
 "day": "2026-12-07",
 "abstract_days": [
-"2026-12-07"
+"2026-12-07",
+"2026-12-08"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -250,7 +251,13 @@
 "processing": "model-enriched",
 "abstract": "Hugging Face model; tags: gguf, quantized, image-text-to-text, base_model:google/medgemma-2-26B-A4B-it, base_model:quantized:google/medgemma-2-26B-A4B-it, license:other, endpoints_compatible, region:us, conversational",
 "zh_abstract": "Hugging Face 模型；标签：gguf、quantized、image-text-to-text、base_model:google/medgemma-2-26B-A4B-it、base_model:quantized:google/medgemma-2-26B-A4B-it、license:other、endpoints_compatible、region:us、conversational",
-"day": "2026-12-07"
+"day": "2026-12-07",
+"also": [
+{
+"source": "Hugging Face",
+"link": "https://huggingface.co/ggml-org/medgemma-2-E4B-it-GGUF"
+}
+]
 },
 {
 "title": "IyadSultan/medgemma2_tutorial",
