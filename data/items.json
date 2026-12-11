@@ -1,5 +1,328 @@
 [
  {
+  "title": "A reasoning large language model for rare-disease diagnosis: a randomized AI physician-assistance trial.",
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43161440/",
+  "date": "2026-12-09T00:00:00+00:00",
+  "badge": "DOI 10.1038/s41591-026-04765-0",
+  "source": "PubMed · Nature medicine",
+  "source_group": "PubMed",
+  "home": "",
+  "evidence_hint": "同行评审",
+  "thin_src": false,
+  "thin": false,
+  "pop": null,
+  "id": "975d7137b1a4",
+  "also": [
+   {
+    "source": "Nature Medicine",
+    "link": "https://www.nature.com/articles/s41591-026-04765-0"
+   }
+  ],
+  "keep": true,
+  "zh_title": "开源推理大模型 RaDaR 用于罕见病诊断",
+  "summary": "Nature Medicine 发表开源 320 亿参数推理模型 RaDaR，训练于近 5 万真实文本与 10 万余合成病例，在 4 个外部验证集及随机化 AI 辅助试验中评估。",
+  "key_points": [
+   "开源 32B 参数，经推理蒸馏与偏好优化训练",
+   "4 个外部验证集上优于评测的开源模型",
+   "含回顾性队列与随机化医师辅助试验"
+  ],
+  "section": "大模型与智能体",
+  "type": "模型",
+  "tags": [
+   "医学大模型",
+   "临床决策支持"
+  ],
+  "evidence": "同行评审",
+  "score": 8,
+  "reason": "同行评审+多外部验证集+随机化辅助试验+开源权重，属重要档",
+  "processing": "model-enriched",
+  "abstract": "[Nature medicine] Rare diseases affect millions of individuals worldwide, yet timely diagnosis remains a major public health challenge. Although large language models (LLMs) have shown promise for supporting rare-disease diagnosis, current models are constrained by insufficient clinical deployability, limited clinically grounded evidence and scarce training data. Here we present RaDaR (Rare Disease Navigator), an open-source reasoning LLM (32 billion parameters) for rare-disease diagnosis. RaDaR was trained on 49,170 publicly available free-text cases and 104,666 synthetic cases using reasoning distillation and direct preference optimization. RaDaR showed the strongest performance among evaluated open-source models, including 671-billion-parameter DeepSeek-R1, across public benchmarks and four external validation datasets. In a retrospective cohort study, RaDaR ranked the final diagnosis in the top five suggested diagnoses before documentation of clinical suspicion of that diagnosis in 61.1% of cases. The mean interval between the first RaDaR suggestion of the final diagnosis and the first documented clinical suspicion of that diagnosis was 1.9 months, corresponding to 50.2% of the interval from first presentation to clinical suspicion of the diagnosis within the participating center. In a randomized physician-assistance trial, RaDaR assistance improved physicians' rare-disease diagnostic accuracy, the primary outcome, by 21.4 percentage points as compared with internet search alone (P < 0.0001). Ablation studies suggested that synthetic data provided a useful training signal for long-tail rare diseases, with a monotonic scaling trend within the tested data range. Together, these results demonstrate that RaDaR provides a deployable rare-disease reasoning model and a reproducible development framework for diagnostic AI under conditions of data scarcity. Chinese Clinical Trial Registry identifier: ChiCTR2500115619 .",
+  "zh_abstract": "《自然·医学》罕见病影响全球数百万个体，但及时诊断仍是一项重大公共卫生挑战。尽管大型语言模型（LLMs）已显示出支持罕见病诊断的前景，但当前模型受限于临床可部署性不足、有临床依据的证据有限以及训练数据稀缺。在此，我们提出RaDaR（Rare Disease Navigator），一个用于罕见病诊断的开源推理LLM（320亿参数）。RaDaR使用推理蒸馏和直接偏好优化，在49,170个公开可用的自由文本病例和104,666个合成病例上进行了训练。在公共基准和四个外部验证数据集上，RaDaR在受评估的开源模型中表现出最强性能，包括6710亿参数的DeepSeek-R1。在一项回顾性队列研究中，在临床怀疑某最终诊断被记录之前，RaDaR在61.1%的病例中将该最终诊断列入前五位建议诊断。RaDaR首次建议最终诊断与首次记录对该诊断的临床怀疑之间的平均间隔为1.9个月，相当于在参与中心内从首次就诊到临床怀疑该诊断的间隔的50.2%。在一项随机医师辅助试验中，与仅使用互联网搜索相比，RaDaR辅助将医师的罕见病诊断准确性（主要结局）提高了21.4个百分点（P < 0.0001）。消融研究表明，合成数据为长尾罕见病提供了有用的训练信号，在测试数据范围内呈单调扩展趋势。总之，这些结果表明，RaDaR提供了一种可部署的罕见病推理模型，以及在数据稀缺条件下用于诊断AI的可重复开发框架。中国临床试验注册中心标识符：ChiCTR2500115619。",
+  "day": "2026-12-11"
+ },
+ {
+  "title": "MHRA seeks views on software and AI medical devices improvements",
+  "link": "https://www.gov.uk/government/news/mhra-seeks-views-on-software-and-ai-medical-devices-improvements",
+  "date": "2026-12-11T10:01:47+00:00",
+  "source": "MHRA",
+  "source_group": "MHRA",
+  "home": "",
+  "evidence_hint": "",
+  "thin_src": false,
+  "thin": false,
+  "badge": "",
+  "pop": null,
+  "id": "ad0ca744535f",
+  "_abs_err": "page: no abstract in meta (79773 bytes; title: MHRA seeks views on software and AI medical devices improvem; text: MHRA seeks views on software and AI medical devices improvements - GOV.UK \"> Cookies on GOV.UK We us)",
+  "keep": true,
+  "zh_title": "MHRA就软件与AI医疗器械改进征求意见",
+  "summary": "MHRA发布预定变更控制计划草案指南，就软件和AI医疗器械改进征求意见。",
+  "key_points": [
+   "草案聚焦预定变更控制计划",
+   "系政府回应后的首项承诺",
+   "面向各方公开征求意见"
+  ],
+  "section": "落地与监管",
+  "type": "监管",
+  "tags": [
+   "监管政策",
+   "医疗器械"
+  ],
+  "evidence": "新闻",
+  "score": 7,
+  "reason": "监管机构发布AI医疗器械指南草案，属重要监管进展档",
+  "processing": "model-enriched",
+  "day": "2026-12-11"
+ },
+ {
+  "title": "Physical Limits to AI Substitution across Physician Specialties — Implications for the Physician Workforce",
+  "link": "https://ai.nejm.org/doi/full/10.1056/AIp2600957?af=R&rss=currentIssue",
+  "date": "2026-11-04T06:00:00+00:00",
+  "source": "NEJM AI",
+  "source_group": "NEJM AI",
+  "home": "",
+  "evidence_hint": "同行评审",
+  "thin_src": false,
+  "thin": false,
+  "badge": "DOI 10.1056/AIp2600957",
+  "pop": null,
+  "id": "865d4337999b",
+  "_abs_err": "page: HTTP Error 403: Forbidden",
+  "keep": true,
+  "zh_title": "AI替代医生的物理边界：各专科分析",
+  "summary": "基于2023年Medicare Part B约450亿美元、58.9万名医生理赔数据，按服务是否需当面身体接触分类，估算各专科可被AI替代的上限。",
+  "key_points": [
+   "分析近589,648名医生、56个专科的账单服务",
+   "按是否需身体接触区分，排除E&M门诊",
+   "皮肤科、骨科等操作类专科替代空间小",
+   "非E&M工作中物理性占比随培训年限上升"
+  ],
+  "section": "落地与监管",
+  "type": "论文",
+  "tags": [
+   "临床落地",
+   "监管政策"
+  ],
+  "evidence": "同行评审",
+  "score": 6,
+  "reason": "全国理赔大数据描述性分析，视角新颖，但无AI性能验证，属值得一看档",
+  "processing": "model-enriched",
+  "day": "2026-12-11",
+  "abstract": "AbstractAI can already interpret medical images, draft diagnostic assessments, and converse with patients - fueling predictions that it will replace physicians. Yet software cannot physically examine, biopsy, or operate on a patient, so the share of a specialty's work that requires in-person physical interaction sets a ceiling on how much of it AI alone could replace. Analyzing 2023 Medicare Part B claims - nearly US$45 billion in payments to 589,648 physicians across 56 specialties - we classify each billed service by whether it requires physical contact, setting aside evaluation and management (E&M) visits. The share of non-E&M work that is physical, and thus protected at present from AI substitution, varies widely across specialties and increases in the length of postgraduate training: Procedural fields such as dermatology and orthopedic surgery are largely shielded. Only about one fifth of all payments go to non-E&M services with no physical barrier to AI substitution. Physicians, however, concentrate in E&M-heavy specialties - family and internal medicine - where physical protection, as we measure it, is low. The fields most accessible as career paths and most needed to relieve primary care shortages thus face the greatest uncertainty, because AI could impact their work as either a substitute or a complement - an outcome shaped as much by how AI is designed, deployed, and reimbursed as by the technology itself.",
+  "zh_abstract": "AI已经能够解读医学图像、起草诊断评估并与患者交谈——这助长了其将取代医生的预测。然而，软件无法对患者进行体格检查、活检或手术，因此，一个专科中需要面对面身体接触的工作所占比例，为AI单独所能替代的工作份额设定了上限。通过分析2023年Medicare Part B索赔数据——向56个专科的589,648名医生支付的近450亿美元——我们根据每项计费服务是否需要身体接触对其进行分类，并将评估与管理（evaluation and management, E&M）就诊排除在外。非E&M工作中需要身体接触、因而目前可免受AI替代的工作占比，在不同专科之间差异很大，并随毕业后培训时长增加而上升：皮肤科和骨科手术等操作类领域在很大程度上受到保护。全部支付中仅约五分之一流向不存在AI替代物理障碍的非E&M服务。然而，医生集中于E&M占比高的专科——家庭医学和内科——按我们的衡量，这些专科的物理保护程度较低。因此，那些最容易作为职业路径进入、且最需要用来缓解初级保健短缺的领域，面临着最大的不确定性，因为AI可能以替代者或补充者的方式影响其工作——这一结果既取决于技术本身，也同样取决于AI如何被设计、部署和支付。"
+ },
+ {
+  "title": "Health system experiences with using artificial intelligence-generated draft replies to patient messages.",
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43148506/",
+  "date": "2026-12-07T00:00:00+00:00",
+  "badge": "DOI 10.1093/jamia/ocag209",
+  "source": "PubMed · Journal of the American Medical Informatics Association : JAMIA",
+  "source_group": "PubMed · 重点期刊",
+  "home": "",
+  "evidence_hint": "同行评审",
+  "thin_src": false,
+  "thin": false,
+  "pop": null,
+  "id": "8d4271327334",
+  "keep": true,
+  "zh_title": "健康系统使用AI生成患者消息草稿回复的经验",
+  "summary": "JAMIA横断面调查105名健康系统实施者，描述AI生成患者消息草稿的使用经验、投资与障碍。",
+  "key_points": [
+   "调查覆盖64家机构105名回复者",
+   "关注预期投资与监测实践",
+   "报告实施障碍与改进需求"
+  ],
+  "section": "落地与监管",
+  "type": "论文",
+  "tags": [
+   "临床NLP",
+   "临床落地",
+   "生成模型"
+  ],
+  "evidence": "同行评审",
+  "score": 5,
+  "reason": "实施经验调查，样本中等，无临床结局，属值得一看档",
+  "processing": "model-enriched",
+  "abstract": "[Journal of the American Medical Informatics Association : JAMIA] To characterize experiences, anticipated future investment, monitoring practices, and implementation barriers among health-system implementers of artificial intelligence-generated draft replies (AI-GDRs) to patient messages. We conducted a cross-sectional survey (December 2024-February 2025) of a nonprobability convenience sample of health-system leaders and implementation-team members at institutions with AI-GDRs in active clinical use. The primary outcome was anticipated investment in AI-GDRs vs other patient-facing generative AI (GenAI) tools, a single unanchored comparator (0-100 scale). Secondary outcomes included perceived benefits and costs, monitoring, implementation barriers, and desired improvements. We analyzed 105 responses (15.3% of 688 invited individuals) from 64 institutions (34.0% of 188). Anticipated investment was lower for AI-GDRs than other patient-facing GenAI tools (median [IQR], 70 [50, 81] vs 72 [60, 90]; P < .001). Variation occurred mainly within institutions (intraclass correlation coefficient, 12.7%). Primary outcome findings were robust to institution-level and 1-respondent-per-institution sensitivity analyses. Improved patient communication was the strongest perceived benefit; financial outcomes the only net cost. Leading barriers were draft quality and style, monitoring, and user adoption; personalization was the most-requested improvement. Qualitative and quantitative patient feedback were unused by 76.3% and 82.5% of respondents; 45.3% performed no benchmarking. Respondents' caution toward AI-GDRs reflected sociotechnical constraints: uneven adoption, limited personalization, and monitoring lacking patient feedback and benchmarking. These findings reflect implementation context during the survey period, not immutable limitations of AI-GDRs. Safe, scalable AI-GDR deployment will require standardized patient-feedback instruments, robust benchmarking, and collaborative vendor-institution governance. AI-GDRs offer an instructive case for future patient-facing GenAI implementations.",
+  "zh_abstract": "《美国医学信息学协会杂志：JAMIA》旨在描述对患者消息的人工智能生成草稿回复（AI-GDRs）在卫生系统中的实施者的经验、预期未来投资、监测实践和实施障碍。我们于2024年12月至2025年2月开展了一项横断面调查，采用非概率便利样本，调查对象为已在临床中实际使用AI-GDRs的机构中的卫生系统领导者和实施团队成员。主要结局是对AI-GDRs相较于其他面向患者的生成式人工智能（GenAI）工具的预期投资，为单一非锚定比较量表（0-100分）。次要结局包括感知收益与成本、监测、实施障碍和期望的改进。我们分析了来自64家机构（占188家的34.0%）的105份回复（占688名受邀者的15.3%）。对AI-GDRs的预期投资低于其他面向患者的GenAI工具（中位数[IQR]，70[50, 81] vs 72[60, 90]；P < .001）。变异主要发生在机构内部（组内相关系数，12.7%）。主要结局发现在机构层面敏感性分析和每机构1名答复者敏感性分析中均稳健。改善患者沟通是最强的感知收益；财务结局是唯一的净成本。主要障碍是草稿质量和风格、监测以及用户采用；个性化是最多被要求的改进。定性患者反馈和定量患者反馈分别有76.3%和82.5%的答复者未使用；45.3%未进行基准比较。答复者对AI-GDRs的谨慎态度反映了社会技术约束：采用不均衡、个性化有限，以及监测缺乏患者反馈和基准比较。这些发现反映的是调查期间的实施背景，而非AI-GDRs不可改变的局限性。安全、可扩展的AI-GDR部署将需要标准化的患者反馈工具、稳健的基准比较以及供应商与机构的协同治理。AI-GDRs为未来面向患者的GenAI实施提供了一个有启发性的案例。",
+  "day": "2026-12-11"
+ },
+ {
+  "title": "Redefining foundational knowledge on the MCAT in an era of artificial intelligence",
+  "link": "https://www.nature.com/articles/s41746-026-03641-y",
+  "date": "2026-12-10T00:00:00+00:00",
+  "source": "npj Digital Medicine",
+  "source_group": "npj Digital Medicine",
+  "home": "",
+  "evidence_hint": "同行评审",
+  "thin_src": false,
+  "thin": false,
+  "badge": "DOI 10.1038/s41746-026-03641-y",
+  "pop": null,
+  "id": "1531b0218386",
+  "keep": true,
+  "zh_title": "AI时代重新定义MCAT基础知识",
+  "summary": "观点文章主张MCAT内容审查应界定哪些科学知识需记忆、哪些可依赖AI检索。",
+  "key_points": [
+   "AI解释可能连贯但错误",
+   "提出闭卷核心知识标准",
+   "建议测试替代设计并验证"
+  ],
+  "section": "落地与监管",
+  "type": "观点",
+  "tags": [
+   "临床落地"
+  ],
+  "evidence": "同行评审",
+  "score": 4,
+  "reason": "观点文章，讨论医学教育评估，无实证数据，属增量档",
+  "processing": "model-enriched",
+  "abstract": "Artificial intelligence has made scientific information easy to retrieve, but AI-generated explanations can be coherent yet incorrect. We argue that the next MCAT content review should define which scientific knowledge applicants must hold in memory and which can be supplied. We propose criteria for this closed-resource core and an agenda for testing alternative designs, adopting them only if they reliably measure the intended skills, remain accessible, and preserve predictive validity.",
+  "zh_abstract": "人工智能使科学信息易于检索，但人工智能生成的解释可能连贯却不正确。我们主张，下一次MCAT内容审查应界定哪些科学知识是申请者必须记住的，哪些可以外部提供。我们提出了这一闭卷资源核心的 criteria，并提出了测试替代设计的议程，只有当这些设计能够可靠测量预期技能、保持可及性并保留预测效度时，才应采用它们。",
+  "day": "2026-12-11"
+ },
+ {
+  "title": "Prospective Silent Validation of SUNRISE AI for Breast Cancer Detection Using Non-Contrast Breast MRI",
+  "link": "https://clinicaltrials.gov/study/NCT07983027",
+  "date": "2026-12-09T00:00:00+00:00",
+  "badge": "NCT07983027",
+  "source": "ClinicalTrials.gov",
+  "source_group": "ClinicalTrials.gov",
+  "home": "",
+  "evidence_hint": "",
+  "thin_src": false,
+  "thin": false,
+  "pop": null,
+  "id": "e480efe44d52",
+  "keep": true,
+  "zh_title": "SUNRISE AI 平扫乳腺 MRI 前瞻性静默验证",
+  "summary": "浙江大学附属第二医院注册一项观察性研究，计划入组 2500 例，前瞻性验证 SUNRISE AI 用非增强乳腺 MRI 检出乳腺癌的准确性（尚未开始招募）。",
+  "key_points": [
+   "观察性、前瞻性静默验证设计，计划入组 2500 例",
+   "使用预先设定的决策阈值评估判读准确性",
+   "尚未开始招募，无任何结果数据"
+  ],
+  "section": "影像与病理",
+  "type": "论文",
+  "tags": [
+   "医学影像",
+   "临床落地"
+  ],
+  "evidence": "新闻",
+  "score": 5,
+  "reason": "前瞻性设计且样本量达数千例，但仅为试验注册、尚无结果，属值得一看档",
+  "processing": "model-enriched",
+  "abstract": "[Newly registered clinical trial, no results yet; sponsor: Second Affiliated Hospital, Zhejiang University, School of Medicine; conditions: Breast Neoplasms; type: OBSERVATIONAL; enrollment: 2500; status: NOT_YET_RECRUITING] The goal of this observational study is to find out how accurately an artificial intelligence (AI) tool called SUNRISE can detect breast cancer using magnetic resonance imaging (MRI) images taken without contrast dye. The study will include women who are referred for breast MRI because an ultrasound or mammogram has shown an unclear or suspicious finding that needs further evaluation. The main questions this study aims to answer are: * How accurately can SUNRISE distinguish women with breast cancer from those without breast cancer? * How often does SUNRISE correctly identify or rule out breast cancer using a decision threshold set before the study begins? Researchers will compare SUNRISE predictions with final diagnoses based on biopsy results, when clinically indicated, or medical records and imaging follow-up for up to six months. They will also explore how SUNRISE compares with routine radiologist interpretations of contrast-enhanced breast MRI. Approximately 2,500 women are expected to participate in this multicenter study. Participants will: * Undergo breast MRI as part of their usual medical care, including images taken before and after contrast dye administration. * Have their MRI images and relevant clinical information collected for research analysis. * Receive standard clinical care and, when needed, undergo follow-up for up to six months to confirm whether breast cancer is present. SUNRISE will analyze MRI images in the background without sharing its results with participants or their healthcare providers. The AI results will not influence any clinical decisions, including additional testing, biopsy, treatment, or follow-up. No additional invasive procedures will be performed solely for this study.",
+  "zh_abstract": "[新注册临床试验，尚无结果；申办者：浙江大学医学院附属第二医院；疾病：乳腺肿瘤；类型：观察性；入组人数：2500；状态：尚未招募] 这项观察性研究的目标是了解一种名为SUNRISE的人工智能（AI）工具使用未注射对比剂的磁共振成像（MRI）图像检测乳腺癌的准确性。该研究将纳入因超声或乳腺X线摄影显示需要进一步评估的不明确或可疑发现而被转诊进行乳腺MRI的女性。本研究旨在回答的主要问题包括：* SUNRISE区分患乳腺癌女性和未患乳腺癌女性的准确性如何？* 使用研究开始前设定的决策阈值，SUNRISE正确识别或排除乳腺癌的频率如何？研究者将把SUNRISE的预测与最终诊断进行比较，最终诊断基于有临床指征时的活检结果，或基于医疗记录和最长六个月的影像学随访。他们还将探索SUNRISE与放射科医生对增强乳腺MRI的常规判读相比如何。预计约有2,500名女性参加这项多中心研究。参与者将：* 作为其常规医疗照护的一部分接受乳腺MRI，包括在注射对比剂前后拍摄图像。* 其MRI图像和相关临床信息将被收集用于研究分析。* 接受标准临床照护，并在需要时接受最长六个月的随访，以确认是否存在乳腺癌。SUNRISE将在后台分析MRI图像，不向参与者或其医疗保健提供者分享其结果。AI结果不会影响任何临床决策，包括额外检查、活检、治疗或随访。不会仅因本研究进行额外侵入性操作。",
+  "day": "2026-12-11"
+ },
+ {
+  "title": "Your OOD Monitor Has Seen These Patients: Group Overlap Miscalibrates Deployment Monitors in Medical Imaging",
+  "link": "https://arxiv.org/abs/2612.16298",
+  "date": "2026-12-10T07:56:34+00:00",
+  "source": "arXiv",
+  "source_group": "arXiv",
+  "home": "",
+  "evidence_hint": "预印本",
+  "thin_src": false,
+  "thin": false,
+  "badge": "arXiv 2612.16298",
+  "pop": null,
+  "id": "2e8daeea6888",
+  "keep": true,
+  "zh_title": "患者分组重叠致影像部署监控失准",
+  "summary": "arXiv 预印本显示，若 OOD 与保形监控阈值在已见患者上设定，会对新患者影像过度报警，在胶囊内镜等 8 个数据集上验证。",
+  "key_points": [
+   "阈值应标记 5% 却误报约 37% 的 ID 帧",
+   "按患者划分训练集也未能消除分数泄漏",
+   "8 个数据集复现，5 个通过 Bonferroni 校正"
+  ],
+  "section": "影像与病理",
+  "type": "论文",
+  "tags": [
+   "医学影像",
+   "公平与安全"
+  ],
+  "evidence": "预印本",
+  "score": 5,
+  "reason": "多数据集方法学发现、证据有限但具部署警示价值，属值得一看档",
+  "processing": "model-enriched",
+  "abstract": "Out-of-distribution (OOD) detectors and conformal monitors for medical AI raise an alarm when a score falls below a threshold, which is set to accept, say, 95% of in-distribution (ID) inputs. On new capsule-endoscopy videos, a Mahalanobis monitor whose threshold should flag 5% of ID frames flags about 37% of them. Its threshold was set on videos the model and score were fitted on. Advice to split by patient usually targets the model. The score leaks as well: a score fitted on training patients ranks them as more typical, even on a frozen foundation model. A fine-tuned backbone adds a second channel, which separates from a placebo on seven of the eight datasets (four development, four additional) where the classifier passes an accuracy gate, five after Bonferroni correction. Across eight development datasets, a Mahalanobis threshold set on seen patients flags 7-37% of ID images from new patients where each contributes many images (except foundation models on brain MRI). On ISIC 2019 the threshold flags too few. Setting the threshold on patients held out of both model and score brings median coverage to 94-96% in all 16 combinations of dataset, backbone and score. On BRACS and Cholec80, two additional datasets, it gives 95% for the models that pass an accuracy gate. A single calibration can fall well short. The 5th percentile over calibration draws is 0.61 for Camelyon17 CNNs and 0.75 for capsule CNNs, and with every video weighted equally capsule coverage is 0.91. The within-patient correlation of alarms predicts this spread to within a factor of about 1.5 when one score serves all splits. Thresholds should be set on patients unseen by both model and score, and their spread across calibration draws and patients should be reported.",
+  "zh_abstract": "用于医学AI的分布外（OOD）检测器和共形监测器会在分数低于阈值时发出警报，而该阈值被设定为接受例如95%的分布内（ID）输入。在新的胶囊内镜视频上，一个马氏距离监测器的阈值本应标记5%的ID帧，却标记了约37%的ID帧。其阈值是在模型和分数拟合所用的视频上设定的。按患者划分的建议通常针对模型。分数也会泄漏：在训练患者上拟合的分数会把训练患者排得更典型，即使在冻结的基础模型上也是如此。微调骨干网络增加了第二个通道；在分类器通过准确率门槛的八个数据集（四个开发集、四个额外数据集）中，该通道在七个数据集上可与安慰剂区分，经Bonferroni校正后在五个数据集上可区分。在八个开发数据集上，对已见患者设定的马氏阈值会标记来自新患者的ID图像的7%–37%，其中每名新患者贡献许多图像（脑MRI上的基础模型除外）。在ISIC 2019上，该阈值标记过少。将阈值设定在同时未参与模型和分数拟合的留出患者上，在数据集、骨干网络和分数的全部16种组合中，使中位覆盖率达到94%–96%。在另外两个数据集BRACS和Cholec80上，对通过准确率门槛的模型，该方法给出95%。单次校准可能远达不到要求。在校准抽样上的第5百分位数对于Camelyon17 CNN为0.61，对于胶囊CNN为0.75；当每段视频权重相同时，胶囊覆盖率为0.91。当同一个分数服务于所有划分时，警报的患者内相关性可将这一离散程度预测到约1.5倍因子以内。阈值应设定在模型和分数均未见过患者上，并应报告其在校准抽样和患者间的离散程度。",
+  "day": "2026-12-11"
+ },
+ {
+  "title": "BioJudge-Stress: Gold-Anchored Stress Tests of Small LLM Verifiers for Biomedical Question Answering",
+  "link": "https://www.medrxiv.org/content/10.64898/2026.12.08.26369979v1?rss=1",
+  "date": "2026-12-10T00:00:00+00:00",
+  "source": "medRxiv",
+  "source_group": "medRxiv",
+  "home": "",
+  "evidence_hint": "预印本",
+  "thin_src": false,
+  "thin": false,
+  "badge": "DOI 10.64898/2026.12.08.26369979",
+  "pop": null,
+  "id": "553ca666032f",
+  "keep": true,
+  "zh_title": "小型 LLM 生物医学答案核查器的压力测试",
+  "summary": "medRxiv 预印本以专家答案键为金标准，在答案顺序、长度、作者与暗示线索同时施压下评测 4 个小型开源模型的核查能力。",
+  "key_points": [
+   "共 85,264 条成对判定、7,008 次四选一",
+   "与专家键一致率仅 54.7%",
+   "答案顺序互换后 39.2% 判定反转"
+  ],
+  "section": "大模型与智能体",
+  "type": "论文",
+  "tags": [
+   "医学大模型",
+   "基准"
+  ],
+  "evidence": "预印本",
+  "score": 5,
+  "reason": "有明确金标准与大规模系统评测，属方法学预印本值得一看档",
+  "processing": "model-enriched",
+  "abstract": "Biomedical AI systems increasingly use one language model to verify another's output, yet such verifiers are typically graded against human preference ratings and tested for one bias at a time. We grade them against expert answer keys under several simultaneous pressures. Four small open-weight models (2-3B, 4-bit, one per family) chose the correct one of two self-written explanations for 73 expert-keyed questions from PubMedQA, MedQA-USMLE, and MedMCQA. We varied answer order, length, and authorship, added six cue edits that leave medical content unchanged, and included controls separating persuasion from random verdict changes (85,264 pairwise verdicts; 7,008 best-of-4 selections). Judges agreed with the key on 54.7% of verdicts, 39.2% of verdicts reversed when answer order swapped,and every model was a worse checker than answerer. A wrong answer placed first lowered accuracy by 19.8 percentage points (pp); one judge gained 59.2 pp when its own family wrote the correct answer. Two neutral sentences overturned 14.6% of correct verdicts; against that floor, only a note claiming prior review persuaded (16.1 pp). Removing cue text by pattern matching defended as well as an LLM rewriter, whose 3.2 pp gain came from equalizing length. In best-of-4 selection, adding cues to one incorrect candidate pushed accuracy below chance (19.9% vs. 23.1%). Rewriting both candidates into a plain, length-matched form was the only configuration that improved every metric, and recusing the family that wrote a candidate was the only aggregation step with a gain distinguishable from zero (2.0 pp). No judge ranking transferred across domains. We recommend validating verifiers against expert keys in the target domain, with a placebo and a repeat-decode floor beside every reported attack rate, before use as a safety layer. Our harness supports any OpenAI-compatible or Anthropic endpoint.The source code is available at https://github.com/datawithishrat/Milestone 4/tree/main.",
+  "zh_abstract": "生物医学AI系统越来越多地使用一个大语言模型来验证另一个模型的输出，然而此类验证器通常依据人类偏好评分进行评级，并且一次只测试一种偏差。我们在多种同时施加的压力下，依据专家答案键对它们进行评级。四个小型开放权重模型（2–3B、4-bit，每个家族一个）针对来自PubMedQA、MedQA-USMLE和MedMCQA的73道专家标答问题，从两个自行撰写的解释中选出正确的一个。我们改变了答案顺序、长度和作者身份，加入了六种不改变医学内容的线索编辑，并纳入对照以将说服效应与随机判定变化区分开（85,264个成对判定；7,008次4选最佳选择）。评审模型在54.7%的判定上与答案键一致；当答案顺序交换时，39.2%的判定发生反转；且每个模型作为检查者都比作为答题者更差。将错误答案放在首位使准确率下降19.8个百分点（pp）；当正确答案由某一评审模型自己的家族撰写时，该评审模型提升了59.2个百分点。两个中性句子推翻了14.6%的正确判定；相对于这一基线，只有一条声称经过先前审查的说明产生了说服效果（16.1个百分点）。通过模式匹配移除线索文本的防御效果与LLM重写器一样好，后者3.2个百分点的提升来自长度均衡。在4选最佳选择中，向一个错误候选添加线索使准确率降至随机水平以下（19.9% 对 23.1%）。将两个候选都重写为朴素且长度匹配的形式，是唯一改善每一项指标的配置；排除撰写候选答案的模型家族，是唯一增益可区分于零的聚合步骤（2.0个百分点）。没有任何评审模型排名能够跨领域迁移。我们建议在将其用作安全层之前，在目标领域依据专家答案键验证验证器，并在每个报告的受攻击率旁设置安慰剂和重复解码下限。我们的测试框架支持任何兼容OpenAI或Anthropic的端点。源代码见 https://github.com/datawithishrat/Milestone 4/tree/main。",
+  "day": "2026-12-11"
+ },
+ {
+  "title": "Medscape expands clinical AI to help doctors navigate conflicting evidence",
+  "link": "https://www.fiercehealthcare.com/ai-and-machine-learning/medscape-expands-clinical-ai-help-doctors-navigate-conflicting-evidence",
+  "date": "2026-12-11T12:11:14.116842+00:00",
+  "source": "Fierce Healthcare",
+  "source_group": "Fierce Healthcare",
+  "home": "",
+  "evidence_hint": "",
+  "thin_src": false,
+  "thin": false,
+  "badge": "",
+  "pop": null,
+  "id": "35afb744c9f7",
+  "keep": true,
+  "zh_title": "Medscape 扩展临床 AI，帮助医生处理冲突证据",
+  "summary": "Medscape 为其临床 AI 平台新增 Gray Areas 功能，旨在帮助医生应对相互矛盾的医学证据与不确定的治疗决策。",
+  "key_points": [
+   "新功能名为 Gray Areas",
+   "面向临床证据冲突场景",
+   "属于 AI 医学参考工具产品扩展"
+  ],
+  "section": "产业动态",
+  "type": "模型",
+  "tags": [
+   "临床决策支持",
+   "医学大模型",
+   "临床落地"
+  ],
+  "evidence": "新闻",
+  "score": 4,
+  "reason": "产品功能发布类行业动态，无评测数据或落地效果，属增量档",
+  "processing": "model-enriched",
+  "abstract": "Artificial intelligence-powered medical reference tools can deliver fast, definitive answers to clinical questions. | Medscape is expanding its clinical AI platform with a new capability called Gray Areas, designed to help physicians navigate conflicting medical evidence and uncertain treatment decisions.",
+  "zh_abstract": "人工智能驱动的医学参考工具能够对临床问题给出快速、明确的答案。| Medscape正在扩展其临床AI平台，新增一项名为Gray Areas的能力，旨在帮助医生应对相互矛盾的医学证据和不确定的治疗决策。",
+  "day": "2026-12-11"
+ },
+ {
   "title": "FDA AI-enabled medical device list updated: 94 devices with final decisions in the 90 days to 2026-09-30",
   "link": "https://www.fda.gov/medical-devices/software-medical-device-samd/artificial-intelligence-enabled-medical-devices#20260930",
   "date": "2026-12-09T00:00:00Z",
@@ -1328,7 +1651,8 @@
    "2026-12-07",
    "2026-12-08",
    "2026-12-09",
-   "2026-12-10"
+   "2026-12-10",
+   "2026-12-11"
   ],
   "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
  },
@@ -2055,7 +2379,8 @@
    "2026-12-07",
    "2026-12-08",
    "2026-12-09",
-   "2026-12-10"
+   "2026-12-10",
+   "2026-12-11"
   ],
   "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
  },
@@ -3019,6 +3344,10 @@
    {
     "source": "新浪网",
     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xTk40N0ZTd1kzNm4yc2VROFVYYWxuQ3JMdVczb0lYRXpWZ25DQmVmVFpyeG5wNzhKR1BlcmwybDBzUWU0akFfVmhodk14bTQ1RGVkRHNZZTJybzU1MGJ2bkp6Y3FiUTNLVWxzVEplazRFd2lPVmozYURvcmNCMk0?oc=5"
+   },
+   {
+    "source": "光明网",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9YeFRIeWxKUEdQWEVvbF9kczI4cUIyQ3E5WmdPZU96YmRrUkVyUm5RVVFtUkRVWGJwQm45OVRUVlRkT3RqMEdTLVJWQXhyaXRoSU1SZENPdHFWdjJuODNnYXc3Yw?oc=5"
    }
   ]
  },
@@ -11702,7 +12031,13 @@
   "processing": "model-enriched",
   "abstract": "[The Canadian journal of urology] Artificial Intelligence (AI) has the potential to transform clinical medicine by enhancing diagnostic precision, prognostic accuracy, and personalized decision making. In urological oncology, AI technologies are increasingly integrated across diagnostic, prognostic, and therapeutic pathways. This overview of systematic reviews aims to synthesise the current evidence on the performance and clinical utility of AI applications in urological malignancies. A systematic search was conducted of major bibliographic databases from 1974 to October 2024 to identify systematic reviews (SRs) evaluating AI-based models in urological cancers. We followed the Cochrane methodology of Overviews of Reviews. Outcomes of interest included diagnostic accuracy metrics (area under the receiver operating characteristic curve [AUC-ROC], sensitivity, specificity, and accuracy) and predictive performance for treatment-relatedoutcomes. A total of 67 SRs encompassing 1139 primary studies were included. RoB was assessed as low in 21 reviews, high in 41, and unclear in 5. Forty-five SRs evaluated AI in prostate cancer (PCa). AI models demonstrated high accuracy (88-93%) in distinguishing benign from malignant lesions, and outperformed human interpretation alone in predicting clinically significant PCa (AUC: 0.933 vs. AUC: 0.82-0.87). Performance in Gleason score classification was also very strong (AUC: 0.72-0.99, Accuracy: 70.8-93.0%). Sixteen SRs assessed AI in Renal carcinoma (RCa), reporting accurate subtype classification and tumor grade prediction, with some models exceeding 90% accuracy. Sixteen SRs focused on Bladder Cancer (BCa), showing improved detection of muscle-invasive disease and recurrence risk prediction compared with the conventional approach. Key limitations included heterogeneity in validation strategies, overlap of primary studies across reviews, and potential oversampling due to synthetic or augmented data. AI-based models consistently demonstrate improved diagnostic and predictive performance across urological malignancies and hold promise for enhancing clinical decision-making and patient outcomes. At present, AI tools should be regarded as decision-support systems that complement, rather than replace, clinical expertise. Future research should emphasize prospective validation, standardized outcome definitions, and evaluation of real-world clinical impact. Robust and harmonized evaluation frameworks are also essential to address challenges related to data quality",
   "zh_abstract": "[《The Canadian Journal of Urology》] 人工智能（AI）有潜力通过提高诊断精确性、预后准确性和个性化决策来变革临床医学。在泌尿肿瘤学中，AI技术正日益整合到诊断、预后和治疗路径中。本系统综述的概述旨在综合当前关于AI应用在泌尿系统恶性肿瘤中的性能和临床效用的证据。我们对主要书目数据库进行了系统检索，时间范围为1974年至2024年10月，以识别评估泌尿系统癌症中AI模型的系统综述（SRs）。我们遵循Cochrane Reviews概述方法学。关注结局包括诊断准确性指标（受试者工作特征曲线下面积[AUC-ROC]、灵敏度、特异度和准确率）以及治疗相关结局的预测性能。共纳入67篇SRs，涵盖1139项原始研究。21篇综述的偏倚风险（RoB）评估为低，41篇为高，5篇不明确。45篇SRs评估了AI在前列腺癌（PCa）中的应用。AI模型在区分良性与恶性病变方面表现出高准确率（88-93%），并在预测临床显著PCa方面优于单独人类判读（AUC：0.933 vs AUC：0.82-0.87）。Gleason评分分类性能也非常强（AUC：0.72-0.99，准确率：70.8-93.0%）。16篇SRs评估了AI在肾癌（RCa）中的应用，报告了准确的亚型分类和肿瘤分级预测，部分模型准确率超过90%。16篇SRs聚焦于膀胱癌（BCa），显示与常规方法相比，在肌层浸润性疾病检测和复发风险预测方面有所改善。关键局限性包括验证策略的异质性、综述间原始研究重叠，以及由于合成或增强数据导致的潜在过采样。基于AI的模型在泌尿系统恶性肿瘤中一致表现出改善的诊断和预测性能，并有望增强临床决策和患者结局。目前，AI工具应被视为决策支持系统，补充而非替代临床专业知识。未来研究应强调前瞻性验证、标准化结局定义和真实世界临床影响评估。稳健且协调一致的评估框架对于应对数据质量相关挑战也至关重要。",
-  "day": "2026-11-15"
+  "day": "2026-11-15",
+  "also": [
+   {
+    "source": "PubMed · Journal of biomedical optics",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43163958/"
+   }
+  ]
  },
  {
   "title": "Artificial intelligence for precision nephrology: current evidence to clinical translation and future prospects.",
@@ -14771,409 +15106,5 @@
   "reason": "小型开源仓库，无对照与外部验证，属增量档",
   "processing": "model-enriched",
   "day": "2026-11-11"
- },
- {
-  "title": "Deep learning-based gait analysis predicts multisystem health phenotypes",
-  "link": "https://www.nature.com/articles/s41591-026-04725-8",
-  "date": "2026-11-09T00:00:00+00:00",
-  "source": "Nature Medicine",
-  "source_group": "Nature Medicine",
-  "home": "",
-  "evidence_hint": "同行评审",
-  "thin_src": false,
-  "thin": false,
-  "badge": "DOI 10.1038/s41591-026-04725-8",
-  "pop": null,
-  "id": "b01a6623c56d",
-  "_abs_err": "springer: Client Challenge (bot check) from citation-needed.springer.c; page: Client Challenge (bot check) from www.nature.com",
-  "keep": true,
-  "zh_title": "深度学习步态分析预测多系统健康表型",
-  "summary": "基于3328名成人的深度相机三维骨骼运动数据构建步态基础模型，其嵌入可预测3210个表型中的1887个并提升多系统预测。",
-  "key_points": [
-   "深度相机采集五项运动任务的三维骨骼数据",
-   "步态嵌入预测3210个表型中的1887个",
-   "跨18个身体系统有预测增益，并改善诊断与用药预测"
-  ],
-  "section": "临床预测与决策",
-  "type": "论文",
-  "tags": [
-   "临床预测",
-   "生理信号"
-  ],
-  "evidence": "同行评审",
-  "score": 6,
-  "reason": "大样本多表型预测研究，但未见外部验证或前瞻性设计，属值得一看档。",
-  "processing": "model-enriched",
-  "day": "2026-11-10",
-  "abstract": "We developed a gait foundation model from three-dimensional skeletal motion data of 3,328 deeply phenotyped adults, recorded using a depth camera during five motor tasks. Embeddings significantly predicted 1,887 of 3,210 phenotypic targets and provided predictive gains across all 18 body systems in men and 17 out of 18 in women, while also improving prediction of clinical diagnoses and medication use.",
-  "zh_abstract": "我们基于3,328名深度表型成年人在五项运动任务中通过深度相机记录的三维骨骼运动数据，开发了一个步态基础模型。嵌入显著预测了3,210个表型目标中的1,887个，并在男性全部18个身体系统以及女性18个身体系统中的17个中提供了预测增益，同时还改善了对临床诊断和药物使用的预测。"
- },
- {
-  "title": "AI-Based Tools for Stroke Diagnosis, Treatment and Outcome Prediction: a Multicentre Prospective Observational Study",
-  "link": "https://clinicaltrials.gov/study/NCT07924371",
-  "date": "2026-11-09T00:00:00+00:00",
-  "badge": "NCT07924371",
-  "source": "ClinicalTrials.gov",
-  "source_group": "ClinicalTrials.gov",
-  "home": "",
-  "evidence_hint": "",
-  "thin_src": false,
-  "thin": false,
-  "pop": null,
-  "id": "c8db981fb3cf",
-  "keep": true,
-  "zh_title": "AI 工具用于卒中诊断、治疗与结局预测的多中心前瞻观察研究",
-  "summary": "UMBRELLA-P 在 6 国 7 家大学医院前瞻观察约 1 万例疑似卒中或 TIA 患者。",
-  "key_points": [
-   "多中心前瞻观察设计，计划入组 10000 例",
-   "覆盖院前、院内与院后全流程数据",
-   "新注册、尚无结果，未报告任何发现"
-  ],
-  "section": "临床预测与决策",
-  "type": "论文",
-  "tags": [
-   "临床预测",
-   "临床决策支持",
-   "医学影像"
-  ],
-  "evidence": "新闻",
-  "score": 6,
-  "reason": "前瞻多中心大样本设计，但仅注册无结果",
-  "processing": "model-enriched",
-  "abstract": "[Newly registered clinical trial, no results yet; sponsor: Hospital Universitari Vall d'Hebron Research Institute; conditions: Stroke, Ischemic Stroke, Intracerebral Hemorrhage, Transient Ischemic Attack, Atrial Fibrillation; type: OBSERVATIONAL; enrollment: 10000; status: RECRUITING] Stroke is a leading cause of death and adult disability. Stroke care is still limited by fragmented care pathways, non-standardised diagnostic work-up and follow-up, and local, non-interoperable data systems across the pre-hospital, in-hospital and post-hospital settings. UMBRELLA-P is a multicentre, prospective, observational study in 7 university hospitals in 6 European countries (Spain, Italy, Belgium, the Netherlands, Germany and Switzerland). Adults with clinically suspected acute stroke or transient ischemic attack (TIA) are managed according to standard of care. Routine clinical, imaging, laboratory, ECG and patient-reported data are collected, pseudonymised, stored on a dedicated server at each hospital and harmonised to the OMOP Common Data Model. The harmonised data form a federated real-world data platform (U-Platform). On this platform, artificial intelligence (AI) models are trained and validated through federated learning, so that no patient data leave the participating sites. The models aim to predict short- and long-term outcomes, reduce time to treatment, and support diagnosis, triage, discharge, follow-up and secondary prevention. Five clinical sub-studies address pre-hospital triage, fast track to reperfusion, emergent intracerebral hemorrhage (ICH) management, TIA/minor stroke, and cardiac evaluation with blood biomarkers. The study is observational. The outputs of the AI models are used for research only and will not influence clinical decisions. Participants are followed for up to 12 months.",
-  "zh_abstract": "[新注册临床试验，尚无结果；申办者：Hospital Universitari Vall d'Hebron Research Institute；疾病：卒中、缺血性卒中、脑内出血、短暂性脑缺血发作、心房颤动；类型：观察性；入组：10000；状态：招募中] 卒中是死亡和成人残疾的主要原因。卒中诊疗仍受限于碎片化的诊疗路径、非标准化的诊断检查和随访，以及院前、院内和院后环境中地方性、不可互操作的数据系统。UMBRELLA-P 是一项多中心、前瞻性、观察性研究，在 6 个欧洲国家（西班牙、意大利、比利时、荷兰、德国和瑞士）的 7 所大学医院开展。临床疑似急性卒中或短暂性脑缺血发作（TIA）的成人按标准诊疗进行管理。常规临床、影像、实验室、心电图和患者报告数据被收集、假名化、存储于各医院专用服务器，并协调至 OMOP 通用数据模型。协调后的数据构成联邦式真实世界数据平台（U-Platform）。在该平台上，AI 模型通过联邦学习进行训练和验证，因此患者数据不会离开参与站点。模型旨在预测短期和长期结局、缩短至治疗时间，并支持诊断、分诊、出院、随访和二级预防。五项临床子研究涉及院前分诊、快速通道至再灌注、急诊脑内出血（ICH）管理、TIA/轻型卒中和采用血液生物标志物的心脏评估。该研究为观察性研究。AI 模型的输出仅用于研究，不会影响临床决策。参与者随访长达 12 个月。",
-  "day": "2026-11-10"
- },
- {
-  "title": "NPCBench: A Clinical Apprenticeship Benchmark for Multimodal Care-Pathway Reasoning in Nasopharyngeal Carcinoma",
-  "link": "https://huggingface.co/papers/2611.08369",
-  "date": "2026-11-05T00:00:00.000Z",
-  "pop": "▲ 3 upvotes",
-  "badge": "arXiv 2611.08369",
-  "source": "Hugging Face Daily Papers",
-  "source_group": "Hugging Face Daily Papers",
-  "home": "",
-  "evidence_hint": "预印本",
-  "thin_src": false,
-  "thin": false,
-  "id": "a9a6dfe40e4d",
-  "keep": true,
-  "zh_title": "NPCBench：鼻咽癌多模态诊疗路径推理基准",
-  "summary": "预印本发布鼻咽癌“临床学徒式”基准，含4777个知识与问诊条目及100例患者诊疗路径队列。",
-  "key_points": [
-   "4777个知识点与问诊评估条目",
-   "100例患者、417项计分诊疗任务",
-   "以诊疗路径整体判断答案是否联合正确"
-  ],
-  "section": "大模型与智能体",
-  "type": "模型",
-  "tags": [
-   "基准",
-   "多模态",
-   "肿瘤"
-  ],
-  "evidence": "预印本",
-  "score": 6,
-  "reason": "预印本新基准规模较大，但未说明公开方式与外部评测",
-  "processing": "model-enriched",
-  "abstract": "Current medical benchmarks typically break down clinical competence into isolated factual questions, single-image tasks, or static case vignettes. These tests score individual answers, but reveal less about whether a model can integrate subspecialty knowledge with multimodal evidence and track a patient's condition throughout a course of care. To close this gap, we introduce NPCBench, a clinical apprenticeship benchmark for nasopharyngeal carcinoma (NPC). NPCBench mirrors specialist training, from guideline and foundational knowledge to case planning, longitudinal review, CarePath integration, and open-ended consultation. It contains 4,777 component and consultation items and a 100-patient CarePath cohort with 417 scored diagnostic and care tasks. The episode-level evaluation tests whether diagnostic and care answers are jointly correct within a care pathway. By linking stepwise tasks to patient-level care trajectories, NPCBench evaluates whether models ground decisions in visual evidence, interpret changes in patient state, and meet clinical requirements in consultation. Across 30 evaluated models, we observe a composition gap: strong performance on individual tasks does not ensure jointly correct diagnostic and care answers for the same patient. Among 21 multimodal models, strict CarePath success reaches at most 23%. Paired controls and physician calibration further examine evidence grounding, longitudinal revision, and consultation judging. Overall, NPCBench broadens the evaluation of medical artificial intelligence beyond static question-answering paradigms to an apprenticeship-oriented assessment of clinical workflows, thereby offering a testbed for evidence-based and temporally coherent reasoning in oncology care.",
-  "zh_abstract": "当前的医学基准通常将临床能力拆解为孤立的事实性问题、单图像任务或静态病例短述。这些测试对单个答案评分，但较少揭示模型能否将亚专科知识与多模态证据整合，并在整个照护过程中追踪患者病情。为弥合这一差距，我们提出NPCBench，这是一个针对鼻咽癌（nasopharyngeal carcinoma, NPC）的临床学徒制基准。NPCBench模拟专科培训，从指南和基础知识到病例规划、纵向回顾、CarePath整合和开放式咨询。它包含4,777个组成项和咨询条目，以及一个100例患者的CarePath队列，其中包含417项计分的诊断和照护任务。事件层面的评估检验诊断和照护答案在一条照护路径内是否联合正确。通过将分步任务与患者层面的照护轨迹相关联，NPCBench评估模型是否将决策建立在视觉证据上、解释患者状态变化，并在咨询中满足临床要求。在30个被评估模型中，我们观察到一种组合差距：在单项任务上的强劲表现并不能确保对同一患者作出联合正确的诊断和照护答案。在21个多模态模型中，严格的CarePath成功率最高仅为23%。配对对照和医生校准进一步考察证据依据、纵向修订和咨询评判。总体而言，NPCBench将医学人工智能的评估从静态问答范式扩展到以学徒制为导向的临床工作流程评估，从而为肿瘤照护中基于证据和时间连贯的推理提供了一个测试平台。",
-  "day": "2026-11-10"
- },
- {
-  "title": "Randomized Trial Protocol: Head-to-Head Comparison of Two Ambient Artificial Intelligence Documentation Tools on Clinician Usability",
-  "link": "https://www.medrxiv.org/content/10.64898/2026.11.07.26367514v1?rss=1",
-  "date": "2026-11-09T00:00:00+00:00",
-  "source": "medRxiv",
-  "source_group": "medRxiv",
-  "home": "",
-  "evidence_hint": "预印本",
-  "thin_src": false,
-  "thin": false,
-  "badge": "DOI 10.64898/2026.11.07.26367514",
-  "pop": null,
-  "id": "a6dac45771f2",
-  "keep": true,
-  "zh_title": "随机试验：两款环境AI记录工具头对头比较",
-  "summary": "UCLA单中心随机试验方案，374名门诊医生1:1比较两款商用环境AI病历记录工具的可用性与文书负担。",
-  "key_points": [
-   "单中心374名门诊临床医生1:1随机",
-   "评估可用性、文书负担与EHR时间",
-   "并考察开单编码支持与患者沟通体验"
-  ],
-  "section": "落地与监管",
-  "type": "论文",
-  "tags": [
-   "临床落地",
-   "电子病历",
-   "临床NLP"
-  ],
-  "evidence": "预印本",
-  "score": 6,
-  "reason": "随机对照设计有价值，但仅为试验方案、无结果，且为预印本",
-  "processing": "model-enriched",
-  "abstract": "Abstract Background: Ambient AI documentation reduces documentation burden and electronic health record (EHR) time for ambulatory clinicians. Newer features also queue orders and offer some level of coding support for clinician review. This study compares two commercial products deployed at UCLA Health. Objective: To compare Nabla and Epic Systems, Inc. ambient AI solution among ambulatory clinicians at UCLA Health on usability, documentation burden, perceived note quality, adoption, EHR time and productivity, clinician-reported experience with order queueing and coding support, coding and billing patterns and integrity, work productivity, and patient-reported communication experience. Methods: Two-arm parallel-group randomized trial, 1:1, among 374 ambulatory clinicians at a single academic health system who hold an active license for a standalone ambient application (Nabla). Randomization is covariate-constrained where cohort size permits, balancing age, sex, half-day clinic sessions, specialty group, and baseline System Usability Scale (SUS) score. Intervention runs 11/9/2026 to 1/17/2027, with the first four weeks as lead-in. The primary outcome is SUS score at follow-up, compared between arms. Analysis is by intention-to-treat using mixed-effects models. Ethics and dissemination: Determined exempt by the UCLA Institutional Review Board (IRB-26-2147). Survey completion indicates consent. No patient-level data are collected. Findings will directly inform operational decision making and will be published regardless of direction.",
-  "zh_abstract": "【背景】环境AI文档记录减轻了门诊临床医生的文档负担和电子健康记录（EHR）时间。较新的功能还可将医嘱排入队列，并提供一定程度的编码支持供临床医生审核。本研究比较在UCLA Health部署的两种商业产品。\n【目的】在UCLA Health门诊临床医生中比较Nabla与Epic Systems, Inc.环境AI解决方案在可用性、文档负担、感知记录质量、采用情况、EHR时间和生产率、临床医生报告的医嘱排队和编码支持体验、编码和计费模式与完整性、工作效率以及患者报告的沟通体验方面的差异。\n【方法】两臂平行组随机试验，1:1，在单一学术健康系统的374名门诊临床医生中开展，这些医生持有独立环境应用程序（Nabla）的有效许可证。在队列规模允许时采用协变量约束随机化，平衡年龄、性别、半日门诊时段、专科组和基线系统可用性量表（SUS）评分。干预时间为2026年11月9日至2027年1月17日，前四周为导入期。主要结局是随访时的SUS评分，在两臂之间进行比较。分析采用意向性治疗，使用混合效应模型。\n【伦理与传播】经UCLA机构审查委员会判定为豁免（IRB-26-2147）。完成调查即表示同意。不收集患者层面数据。研究结果将直接指导运营决策，并将无论方向如何均予以发表。",
-  "day": "2026-11-10",
-  "also": [
-   {
-    "source": "ClinicalTrials.gov",
-    "link": "https://clinicaltrials.gov/study/NCT07953400"
-   }
-  ]
- },
- {
-  "title": "AI in the Clinical Documentation Loop: Effects of LLM-Induced Note Bloat and Diagnostic Overcall on Downstream LLMs",
-  "link": "https://arxiv.org/abs/2611.10601",
-  "date": "2026-11-07T09:11:52+00:00",
-  "source": "arXiv",
-  "source_group": "arXiv",
-  "home": "",
-  "evidence_hint": "预印本",
-  "thin_src": false,
-  "thin": false,
-  "badge": "arXiv 2611.10601",
-  "pop": null,
-  "id": "fd7558512ff2",
-  "keep": true,
-  "zh_title": "LLM生成病历内容对下游模型的影响",
-  "summary": "预印本研究考察LLM撰写的病历内容造成的“膨胀”与诊断过度记录，如何影响后续读取同一病历的LLM。",
-  "key_points": [
-   "区分病历膨胀与临床发现失真两类伪影",
-   "以诊断过度记录作为失真案例",
-   "提示读写双向闭环带来的部署风险"
-  ],
-  "section": "大模型与智能体",
-  "type": "论文",
-  "tags": [
-   "临床NLP",
-   "电子病历",
-   "公平与安全"
-  ],
-  "evidence": "预印本",
-  "score": 6,
-  "reason": "预印本方法学分析有新意，但证据规模与验证有限",
-  "processing": "model-enriched",
-  "abstract": "Large language models (LLMs) are increasingly used to process medical records for healthcare tasks such as clinical documentation. Because these tools also generate documentation, the relationship is now bidirectional: models both read from and write to the record. Understanding how LLMs behave when reading records that already contain LLM-authored content is therefore critical for their safe deployment. In this study, we examine how LLM-authored content in the medical record affects downstream LLMs that read the same record. We consider two types of LLM-induced artifacts: bloat, in which LLM-generated summaries accumulate in the record and change the length and provenance of its content over time; and distortion, in which LLMs subtly alter clinical findings rather than fabricating facts outright. As a case of distortion, we study diagnostic overcall (documenting an unconfirmed differential diagnosis in the record) and test whether it propagates to the reader LLM's output. Across seven reader models from four families, we find evidence of both effects. First, LLM-generated summary notes modestly but consistently degraded downstream hospital-course generation compared with copy-forward and templated text of matched length. Second, injected overcalls reappeared in downstream outputs at rates that varied by reader model, without detectable changes in standard quality metrics. These findings show the need to monitor AI-generated content in medical records and to account for it when those records are later processed by AI.",
-  "zh_abstract": "大型语言模型（large language models, LLMs）越来越多地被用于处理医疗记录，以完成临床文档等医疗任务。由于这些工具也会生成文档，这种关系现在是双向的：模型既读取记录，也写入记录。因此，理解LLMs在读取已包含LLM撰写内容的记录时如何表现，对其安全部署至关重要。在本研究中，我们考察医疗记录中由LLM撰写的内容如何影响读取同一记录的下游LLMs。我们考虑两类由LLM引起的伪影：膨胀（bloat），即LLM生成的摘要累积在记录中，并随时间改变其内容的长度和来源；以及失真（distortion），即LLMs微妙地改变临床发现，而不是直接捏造事实。作为失真的一种情况，我们研究诊断过度判定（在记录中记录未经确认的鉴别诊断），并检验其是否会传播到读取该记录的LLM的输出中。在来自四个模型家族的七个读取器模型中，我们发现了两种效应的证据。首先，与匹配长度的复制前移文本和模板化文本相比，LLM生成的摘要记录会适度但持续地降低下游住院病程生成的质量。其次，注入的过度判定以因读取器模型而异的发生率重新出现在下游输出中，而标准质量指标未检测到变化。这些发现表明，需要监测医疗记录中AI生成的内容，并在这些记录随后由AI处理时将其纳入考虑。",
-  "day": "2026-11-10"
- },
- {
-  "title": "Can General-Purpose Generative AI Supply Training Data for Medical Vision Models? A Multimodal Retrospective Study",
-  "link": "https://arxiv.org/abs/2611.10484",
-  "date": "2026-11-07T05:12:38+00:00",
-  "source": "arXiv",
-  "source_group": "arXiv",
-  "home": "",
-  "evidence_hint": "预印本",
-  "thin_src": false,
-  "thin": false,
-  "badge": "arXiv 2611.10484",
-  "pop": null,
-  "id": "c0d7b93bb417",
-  "keep": true,
-  "zh_title": "通用生成式 AI 能否为医学视觉模型提供训练数据",
-  "summary": "预印本回顾性评估通用图像生成模型合成医学影像用于训练与审计，并在真实数据上外部验证。",
-  "key_points": [
-   "覆盖胸片、眼底、CT 与颈动脉超声四模态",
-   "合成数据模型在真实数据上外部验证",
-   "肺炎任务 AUROC 0.877（n=14863）"
-  ],
-  "section": "影像与病理",
-  "type": "论文",
-  "tags": [
-   "生成模型",
-   "医学影像",
-   "数据集"
-  ],
-  "evidence": "预印本",
-  "score": 6,
-  "reason": "大样本外部验证加分，但为预印本回顾性研究",
-  "processing": "model-enriched",
-  "abstract": "Background: Well-annotated, diverse medical imaging datasets remain a major constraint for vision-based medical AI. We evaluated Nano Banana, a general-purpose image generation and editing model, as a source of synthetic medical images for model training, subgroup augmentation, and model auditing. Methods: In this retrospective study across four imaging modalities, chest radiography, fundus photography, and CT models were trained only on synthetic images and externally validated on real-world data against real-data-trained models. Carotid ultrasound models were trained on a private Human Phenotype Project cohort (aged 40-75 years) with and without synthetic augmentation. Clinicians rated image plausibility. Evaluation used AUROC, AUPR, calibration, and decision curve analysis. Findings: Synthetic-only models achieved AUROCs of 0.877 (95% CI 0.843-0.910) for pneumonia (n=14863), 0.963 (0.948-0.975) for retinal detachment (n=1149), and 0.711 (0.600-0.823) for renal calculus (n=4122), comparable to real-data-trained models, but their calibration and net benefit were not consistently more favorable. With mixed synthetic-real training, a carotid ultrasound model produced an ordinal vascular age index that stratified 633 external subjects into subgroups differing in BMI and glucose (both p<0.01), linking vascular aging to cardiometabolic health. To stress-test shortcut learning, editing a moderate tessellated pattern into fundus photographs reduced the true-class probability for central serous chorioretinopathy from 0.996 to 0.822. Clinician-guided editing raised low-quality CT plausibility from 3.10/5 to 4.30/5. Interpretation: Synthetic data can complement real data in model training, subgroup representation, and model testing via controlled editing, but its clinical value should be assessed with calibration, decision curve analysis, and clinician review, not discrimination alone.",
-  "zh_abstract": "【背景】标注良好且多样化的医学影像数据集仍是基于视觉的医学人工智能的主要制约因素。我们评估了 Nano Banana——一种通用图像生成与编辑模型——作为合成医学图像来源，用于模型训练、亚组增强和模型审计。【方法】在这项回顾性研究中，涵盖四种成像模态；胸部X线摄影、眼底摄影和CT模型仅使用合成图像训练，并在真实世界数据上进行外部验证，与使用真实数据训练的模型进行比较。颈动脉超声模型在一个私有的 Human Phenotype Project 队列（年龄40-75岁）上训练，分别在有和无合成数据增强的条件下进行。临床医生对图像合理性进行评分。评估采用 AUROC、AUPR、校准和决策曲线分析。【结果】仅使用合成数据的模型在肺炎（n=14863）上达到 AUROC 0.877（95% CI 0.843-0.910），在视网膜脱离（n=1149）上为 0.963（0.948-0.975），在肾结石（n=4122）上为 0.711（0.600-0.823），与使用真实数据训练的模型相当，但其校准和净获益并非始终更优。采用合成-真实混合训练时，一个颈动脉超声模型产生了序数血管年龄指数，将633名外部受试者分层为BMI和血糖存在差异的亚组（两者 p<0.01），从而将血管老化与心脏代谢健康联系起来。为对捷径学习进行压力测试，将中等程度的镶嵌状（tessellated）图案编辑进眼底照片，使中心性浆液性脉络膜视网膜病变的真实类别概率从0.996降至0.822。临床医生引导的编辑将低质量CT的合理性从3.10/5提高至4.30/5。【解读】合成数据可在模型训练、亚组代表性和通过受控编辑进行模型测试方面补充真实数据，但其临床价值应通过校准、决策曲线分析和临床医生审查来评估，而不仅仅是判别能力。",
-  "day": "2026-11-10"
- },
- {
-  "title": "Artificial Intelligence Use in Interventional Clinical Trials Registered on ClinicalTrials.gov.",
-  "link": "https://pubmed.ncbi.nlm.nih.gov/43002404/",
-  "date": "2026-11-02T00:00:00+00:00",
-  "badge": "DOI 10.1001/jamanetworkopen.2026.42797",
-  "source": "PubMed · JAMA network open",
-  "source_group": "PubMed · 重点期刊",
-  "home": "",
-  "evidence_hint": "同行评审",
-  "thin_src": false,
-  "thin": true,
-  "pop": null,
-  "id": "b6fe39f097c0",
-  "keep": true,
-  "zh_title": "注册介入性临床试验中AI的使用情况",
-  "summary": "一篇同行评审论文，分析ClinicalTrials.gov注册介入性临床试验中人工智能的使用情况；仅有标题信息。",
-  "key_points": [],
-  "section": "落地与监管",
-  "type": "论文",
-  "tags": [
-   "临床落地",
-   "监管政策"
-  ],
-  "evidence": "同行评审",
-  "score": 4,
-  "reason": "仅标题无正文，信息有限，属增量观察性分析",
-  "processing": "model-enriched",
-  "day": "2026-11-10",
-  "abstract_days": [
-   "2026-11-10",
-   "2026-11-11",
-   "2026-11-12",
-   "2026-11-13",
-   "2026-11-14",
-   "2026-11-15",
-   "2026-11-16"
-  ],
-  "abstract_err": "page: skipped; pubmed: empty; europepmc: empty; openalex: empty"
- },
- {
-  "title": "Doximity expands clinical AI footprint to more than 190 health systems",
-  "link": "https://www.fiercehealthcare.com/ai-and-machine-learning/doximity-expands-clinical-ai-footprint-more-190-health-systems",
-  "date": "2026-11-10T04:42:30.568163+00:00",
-  "source": "Fierce Healthcare",
-  "source_group": "Fierce Healthcare",
-  "home": "",
-  "evidence_hint": "",
-  "thin_src": false,
-  "thin": false,
-  "badge": "",
-  "pop": null,
-  "id": "ade2da405e42",
-  "keep": true,
-  "zh_title": "Doximity临床AI覆盖逾190家医疗系统",
-  "summary": "据Fierce Healthcare报道，Doximity称已有超190家医疗系统购买其临床AI套件，并推出DoseCheck、与UpToDate合作。",
-  "key_points": [
-   "购买其AI套件的医疗系统由上季度165家增至190家以上",
-   "新推出DoseCheck，并宣布与UpToDate合作",
-   "以临床可靠性作为差异化竞争点"
-  ],
-  "section": "产业动态",
-  "type": "融资",
-  "tags": [
-   "临床落地",
-   "临床决策支持"
-  ],
-  "evidence": "新闻",
-  "score": 5,
-  "reason": "规模化商业部署有信息量，但属厂商自述、无临床结局数据，一般行业动态档",
-  "processing": "model-enriched",
-  "abstract": "Doximity is rapidly expanding its clinical AI footprint with health systems, with more than 190 organizations having now purchased its AI suite, up from 165 organizations last quarter. | Doximity is rapidly expanding its clinical AI footprint with health systems. The company is also making clinical reliability a major part of its competitive positioning, launching DoseCheck and a partnership with Wolters Kluwer's UpToDate.",
-  "zh_abstract": "Doximity 正在快速扩大其与医疗系统合作的临床 AI 布局，目前已有超过 190 家机构购买了其 AI 套件，高于上季度的 165 家。Doximity 正在快速扩大其与医疗系统合作的临床 AI 布局。该公司还将临床可靠性作为其竞争定位的重要组成部分，推出了 DoseCheck，并与 Wolters Kluwer 的 UpToDate 建立合作。",
-  "day": "2026-11-10"
- },
- {
-  "title": "Multi-Agent Generative Artificial Intelligence for Transfusion Reaction Feature Extraction",
-  "link": "https://www.medrxiv.org/content/10.64898/2026.11.06.26367389v1?rss=1",
-  "date": "2026-11-09T00:00:00+00:00",
-  "source": "medRxiv",
-  "source_group": "medRxiv",
-  "home": "",
-  "evidence_hint": "预印本",
-  "thin_src": false,
-  "thin": false,
-  "badge": "DOI 10.64898/2026.11.06.26367389",
-  "pop": null,
-  "id": "0e5e686234ab",
-  "keep": true,
-  "zh_title": "多智能体生成式 AI 提取输血反应特征",
-  "summary": "预印本开发开源多智能体流程，从自由文本病历提取 NHSN 输血反应特征，并用双医师盲评。",
-  "key_points": [
-   "从 NHSN 方案整理 181 个特征",
-   "三种开放权重模型评测 50 份文本",
-   "两名医师独立盲评模型输出"
-  ],
-  "section": "大模型与智能体",
-  "type": "论文",
-  "tags": [
-   "医学大模型",
-   "智能体",
-   "临床NLP"
-  ],
-  "evidence": "预印本",
-  "score": 5,
-  "reason": "方法有新意的预印本，但样本仅 50 份文本",
-  "processing": "model-enriched",
-  "abstract": "BACKGROUND: Many transfusion reactions are not reported to hemovigilance systems, and the features needed to recognize them are often documented only in free-text clinical notes. We sought to develop and evaluate an open-source, multi-agent artificial intelligence (AI) pipeline to extract transfusion reaction features defined by the National Healthcare Safety Network (NHSN) Hemovigilance Module from clinical notes. METHODS: We curated 181 features from the NHSN protocol and developed a multi-stage pipeline that extracted features, their timing, and clinical details from free-text notes. Three open-weight large language models (Qwen 3.6-27B, GPT-OSS-120B, and Kimi K3) were applied to 50 notes from expert-written scenarios, published case reports, and MIMIC-IV discharge summaries. Two physicians independently evaluated every model output in a blinded interface. The primary analysis was restricted to feature occurrences with concordant physician assessments. RESULTS: Physicians agreed on 1,201 of 1,343 co-rated feature occurrences (89.4%; Krippendorff's alpha 0.73). Precision was above 0.98 for all models. Sensitivity was 0.774 (95% CI 0.745-0.800) for Kimi K3, 0.636 (0.604-0.667) for GPT-OSS-120B, and 0.624 (0.593-0.655) for Qwen 3.6-27B, and specificity ranged from 0.952 to 0.991. Omissions accounted for more than 94% of false negatives. Timing and clinical details were judged supported or reasonable in more than 92% and 97% of assessments, respectively. Results were consistent across note sources and in analyses including discordant assessments. CONCLUSION: Multi-agent AI pipelines provide a feasible method for extracting transfusion reaction signals from clinical notes with high precision. Our work may have applications in active hemovigilance, reaction classification, and big data research.",
-  "zh_abstract": "【背景】许多输血反应未上报至血液警戒系统，而识别这些反应所需的特征往往仅记录在自由文本临床笔记中。我们试图开发并评估一种开源、多智能体人工智能（AI）流水线，用于从临床笔记中提取由 National Healthcare Safety Network（NHSN）血液警戒模块定义的输血反应特征。【方法】我们从 NHSN 方案中整理了 181 个特征，并开发了一个多阶段流水线，从自由文本笔记中提取特征、其特征时间及临床细节。将三个开放权重的大语言模型（Qwen 3.6-27B、GPT-OSS-120B 和 Kimi K3）应用于 50 份笔记，这些笔记来自专家编写的场景、已发表的病例报告和 MIMIC-IV 出院小结。两名医生在盲态界面中独立评估每个模型的输出。主要分析仅限于医生评估一致的特征出现项。【结果】医生对 1,343 个共同评分的特征出现项中的 1,201 个达成一致（89.4%；Krippendorff's alpha 0.73）。所有模型的精确率均高于 0.98。Kimi K3 的灵敏度为 0.774（95% CI 0.745-0.800），GPT-OSS-120B 为 0.636（0.604-0.667），Qwen 3.6-27B 为 0.624（0.593-0.655），特异度范围为 0.952 至 0.991。遗漏占假阴性的 94% 以上。特征时间和临床细节分别在超过 92% 和超过 97% 的评估中被判定为有支持或合理。结果在不同笔记来源中以及在包含不一致评估的分析中均一致。【结论】多智能体 AI 流水线提供了一种可行的方法，可从临床笔记中以高精确率提取输血反应信号。我们的工作可能应用于主动血液警戒、反应分类和大数据研究。",
-  "day": "2026-11-10"
- },
- {
-  "title": "Artificial Intelligence in Pediatric Hospital Medicine: Foundations, Clinical Applications, and Emerging Case Uses.",
-  "link": "https://pubmed.ncbi.nlm.nih.gov/43001824/",
-  "date": "2026-11-01T00:00:00+00:00",
-  "badge": "DOI 10.3928/19382359-20260826-03",
-  "source": "PubMed · Pediatric annals",
-  "source_group": "PubMed",
-  "home": "",
-  "evidence_hint": "同行评审",
-  "thin_src": false,
-  "thin": false,
-  "pop": null,
-  "id": "af378030aee7",
-  "keep": true,
-  "zh_title": "儿科医院医学中的AI：基础、应用与案例",
-  "summary": "综述梳理儿童医院医学中AI在病历记录、临床决策支持、预后建模等方面的应用、数据来源与现存局限。",
-  "key_points": [
-   "覆盖AI病历助手、病历总结与决策支持",
-   "涉及脓毒症预测、精准用药与罕见病诊断",
-   "数据源含电子病历、影像、可穿戴与基因组"
-  ],
-  "section": "落地与监管",
-  "type": "观点",
-  "tags": [
-   "临床NLP",
-   "电子病历",
-   "临床决策支持"
-  ],
-  "evidence": "同行评审",
-  "score": 4,
-  "reason": "综述类上限6分，覆盖面广但无新证据、无系统评价",
-  "processing": "model-enriched",
-  "abstract": "[Pediatric annals] Artificial intelligence (AI) is rapidly transforming health care and has important implications for pediatric hospital medicine. Advances in machine learning and large language models have enabled applications that support patient care in the areas of clinical documentation, decision making, and prognostic modeling. Pediatric AI systems leverage diverse data sources, including electronic health records, medical imaging, physiologic monitoring, wearable devices, and genomic data. Current applications include AI-powered scribes, chart summarization, clinical decision support, prediction of sepsis and clinical deterioration, precision pharmacotherapy, rare disease diagnosis, and mental health interventions. These technologies have demonstrated potential to reduce clinician workload, enhance diagnostic accuracy, and facilitate earlier therapeutic interventions. However, significant challenges remain, including limited and heterogeneous pediatric datasets by virtue of age and developmental characteristics in children, bias, privacy concerns, lack of representativeness, and the need for rigorous validation and oversight. As AI adoption expands, pediatric hospitalists require foundational knowledge of AI principles and limitations to ensure safe, equitable, and effective implementation. With appropriate governance and multidisciplinary collaboration, AI has the potential to improve pediatric inpatient outcomes and health care delivery.",
-  "zh_abstract": "[Pediatric annals] 人工智能（artificial intelligence, AI）正在迅速改变医疗保健，并对儿科医院医学具有重要影响。机器学习和大型语言模型（large language models）的进展已使相关应用能够支持临床文档、决策和预后建模领域的患者照护。儿科AI系统利用多样化的数据来源，包括电子健康记录、医学影像、生理监测、可穿戴设备和基因组数据。当前应用包括AI驱动的记录员、病历摘要、临床决策支持、脓毒症和临床恶化的预测、精准药物治疗、罕见病诊断和心理健康干预。这些技术已显示出减少临床医生工作负荷、提高诊断准确性和促进更早治疗干预的潜力。然而，仍然存在重大挑战，包括由于儿童年龄和发育特征导致的儿科数据集有限且异质性高、偏倚、隐私问题、缺乏代表性，以及需要严格验证和监督。随着AI应用的扩大，儿科医院医学专科医生需要具备AI原理和局限性的基础知识，以确保安全、公平和有效的实施。通过适当的治理和多学科合作，AI有潜力改善儿科住院患者的结局和医疗保健服务。",
-  "day": "2026-11-10"
- },
- {
-  "title": "Artificial Intelligence in Pediatric Hospital Medicine: Governance, Ethics, Education, Research, and the Future Workforce.",
-  "link": "https://pubmed.ncbi.nlm.nih.gov/43001826/",
-  "date": "2026-11-01T00:00:00+00:00",
-  "badge": "DOI 10.3928/19382359-20260826-05",
-  "source": "PubMed · Pediatric annals",
-  "source_group": "PubMed",
-  "home": "",
-  "evidence_hint": "同行评审",
-  "thin_src": false,
-  "thin": false,
-  "pop": null,
-  "id": "08af3c4a2c7d",
-  "keep": true,
-  "zh_title": "儿科医院医学中的人工智能：治理、伦理、教育与研究",
-  "summary": "综述讨论儿科住院医疗中 AI 的治理、伦理、医学教育与研究议题，强调透明度与人监督。",
-  "key_points": [
-   "家庭在透明与人类监督下较能接受 AI 辅助",
-   "需治理问责、隐私、监管空白与部署后监测",
-   "算法偏倚与数据代表性或加剧医疗不平等"
-  ],
-  "section": "落地与监管",
-  "type": "观点",
-  "tags": [
-   "公平与安全",
-   "临床落地",
-   "可解释性"
-  ],
-  "evidence": "同行评审",
-  "score": 4,
-  "reason": "综述述评类，无新数据，上限档内偏下",
-  "processing": "model-enriched",
-  "abstract": "[Pediatric annals] Artificial intelligence (AI) is increasingly influencing pediatric inpatient care, extending beyond clinical applications to many areas of health care delivery, medical education, and research. Studies suggest that families are receptive to AI-assisted care if transparency, human oversight, and shared decision making are maintained. Effective governance is necessary to address concerns related to accountability, privacy, regulatory gaps, postdeployment monitoring, and equitable implementation. Algorithmic bias, data representativeness, informed consent, and the potential for AI to exacerbate health care disparities pose new ethical concerns. Explainable AI may improve transparency, trust, and acceptance by clinicians through making AI-generated recommendations more understandable. AI can also transform medical education through personalized learning, simulation, and clinical decision support, while requiring new competencies in AI literacy. AI offers opportunities to expedite clinical trials and data analysis but requires pediatric-specific frameworks to address age-related bias and emphasize ethical use of pediatric data in research. Responsible implementation, strong oversight, multidisciplinary collaboration, and continued clinician leadership will be essential to realizing AI's potential while safeguarding the welfare of pediatric patients and their families.",
-  "zh_abstract": "[Pediatric Annals] 人工智能（AI）正日益影响儿科住院护理，其影响已超越临床应用，扩展到医疗保健服务、医学教育和研究的许多领域。研究表明，如果保持透明度、人工监督和共享决策，家庭对 AI 辅助护理持接受态度。有效的治理对于应对问责、隐私、监管空白、部署后监测和公平实施相关的问题十分必要。算法偏倚、数据代表性、知情同意，以及 AI 可能加剧医疗保健差异，带来了新的伦理关切。可解释 AI 可能通过使 AI 生成的建议更易理解，从而提高透明度、信任度和临床医生的接受度。AI 还可以通过个性化学习、模拟和临床决策支持改变医学教育，同时要求具备 AI 素养方面的新能力。AI 为加速临床试验和数据分析提供了机会，但需要儿科专用框架来应对年龄相关偏倚，并强调研究中儿科数据的伦理使用。负责任地实施、强有力的监督、多学科合作以及持续的临床医生领导，对于在保障儿科患者及其家庭福祉的同时实现 AI 的潜力至关重要。",
-  "day": "2026-11-10"
  }
 ]
