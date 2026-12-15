@@ -208,7 +208,13 @@
 "processing": "model-enriched",
 "abstract": "[Methods in molecular biology (Clifton, N.J.)] Pulmonary diseases currently pose significant threats to global health, spanning common chronic conditions including lung cancer, chronic obstructive pulmonary disease (COPD), and asthma, as well as infectious and inflammatory diseases like tuberculosis, interstitial lung disease (ILD), and COVID-19. Therefore, accurate diagnosis, effective therapeutic strategies, and reliable assessment of prognosis for pulmonary diseases are essential for improving patient outcomes and safeguarding public health. Despite the increasing availability of medical imaging and pathological data owing to improvements in detection technologies, what is becoming increasingly evident are the limitations of conventional diagnosis, which relies solely on clinicians' subjective judgment based on imaging, pulmonary function, pathology, and clinical experience. In recent years, artificial intelligence (AI) technology, especially machine learning (ML) and deep learning (DL), has made significant progress in areas such as image recognition and model construction. Numerous studies have demonstrated the widespread application of AI in the screening and diagnosis of lung diseases, the optimization of treatment strategies, and prognosis assessment, revealing its remarkable ability to process and interpret complex clinical data. Although concerns persist regarding data quality, the \"black box\" nature of algorithms, clinical practice, and the regulatory landscape, the application of AI in lung disease research and clinical care is more and more promising. In this review, we summarize the latest advances of AI in the diagnosis and treatment of pulmonary diseases, analyze the challenges and limitations of current AI technologies ranging from data and algorithms to clinical translation, and highlight directions for future research.",
 "zh_abstract": "[Methods in molecular biology (Clifton, N.J.)] 肺部疾病目前对全球健康构成重大威胁，涵盖常见慢性疾病，包括肺癌、慢性阻塞性肺疾病（COPD）和哮喘，以及感染性和炎症性疾病，如结核病、间质性肺疾病（ILD）和COVID-19。因此，对肺部疾病进行准确诊断、采取有效治疗策略以及可靠评估预后，对于改善患者结局和保障公共卫生至关重要。尽管随着检测技术的进步，医学影像和病理数据的可及性日益增加，但越来越明显的是，仅依赖临床医生基于影像、肺功能、病理和临床经验的主观判断的传统诊断存在局限性。近年来，人工智能（AI）技术，尤其是机器学习（ML）和深度学习（DL），在图像识别和模型构建等领域取得了显著进展。大量研究已证明AI在肺部疾病筛查和诊断、治疗策略优化以及预后评估中的广泛应用，显示出其处理和解释复杂临床数据的显著能力。尽管在数据质量、算法的“黑箱”性质、临床实践和监管环境方面仍存在担忧，但AI在肺部疾病研究和临床照护中的应用正日益具有前景。在本综述中，我们总结了AI在肺部疾病诊断和治疗中的最新进展，分析了当前AI技术从数据和算法到临床转化方面的挑战和局限性，并强调了未来研究方向。",
-"day": "2026-11-20"
+"day": "2026-11-20",
+"also": [
+{
+"source": "PubMed · Orvosi hetilap",
+"link": "https://pubmed.ncbi.nlm.nih.gov/43184537/"
+}
+]
 },
 {
 "title": "AI-Based Anatomy Recognition in Minimally Invasive Kidney Surgery",
