@@ -175,7 +175,13 @@
 "processing": "model-enriched",
 "abstract": "[ANZ journal of surgery] Craniosynostosis, the premature fusion of cranial sutures, can cause abnormal skull shapes, neurological issues and aesthetic concerns. Surgical correction is standard, but planning is complex and operator-dependent. Artificial intelligence (AI) offers the potential to enhance diagnosis, optimise planning and predict postoperative outcomes. A scoping review following PRISMA-ScR guidelines identified 11 studies involving paediatric patients with craniosynostosis. AI methods included unsupervised machine learning, convolutional neural networks, finite element models and variational autoencoders. Applications encompassed cranial severity scoring, phenotype classification, preoperative surgical simulation, intraoperative guidance and outcome prediction. AI-derived metrics correlated strongly with expert assessments, facilitated patient-specific planning and predicted postoperative aesthetics. AI is a transformative adjunct in craniosynostosis surgery. Clinically, it improves diagnostic accuracy, supports personalised surgical planning and guides intraoperative decision-making. Some studies show AI can contribute to better functional and aesthetic outcomes, showing great promise in the paediatric surgical field. Although AI does not replace clinical expertise, it enhances precision and reproducibility. Future research should prioritise prospective validation, integration into surgical workflows and development of interpretable, surgeon-friendly AI tools to maximise clinical benefit.",
 "zh_abstract": "[ANZ journal of surgery] 颅缝早闭是指颅缝过早融合，可导致颅骨形状异常、神经学问题和美学顾虑。手术矫正是标准治疗，但规划复杂且依赖操作者。人工智能（AI）有望增强诊断、优化规划并预测术后结局。一项遵循PRISMA-ScR指南的范围综述识别出11项涉及颅缝早闭儿科患者的研究。AI方法包括无监督机器学习、卷积神经网络、有限元模型和变分自编码器。应用涵盖颅骨严重程度评分、表型分类、术前手术模拟、术中引导和结局预测。AI得出的指标与专家评估高度相关，促进了患者特异性规划，并预测了术后美学。AI是颅缝早闭手术中的变革性辅助手段。在临床上，它提高诊断准确性、支持个性化手术规划并指导术中决策。一些研究显示AI可有助于改善功能和美学结局，在儿科外科领域展现出巨大前景。尽管AI不能替代临床专业知识，但它增强了精确性和可重复性。未来研究应优先开展前瞻性验证、整合到手术工作流程中，并开发可解释、外科医生友好的AI工具，以最大化临床获益。",
-"day": "2026-11-16"
+"day": "2026-11-16",
+"also": [
+{
+"source": "PubMed · Facial plastic surgery : FPS",
+"link": "https://pubmed.ncbi.nlm.nih.gov/43192823/"
+}
+]
 },
 {
 "title": "Artificial Intelligence Assisted Innovative Low-cost Skin Testing Model to Accelerate Person-centered TB Prevention Services in Tanzania, Mozambique and Uganda",

@@ -347,6 +347,12 @@
 "processing": "model-enriched",
 "abstract": "Hugging Face model; tags: transformers, safetensors, gemma4, image-text-to-text, heretic, uncensored, decensored, abliterated, reproducible, medical, medical-reasoning, any-to-any, arxiv:2604.05081, arxiv:2405.03162, arxiv:2601.13918",
 "zh_abstract": "Hugging Face 模型；标签：transformers、safetensors、gemma4、image-text-to-text（图像-文本到文本）、heretic、uncensored（无删减）、decensored（去审查）、abliterated（消融拒答）、reproducible（可复现）、medical（医学）、medical-reasoning（医学推理）、any-to-any（任意到任意）、arxiv:2604.05081、arxiv:2405.03162、arxiv:2601.13918",
-"day": "2026-12-08"
+"day": "2026-12-08",
+"also": [
+{
+"source": "Hugging Face",
+"link": "https://huggingface.co/xtools-at/medgemma-2-26B-A4B-it-UNCENSORED-heretic"
+}
+]
 }
 ]
