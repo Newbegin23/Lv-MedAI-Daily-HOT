@@ -122,6 +122,10 @@
 {
 "source": "Hugging Face",
 "link": "https://huggingface.co/google/medgemma-2-E4B-it"
+},
+{
+"source": "Hugging Face",
+"link": "https://huggingface.co/geoffsym/google_medgemma-2-26B-A4B-it-basalt"
 }
 ],
 "keep": true,

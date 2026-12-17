@@ -499,9 +499,16 @@
 "processing": "model-enriched",
 "day": "2026-12-16",
 "abstract_days": [
-"2026-12-16"
+"2026-12-16",
+"2026-12-17"
 ],
-"abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
+"abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID",
+"also": [
+{
+"source": "PubMed · Medical image analysis",
+"link": "https://pubmed.ncbi.nlm.nih.gov/43186570/"
+}
+]
 },
 {
 "title": "Deep Learning-Enabled Label-Free Quantification of Polyploid Cancer Cells",
