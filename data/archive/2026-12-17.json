@@ -1,5 +1,39 @@
 [
 {
+"title": "Racial and ethnic representation in AI and machine learning clinical trials compared with conventional trials",
+"link": "https://www.nature.com/articles/s41746-026-03679-y",
+"date": "2026-12-17T00:00:00+00:00",
+"source": "npj Digital Medicine",
+"source_group": "npj Digital Medicine",
+"home": "",
+"evidence_hint": "同行评审",
+"thin_src": false,
+"thin": false,
+"badge": "DOI 10.1038/s41746-026-03679-y",
+"pop": null,
+"id": "4fd22ff057cc",
+"keep": true,
+"zh_title": "AI临床试验种族代表性对比传统试验",
+"summary": "对比107项AI/ML与516项常规美国临床试验，黑人在AI试验中代表性过高，西语裔与亚裔在两队列均不足。",
+"key_points": [
+"107项AI/ML试验对比516项常规试验",
+"黑人中位PPR：AI试验1.41 vs 常规1.01",
+"西语裔0.47 vs 0.62、亚裔0.41 vs 0.26，均不足"
+],
+"section": "落地与监管",
+"type": "论文",
+"tags": [
+"公平与安全"
+],
+"evidence": "同行评审",
+"score": 6,
+"reason": "同行评审公平性分析，基于公开注册数据、样本量可观，但属回顾性观察，无临床结局",
+"processing": "model-enriched",
+"abstract": "How racial and ethnic representation in artificial intelligence and machine learning (AI/ML) trials compares with conventional trials remains unclear. We compared 107 US trials matching AI/ML search terms with posted ClinicalTrials.gov results with 516 conventional trials, frequency-matched on start year and enrollment band. We computed trial-level participation-to-prevalence ratios (PPRs) with values above or below 1.0 indicating overrepresentation or underrepresentation, respectively, relative to US adults. Black participants were overrepresented in AI/ML trials and near parity in conventional trials (median PPR 1.41 vs 1.01; P = 0.02); the difference had the same direction across 1000 comparator selections. White participants were overrepresented in both cohorts (1.12 vs 1.23; P = 0.02); Hispanic/Latinx (0.47 vs 0.62) and Asian (0.41 vs 0.26) participants were underrepresented in both cohorts. The AI/ML vs conventional-trial comparison identifies higher Black representation alongside shared Hispanic/Latinx and Asian shortfalls relative to national benchmarks, highlighting opportunities to improve inclusion across both types of clinical research.",
+"zh_abstract": "人工智能与机器学习（AI/ML）试验中的种族和族裔代表性相较于传统试验如何，目前仍不清楚。我们将107项匹配AI/ML检索词并已公布ClinicalTrials.gov结果的美国试验与516项传统试验进行比较，按启动年份和入组规模区间进行频数匹配。我们计算了试验水平的参与-患病率比值（PPR），其值高于或低于1.0分别表示相对于美国成年人过度代表或代表不足。黑人参与者在AI/ML试验中过度代表，而在传统试验中接近持平（中位PPR 1.41 vs 1.01；P = 0.02）；在1000种对照选择中该差异方向一致。白人参与者在两个队列中均过度代表（1.12 vs 1.23；P = 0.02）；西班牙裔/拉丁裔（0.47 vs 0.62）和亚裔（0.41 vs 0.26）参与者在两个队列中均代表不足。AI/ML试验与传统试验的比较显示，黑人代表性较高，同时西班牙裔/拉丁裔和亚裔相对于全国基准均存在不足，这凸显了在两类临床研究中改善包容性的机会。",
+"day": "2026-12-17"
+},
+{
 "title": "Current validation practice undermines surgical AI development",
 "link": "https://www.nature.com/articles/s41551-026-01841-1",
 "date": "2026-12-16T00:00:00+00:00",
@@ -73,6 +107,81 @@
 "day": "2026-12-17"
 },
 {
+"title": "Virtual staining in the multimodal era: A systematic review of algorithms and applications",
+"link": "https://www.sciencedirect.com/science/article/pii/S1361841526004913?dgcid=rss_sd_all",
+"date": "2026-12-17T10:15:28.895622+00:00",
+"source": "Medical Image Analysis",
+"source_group": "Medical Image Analysis",
+"home": "",
+"evidence_hint": "同行评审",
+"thin_src": false,
+"thin": false,
+"badge": "",
+"pop": null,
+"id": "12b0a895c606",
+"_abs_err": "page: HTTP Error 403: Forbidden",
+"keep": true,
+"zh_title": "多模态时代的虚拟染色：算法与应用系统综述",
+"summary": "《Medical Image Analysis》一篇系统综述，梳理多模态背景下虚拟染色（计算染色）的算法及其应用（仅有题录信息，未见全文）。",
+"key_points": [
+"发表于 Medical Image Analysis，属同行评审系统综述",
+"主题为多模态时代虚拟染色算法与应用",
+"条目仅有题录与作者信息，未提供纳入研究数量与结论"
+],
+"section": "影像与病理",
+"type": "论文",
+"tags": [
+"病理",
+"医学影像",
+"多模态"
+],
+"evidence": "同行评审",
+"score": 6,
+"reason": "同行评审系统综述、主题为影像/病理核心方向，属综述上限档；未见纳入研究与结论细节",
+"processing": "model-enriched",
+"day": "2026-12-17",
+"abstract_days": [
+"2026-12-17"
+],
+"abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
+},
+{
+"title": "AI and Relational Deskilling: The Impact of AI on Clinical Expertise",
+"link": "https://ai.nejm.org/doi/full/10.1056/AIp2600954?af=R&rss=currentIssue",
+"date": "2026-12-16T06:00:00+00:00",
+"source": "NEJM AI",
+"source_group": "NEJM AI",
+"home": "",
+"evidence_hint": "同行评审",
+"thin_src": false,
+"thin": false,
+"badge": "DOI 10.1056/AIp2600954",
+"pop": null,
+"id": "e752d1c3b1e1",
+"_abs_err": "page: HTTP Error 403: Forbidden",
+"keep": true,
+"zh_title": "AI与关系性技能退化：对临床专长的影响",
+"summary": "NEJM AI 观点文章指出，AI 导致的临床能力退化不只涉及临床推理，还包括沟通、团队协作与伦理判断等关系性技能。",
+"key_points": [
+"现有担忧主要集中于临床推理能力的退化",
+"沟通、团队协作、情商与伦理判断也可能因委托给 AI 而弱化",
+"需针对性培训、纵向研究，以及为医生判断留空间的 AI 设计"
+],
+"section": "落地与监管",
+"type": "观点",
+"tags": [
+"临床落地",
+"公平与安全"
+],
+"evidence": "同行评审",
+"score": 4,
+"reason": "同行评审观点文章，无实证数据或外部验证，属常规观点档。",
+"processing": "model-enriched",
+"day": "2026-12-17",
+"abstract": "AbstractConcerns about AI-driven deskilling in medicine have predominantly revolved around the deterioration of clinical reasoning. This reading is justified but incomplete. Clinical expertise also comprises relational skills, teamwork, communication, emotional intelligence, and ethical deliberation - which may deteriorate when routinely delegated to AI. Safeguarding them requires clinicians trained in precisely the skills at risk of erosion, longitudinal research across the full spectrum of clinical expertise, and AI designed to favor deliberation and leave room for clinicians' own judgment.",
+"zh_abstract": "摘要：对人工智能驱动的医学去技能化的担忧，主要围绕临床推理能力的退化展开。这种解读有其合理性，但并不完整。临床专长还包括关系技能、团队合作、沟通、情绪智力和伦理审思——当这些方面被常规性地委托给人工智能时，它们可能会退化。要保护这些能力，需要让临床医生接受恰是那些面临侵蚀风险的技能的培训，开展涵盖临床专长全谱系的纵向研究，并设计倾向于审慎思考、同时为临床医生自身判断留出空间的人工智能。"
+},
+{
 "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
 "link": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
 "date": "2026-12-16T11:02:32Z",
@@ -143,6 +252,114 @@
 "day": "2026-12-17"
 },
 {
+"title": "Beyond socratic questioning: designing GenAI-mediated metacognitive scaffolding for clinical reasoning in medical education",
+"link": "https://www.nature.com/articles/s41746-026-03506-4",
+"date": "2026-12-16T00:00:00+00:00",
+"source": "npj Digital Medicine",
+"source_group": "npj Digital Medicine",
+"home": "",
+"evidence_hint": "同行评审",
+"thin_src": false,
+"thin": false,
+"badge": "DOI 10.1038/s41746-026-03506-4",
+"pop": null,
+"id": "f60d3bb28a77",
+"keep": true,
+"zh_title": "生成式AI元认知脚手架用于医学教育临床推理设计",
+"summary": "用设计学研究在三轮迭代中构建生成式AI元认知脚手架，嵌入模拟问诊环境支持医学生临床推理。",
+"key_points": [
+"设计型研究，在三轮循环中迭代优化脚手架",
+"固定预置问题主要起任务提醒作用",
+"苏格拉底式提问支持较广但失衡，有时令学生不适"
+],
+"section": "落地与监管",
+"type": "论文",
+"tags": [
+"医学大模型",
+"临床落地"
+],
+"evidence": "同行评审",
+"score": 4,
+"reason": "医学教育设计研究，样本与验证信息有限，未见外部验证或结局对照，属增量档。",
+"processing": "model-enriched",
+"abstract": "Clinical reasoning (CR) underpins clinical expertise, yet fostering its development remains challenging. Effective CR requires students to monitor and control how their reasoning develops as a clinical problem unfolds. These processes are commonly described as metacognition. Existing approaches provide limited timely and adaptive support for students’ metacognition as reasoning evolves. Generative artificial intelligence (GenAI) creates opportunities for delivering such support, but how GenAI-mediated metacognitive scaffolding should be designed remains unclear. Using design-based research, we designed and iteratively refined such scaffolding within a simulated history-taking environment across three cycles. Fixed predefined questions functioned mainly as task reminders. Socratic questioning provided broader metacognitive support but was imbalanced and was sometimes experienced as endless and as knowledge testing. Adaptive on-demand scaffolding provided more balanced support and enabled students to select support aligned with their evolving reasoning needs. Designing GenAI-mediated metacognitive scaffolding requires context integration, balanced support, and promotion of student agency.",
+"zh_abstract": "临床推理（CR）是临床专业能力的基础，但培养其发展仍具挑战性。有效的临床推理要求学生随着临床问题的展开，监测并调控自身推理的发展方式。这些过程通常被称为元认知。现有方法在学生推理演变过程中为其元认知提供的及时且适应性支持有限。生成式人工智能（GenAI）为提供此类支持创造了机会，但如何设计由GenAI介导的元认知支架仍不清楚。采用基于设计的研究（design-based research），我们在一个模拟病史采集环境中，历经三个周期设计并迭代完善了此类支架。预先固定的问题主要起到任务提示的作用。苏格拉底式提问提供了更广泛的元认知支持，但支持分布不均衡，且有时被体验为无休止的追问和对知识的考查。适应性按需支架提供了更均衡的支持，并使学生能够选择与其不断演变的推理需求相一致的支持。设计由GenAI介导的元认知支架需要情境整合、均衡的支持以及对学生的自主性的促进。",
+"day": "2026-12-17"
+},
+{
+"title": "BrainTRACE v2: Benchmarking Vision-Language Models and Tool-Using Agents on Multi-Disease, Longitudinal Brain MRI",
+"link": "https://arxiv.org/abs/2612.27086",
+"date": "2026-12-16T18:05:17+00:00",
+"source": "arXiv",
+"source_group": "arXiv",
+"home": "",
+"evidence_hint": "预印本",
+"thin_src": false,
+"thin": false,
+"badge": "arXiv 2612.27086",
+"pop": null,
+"id": "aa31ae060b24",
+"keep": true,
+"zh_title": "BrainTRACE v2：脑 MRI 视觉语言模型与工具智能体纵向阅片基准",
+"summary": "预印本发布脑 MRI 阅片基准 BrainTRACE v2，含 18 个数据集、10,262 道单步题与 35 例多访视完整报告任务，并提出 BrainReader 智能体框架。",
+"key_points": [
+"覆盖18个数据集，含正常扫描，共10,262道单步题",
+"35例多访视完整阅片报告，按事实评分评估",
+"配套BrainReader智能体框架，含18个专科工具"
+],
+"section": "影像与病理",
+"type": "论文",
+"tags": [
+"医学影像",
+"基准",
+"智能体"
+],
+"evidence": "预印本",
+"score": 6,
+"reason": "新发布的较大规模脑MRI基准，但为预印本，报告任务仅35例，证据待验证",
+"processing": "model-enriched",
+"abstract": "Radiologists read brain MRIs through a sequence of visual judgments across patient visits and synthesize their findings into a written report. However, existing vision-language model (VLM) benchmarks only ask isolated questions on preselected 2D slices, while medical agent benchmarks restrict brain tasks to tumor cohorts and omit written reports. To bridge these gaps, we introduce BrainTRACE v2, the first benchmark to evaluate clinical brain MRI reading from initial triage to fact-scored longitudinal reports. Co-designed with physicians across 18 datasets, BrainTRACE v2 unites routine clinical scans, including normal studies, with annotated disease cohorts across 10,262 single-step questions and 35 multi-visit complete readings. Alongside the benchmark, we propose BrainReader, a radiology agentic harness with 18 specialist tools and 25 clinical reading skills. Evaluating the same frontier models on the same patients across 2D slices, a base 3D coding agent, and BrainReader reveals a clear capability gap. Frontier VLMs on 2D slices fail on over half of longitudinal reports. Crucially, granting 3D volumes and Python in a base agent brings no significant first-reading gain for four of five frontier models, proving that raw 3D access and general coding are not enough. Equipped with BrainReader, all five models jump by 21 to 26 points in first-reading accuracy, enabling open-weight models to decisively outperform closed-source frontier VLMs. We will release the benchmark, evaluation suite, and BrainReader.",
+"zh_abstract": "放射科医师通过跨患者访视的一系列视觉判断来阅读脑部 MRI，并将他们的发现综合成一份书面报告。然而，现有的视觉-语言模型（VLM）基准仅在预先选定的 2D 切片上提出孤立的问题，而医学智能体基准将脑部任务限制在肿瘤队列中并省略了书面报告。为弥合这些差距，我们推出 BrainTRACE v2，这是首个评估从初始分诊到按事实评分的纵向报告的临床脑部 MRI 阅读的基准。BrainTRACE v2 与医师共同设计，涵盖 18 个数据集，将常规临床扫描（包括正常检查）与标注的疾病队列结合起来，包含 10,262 个单步问题和 35 份多访视完整阅片。除基准外，我们还提出 BrainReader，一个拥有 18 个专科工具和 25 项临床阅片技能的放射学智能体框架。在相同患者上，跨 2D 切片、基础 3D 编码智能体和 BrainReader 评估相同的前沿模型，揭示了明显的能力差距。前沿 VLM 在 2D 切片上对超过一半的纵向报告失败。至关重要的是，在基础智能体中赋予 3D 体积和 Python 并未给五个前沿模型中的四个带来显著的首次阅片增益，证明原始 3D 访问和通用编码是不够的。配备 BrainReader 后，所有五个模型在首次阅片准确率上跃升 21 至 26 个百分点，使开放权重模型能够决定性地超越闭源前沿 VLM。我们将发布该基准、评估套件和 BrainReader。",
+"day": "2026-12-17"
+},
+{
+"title": "[Research progress in intelligent shoulder and elbow orthopedics].",
+"link": "https://pubmed.ncbi.nlm.nih.gov/43193342/",
+"date": "2026-12-15T00:00:00+00:00",
+"badge": "DOI 10.7507/1002-1892.202606077",
+"source": "PubMed · Zhongguo xiu fu chong jian wai ke za zhi = Zhongguo xiufu chongjian waike zazhi = Chinese journal of reparative and reconstructive surgery",
+"source_group": "PubMed",
+"home": "",
+"evidence_hint": "同行评审",
+"thin_src": false,
+"thin": false,
+"pop": null,
+"id": "ace31d33cb6e",
+"keep": true,
+"zh_title": "肩肘骨科智能化研究进展",
+"summary": "综述阐述智能化肩肘外科的概念与技术构成，梳理人工智能、机器学习、深度学习、自然语言处理、三维重建、增强现实与智能交互系统在辅助诊断、治疗决策、手术规划、预后预测、康复管理和患者教育中的应用，并分析现存问题与未来方向。",
+"key_points": [
+"属综述，无原始数据与外部验证",
+"涵盖辅助诊断、治疗决策、手术规划等环节",
+"涉及AI、深度学习、三维重建、增强现实等技术",
+"分析现存问题与未来发展方向"
+],
+"section": "临床预测与决策",
+"type": "论文",
+"tags": [
+"手术",
+"临床决策支持",
+"医学影像"
+],
+"evidence": "同行评审",
+"score": 4,
+"reason": "叙述性综述，无原始数据与验证，属增量档",
+"processing": "model-enriched",
+"abstract": "[Zhongguo xiu fu chong jian wai ke za zhi = Zhongguo xiufu chongjian waike zazhi = Chinese journal of reparative and reconstructive surgery] To elaborate on the conceptual connotation, technical composition, and current clinical application status of intelligent shoulder and elbow surgery, and to analyze its existing problems and future development directions. Guided by clinical problems in shoulder and elbow surgery, this study reviewed the applications of artificial intelligence, machine learning, deep learning, natural language processing, three-dimensional reconstruction, augmented reality, and intelligent interactive systems in shoulder and elbow surgery, focusing on auxiliary diagnosis, treatment decision-making, surgical planning, prognosis prediction, rehabilitation management, and patient education. The application of artificial intelligence in shoulder and elbow surgery has gradually extended from early automatic image recognition to a complete clinical chain including three-dimensional preoperative planning, patient-specific instruments, intraoperative augmented reality navigation, wearable intelligent rehabilitation, and patient education driven by large language models. Intelligent technology has shown great potential in improving diagnostic efficiency, optimizing resource allocation, and enhancing individualized treatment. However, there are still issues such as insufficient external validation, large data heterogeneity, limited interpretability, and inadequate embedding in the real world. Intelligent shoulder and elbow surgery is evolving from a traditional experience-driven model to a data-enhanced, decision-aiding, and process-collaborative model. In the future, efforts should be made to promote its transition from \"algorithmic feasibility\" to \"clinical usability\" through multi-center data integration, prospective clinical validation, multimodal fusion, and standardized reporting.",
+"zh_abstract": "[中国修复重建外科杂志（Zhongguo xiu fu chong jian wai ke za zhi = Zhongguo xiufu chongjian waike zazhi = Chinese journal of reparative and reconstructive surgery）] 阐述智能肩肘外科的概念内涵、技术构成及当前临床应用现状，并分析其存在的问题与未来发展方向。以肩肘外科临床问题为导向，本研究复习了人工智能、机器学习、深度学习、自然语言处理、三维重建、增强现实及智能交互系统在肩肘外科中的应用，重点关注辅助诊断、治疗决策、手术规划、预后预测、康复管理和患者教育。人工智能在肩肘外科中的应用已从早期的自动图像识别逐渐延伸至涵盖三维术前规划、患者特异性器械、术中增强现实导航、可穿戴智能康复以及由大语言模型驱动的患者教育的完整临床链条。智能技术在提高诊断效率、优化资源配置和增强个体化治疗方面显示出巨大潜力。然而，仍存在外部验证不足、数据异质性大、可解释性有限以及在真实世界中嵌入不足等问题。智能肩肘外科正从传统的经验驱动模式向数据增强、决策辅助和流程协同的模式演进。未来应通过多中心数据整合、前瞻性临床验证、多模态融合和规范化报告，推动其从“算法可行性”向“临床可用性”转变。",
+"day": "2026-12-17"
+},
+{
 "title": "Report: Frontier AI Models Practicing Medicine Fail Most of the Time",
 "link": "https://medcitynews.com/2026/12/report-frontier-ai-models-practicing-medicine-fail-most-of-the-time/",
 "date": "2026-12-16T21:10:16+00:00",
@@ -176,6 +393,43 @@
 "abstract": "Alterra Labs introduced a new clinical AI benchmark which found the best performing model — OpenAI’s GPT6.3 Astra — has a pass rate of 47%. The post Report: Frontier AI Models Practicing Medicine Fail Most of the Time appeared first on MedCity News .",
 "zh_abstract": "Alterra Labs 推出了一项新的临床 AI 基准测试，该测试发现表现最佳的模型——OpenAI 的 GPT6.3 Astra——通过率为 47%。《报告：前沿 AI 模型行医大多失败》（Report: Frontier AI Models Practicing Medicine Fail Most of the Time）一文最初发布于 MedCity News。",
 "day": "2026-12-17"
+},
+{
+"title": "CEG-Net: Dual-branch edge-guided network with cross-branch gated fusion and adaptive statistical self-attention for medical image classification",
+"link": "https://www.sciencedirect.com/science/article/pii/S1361841526004883?dgcid=rss_sd_all",
+"date": "2026-12-17T10:15:28.895622+00:00",
+"source": "Medical Image Analysis",
+"source_group": "Medical Image Analysis",
+"home": "",
+"evidence_hint": "同行评审",
+"thin_src": false,
+"thin": false,
+"badge": "",
+"pop": null,
+"id": "c2b9170acfc7",
+"_abs_err": "page: HTTP Error 403: Forbidden",
+"keep": true,
+"zh_title": "CEG-Net：跨分支门控融合边缘引导医学影像分类网络",
+"summary": "Medical Image Analysis 提出双分支边缘引导网络CEG-Net，含跨分支门控融合与自适应统计自注意力用于医学图像分类。",
+"key_points": [
+"双分支边缘引导架构",
+"跨分支门控融合模块",
+"自适应统计自注意力，面向医学图像分类"
+],
+"section": "影像与病理",
+"type": "论文",
+"tags": [
+"医学影像"
+],
+"evidence": "同行评审",
+"score": 3,
+"reason": "常规影像分类方法论文，仅题录信息，未见外部验证或多中心数据，属增量档。",
+"processing": "model-enriched",
+"day": "2026-12-17",
+"abstract_days": [
+"2026-12-17"
+],
+"abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
 {
 "title": "Who actually has cancer?: A machine learning phenotype for accurate identification of cancer cases in the EHR",
@@ -283,6 +537,76 @@
 "day": "2026-12-17"
 },
 {
+"title": "OncoITE: Machine learning to predict personalized treatment outcomes in advanced non-small cell lung cancer",
+"link": "https://www.medrxiv.org/content/10.64898/2026.12.14.26369855v1?rss=1",
+"date": "2026-12-15T00:00:00+00:00",
+"source": "medRxiv",
+"source_group": "medRxiv",
+"home": "",
+"evidence_hint": "预印本",
+"thin_src": false,
+"thin": false,
+"badge": "DOI 10.64898/2026.12.14.26369855",
+"pop": null,
+"id": "e942664e7761",
+"keep": true,
+"zh_title": "OncoITE：预测晚期非小细胞肺癌个体化疗效的机器学习框架",
+"summary": "预印本提出OncoITE框架，以T-learner结合随机生存森林，反事实预测晚期NSCLC一线治疗方案的TTNT与总生存。",
+"key_points": [
+"按治疗策略反事实预测TTNT与总生存",
+"T-learner架构结合治疗特异性随机生存森林",
+"面向晚期NSCLC临床与基因组异质性"
+],
+"section": "临床预测与决策",
+"type": "论文",
+"tags": [
+"临床预测",
+"肿瘤"
+],
+"evidence": "预印本",
+"score": 5,
+"reason": "预印本新方法，个体化疗效预测，摘要未见外部验证，属值得一看档",
+"processing": "model-enriched",
+"abstract": "Advanced non-small cell lung cancer (aNSCLC) is characterized by substantial clinical, pathological, and genomic heterogeneity, making personalized treatment strategies necessary to optimize patient outcomes. Yet, it is often unclear which treatment strategy will have the best predicted treatment outcome. Machine learning (ML) has strong potential in the challenge of predicting treatment outcomes in aNSCLC. Here, we develop OncoITE, a machine learning framework to predict individual-level treatment effects in aNSCLC. Methodologically, OncoITE predicts individual-level treatment effects by generating counterfactual predictions of time-to-next-treatment (TTNT) and overall survival (OS) across first-line treatment strategies, including chemotherapy, immunotherapy, targeted therapy, and combination regimens. OncoITE combines treatment-specific random survival forests within a T-learner architecture to account for heterogeneity in the treatment response across demographic, clinical, pathological, and genomic factors, thereby predicting the relative effectiveness of various treatment options for different endpoints. We applied OncoITE to a deidentified US-based NSCLC clinicogenomic database comprising real-world data from patients with aNSCLC (N = 9,812). In a model-based analysis, patients whose observed first-line treatment was concordant with the OncoITE-selected treatment strategy showed a higher predicted TTNT under the observed treatment than discordant patients (median 332.3 vs. 187.2 days; difference 145.1 days; p < 0.001). A model-based counterfactual evaluation suggests that, compared to era-averaged 2013-2020 treatment practice, OncoITE-selected treatment strategies were estimated to increase the median predicted TTNT by 29.7%, corresponding to 67.5 days. OncoITE also identified patient clinical and molecular characteristics associated with differences in predicted benefit across treatment strategies. These findings suggest that OncoITE can provide personalized predictions of treatment outcomes and generate hypotheses about treatment effect heterogeneity, including mutation-specific treatment effectiveness and predictive biomarkers for identifying clinically relevant subgroups for further study.",
+"zh_abstract": "晚期非小细胞肺癌（aNSCLC）以显著的临床、病理和基因组异质性为特征，因此需要个体化治疗策略以优化患者结局。然而，往往不清楚哪种治疗策略将具有最佳的预测治疗结局。机器学习（ML）在预测aNSCLC治疗结局这一挑战中具有强大潜力。在此，我们开发了OncoITE，一种用于预测aNSCLC个体水平治疗效应的机器学习框架。在方法学上，OncoITE通过生成一线治疗策略（包括化疗、免疫治疗、靶向治疗和联合方案）下至下次治疗时间（TTNT）与总生存期（OS）的反事实预测，来预测个体水平的治疗效应。OncoITE在T-learner架构内结合治疗特异性随机生存森林，以考虑治疗反应在人口学、临床、病理和基因组因素上的异质性，从而预测不同治疗选择针对不同终点的相对有效性。我们将OncoITE应用于一个去标识化的美国NSCLC临床基因组数据库，该数据库包含aNSCLC患者的真实世界数据（N = 9,812）。在一项基于模型的分析中，观察到的一线治疗与OncoITE所选治疗策略一致的患者，其在观察治疗下的预测TTNT高于不一致的患者（中位332.3 vs. 187.2天；差值145.1天；p < 0.001）。一项基于模型的反事实评估提示，与2013-2020年时代平均治疗实践相比，估计OncoITE所选治疗策略可使中位预测TTNT增加29.7%，相当于67.5天。OncoITE还识别出与不同治疗策略间预测获益差异相关的患者临床和分子特征。这些发现提示，OncoITE能够提供个体化的治疗结局预测，并就治疗效应异质性提出假设，包括突变特异性治疗有效性，以及用于识别临床相关亚组以供进一步研究的预测性生物标志物。",
+"day": "2026-12-17"
+},
+{
+"title": "STAT+: In cardiology, AI aims to cut unnecessary invasive procedures. Can it also cut costs?",
+"link": "https://www.statnews.com/2026/12/17/ai-cardiology-ffrct-coronary-artery-disease-cost-benefit-analysis/?utm_campaign=rss",
+"date": "2026-12-17T09:30:00+00:00",
+"source": "STAT News",
+"source_group": "STAT News",
+"home": "",
+"evidence_hint": "",
+"thin_src": false,
+"thin": false,
+"badge": "",
+"pop": null,
+"id": "4287c1438810",
+"_abs_err": "page: no abstract in meta (181157 bytes; title: Does medical AI cut costs? A case study on FFRCT in cardiolo; text: Does medical AI cut costs? A case study on FFRCT in cardiology | STAT Skip to Main Content Manage al)",
+"keep": true,
+"zh_title": "AI以减有创操作和降成本为目标，真实世界结果不一",
+"summary": "STAT报道：一款用于冠心病的AI诊断工具承诺减少有创操作并降低医疗成本，但真实世界数据显示效果不一。",
+"key_points": [
+"AI诊断工具针对冠心病",
+"承诺减少有创操作和降低成本",
+"该工具的真实世界数据结果不一"
+],
+"section": "落地与监管",
+"type": "观点",
+"tags": [
+"临床决策支持",
+"临床落地",
+"医疗器械"
+],
+"evidence": "新闻",
+"score": 4,
+"reason": "新闻分析，仅有真实世界混合结果的定性表述，无具体数据，属增量",
+"processing": "model-enriched",
+"day": "2026-12-17"
+},
+{
 "title": "Predicting Outcomes and Chemotherapy Response in Pancreatic Cancer",
 "link": "https://clinicaltrials.gov/study/NCT07998224",
 "date": "2026-12-16T00:00:00+00:00",
@@ -385,6 +709,35 @@
 "2026-12-17"
 ],
 "abstract_err": "page: skipped; pubmed: empty; europepmc: HTTP Error 503: ; openalex: empty"
+},
+{
+"title": "微软医疗 AI 语音模型交出惊艳成绩单：成本暴降 83%、术语准度飙升 20%",
+"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTktpZklwZ0lfVFJEZnE4amVxQkpHMkhnYVNWUTNfSTdIcnB4ZERoaUhHRjFRSk13Z05KanJIcGR6RVRzMllsblFaUFd5ZmJpdjNWcTNkOFpSR0ROU2N2c280bTJPNXhnckZ1Vm9kcnUtM2hLVTAwa2Jvbm5UWmE0R0RBaHVEb181dlFmTjF3TlBYdUt5UFE?oc=5",
+"date": "2026-12-15T00:04:14+00:00",
+"source": "新浪财经",
+"source_group": "Google News · 中文医疗AI融资",
+"home": "https://finance.sina.com.cn",
+"evidence_hint": "",
+"thin_src": true,
+"thin": true,
+"badge": "",
+"pop": null,
+"id": "e8cf3c3e5664",
+"keep": true,
+"zh_title": "微软医疗AI语音模型称成本降83%、术语准度升20%",
+"summary": "标题称微软医疗语音模型成本降低83%、术语准确度提升20%，正文未提供，无法核实。",
+"key_points": [],
+"section": "大模型与智能体",
+"type": "模型",
+"tags": [
+"医学大模型",
+"临床NLP"
+],
+"evidence": "新闻",
+"score": 4,
+"reason": "仅标题、宣传式数字，无方法细节与对照，title_only封顶6，属增量偏低。",
+"processing": "model-enriched",
+"day": "2026-12-17"
 },
 {
 "title": "Abridge brings traditional dictation, clinical AI together in new desktop tool",
