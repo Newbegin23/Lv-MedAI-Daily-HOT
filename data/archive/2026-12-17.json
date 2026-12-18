@@ -141,7 +141,8 @@
 "processing": "model-enriched",
 "day": "2026-12-17",
 "abstract_days": [
-"2026-12-17"
+"2026-12-17",
+"2026-12-18"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -427,7 +428,8 @@
 "processing": "model-enriched",
 "day": "2026-12-17",
 "abstract_days": [
-"2026-12-17"
+"2026-12-17",
+"2026-12-18"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -706,9 +708,10 @@
 "processing": "model-enriched",
 "day": "2026-12-17",
 "abstract_days": [
-"2026-12-17"
+"2026-12-17",
+"2026-12-18"
 ],
-"abstract_err": "page: skipped; pubmed: empty; europepmc: HTTP Error 503: ; openalex: empty"
+"abstract_err": "page: skipped; pubmed: empty; europepmc: empty; openalex: empty"
 },
 {
 "title": "微软医疗 AI 语音模型交出惊艳成绩单：成本暴降 83%、术语准度飙升 20%",

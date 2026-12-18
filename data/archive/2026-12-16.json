@@ -500,7 +500,8 @@
 "day": "2026-12-16",
 "abstract_days": [
 "2026-12-16",
-"2026-12-17"
+"2026-12-17",
+"2026-12-18"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID",
 "also": [
