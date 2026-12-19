@@ -142,7 +142,8 @@
 "day": "2026-12-17",
 "abstract_days": [
 "2026-12-17",
-"2026-12-18"
+"2026-12-18",
+"2026-12-19"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -429,7 +430,8 @@
 "day": "2026-12-17",
 "abstract_days": [
 "2026-12-17",
-"2026-12-18"
+"2026-12-18",
+"2026-12-19"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -709,7 +711,8 @@
 "day": "2026-12-17",
 "abstract_days": [
 "2026-12-17",
-"2026-12-18"
+"2026-12-18",
+"2026-12-19"
 ],
 "abstract_err": "page: skipped; pubmed: empty; europepmc: empty; openalex: empty"
 },

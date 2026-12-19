@@ -33,7 +33,13 @@
 "processing": "model-enriched",
 "abstract": "Reliable preoperative classification and outcome prediction could improve management of locally advanced colorectal cancer. We retrospectively studied 879 participants from two centers, including 741 patients with locally advanced colorectal cancer and 138 with benign colorectal lesions. Clinical, radiomics, deep learning, and early fusion models were trained at center A (n = 615) and independently tested at center B (n = 264) using pretreatment contrast-enhanced computed tomography and clinical data. The clinical-radiomics nomogram achieved a test AUC of 0.957 for benign-malignant classification. For 3-year and 5-year overall survival, radiomics achieved test AUCs of 0.874 and 0.898, while fusion achieved 0.870 and 0.899, respectively. These findings identify CT radiomics as a promising digital biomarker for colorectal cancer stratification and show that early deep learning fusion offers limited incremental value over an optimized radiomics baseline.",
 "zh_abstract": "可靠的术前分类和结局预测可改善局部晚期结直肠癌的管理。我们回顾性研究了来自两个中心的879名参与者，包括741例局部晚期结直肠癌患者和138例良性结直肠病变患者。使用治疗前增强计算机断层扫描（CT）和临床数据，在A中心（n = 615）训练临床、影像组学、深度学习和早期融合模型，并在B中心（n = 264）进行独立测试。临床-影像组学列线图在良恶性分类中的测试AUC为0.957。对于3年和5年总生存期，影像组学的测试AUC分别为0.874和0.898，而融合模型分别为0.870和0.899。这些发现表明CT影像组学是一种有前景的用于结直肠癌分层的数字生物标志物，并显示与经过优化的影像组学基线相比，早期深度学习融合仅提供有限的增量价值。",
-"day": "2026-11-20"
+"day": "2026-11-20",
+"also": [
+{
+"source": "PubMed · Translational oncology",
+"link": "https://pubmed.ncbi.nlm.nih.gov/43198302/"
+}
+]
 },
 {
 "title": "SurgPace: Complexity-aware progressive distillation for surgical multimodal large language models",
