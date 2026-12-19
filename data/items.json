@@ -35,6 +35,114 @@
   "day": "2026-12-19"
  },
  {
+  "title": "Vision transformer based assessment of echocardiographic image suitability improves prediction of outcomes in heart failure",
+  "link": "https://www.nature.com/articles/s41746-026-03703-1",
+  "date": "2026-12-18T00:00:00+00:00",
+  "source": "npj Digital Medicine",
+  "source_group": "npj Digital Medicine",
+  "home": "",
+  "evidence_hint": "同行评审",
+  "thin_src": false,
+  "thin": false,
+  "badge": "DOI 10.1038/s41746-026-03703-1",
+  "pop": null,
+  "id": "df6134b7baad",
+  "keep": true,
+  "zh_title": "视觉Transformer评估超声心动图适用性并预测心衰结局",
+  "summary": "基于MyoVasc队列训练视觉Transformer评估超声心动图适用性，自动LVEF仅在适用视频中预测心衰恶化。",
+  "key_points": [
+   "与心脏科医师评估一致性Kappa=0.61，高于培训医师0.28",
+   "自动与人工LVEF预测心衰恶化表现相当（p=0.30）",
+   "自动LVEF仅对适用视频有预测力（HR 1.96），不适用视频无显著性"
+  ],
+  "section": "影像与病理",
+  "type": "论文",
+  "tags": [
+   "医学影像",
+   "临床预测"
+  ],
+  "evidence": "同行评审",
+  "score": 6,
+  "reason": "同行评审队列研究并报告临床结局，但未见外部验证，属设计规范回顾性研究档",
+  "processing": "model-enriched",
+  "abstract": "This study aimed to develop a deep learning (DL) network to assess suitability of echocardiograms and to evaluate its relevance for assessing clinical outcome. Echocardiograms from individuals participating in the MyoVasc study were assessed for suitability by a board-certified cardiologist. A vision transformer network was trained on the suitability grades. Agreement between network and board-certified cardiologist (Kappa = 0.61) was superior to the cardiologist in training (Kappa = 0.28). In multivariable Cox regression analysis, automatically and manually derived left ventricular ejection fraction (LVEF) measures had comparable performance when predicting HF worsening (pdifference = 0.30). However, automatic LVEF measures were only predictive of HF worsening when obtained from suitable videos (HR: 1.96[1.69;2.33], p < 0.001), as opposed to unsuitable videos (HR: 1.20[0.87;1.69], p = 0.26). A similar trend was observed for all-cause mortality (HRunsuitable = 1.30[1.03;1.64] versus HRsuitable = 1.61[1.43;1.85]). The interaction between LVEF and image suitability in HF worsening prediction was significant for both expert (p = 0.005) and network prediction (p < 0.001). The reduction in prognostic performance was more pronounced when image unsuitability was determined by the DL network. Automated image suitability assessment may provide a quality-control step for reliable DL-based echocardiographic workflows. Integrating suitability evaluation into AI-driven echocardiographic workflows improves prognostic robustness and represents a step toward safe and effective clinical deployment of automated tools.",
+  "zh_abstract": "本研究旨在开发一个深度学习（DL）网络以评估超声心动图的适用性，并评估其与临床结局评估的相关性。来自参加MyoVasc研究的个体的超声心动图由一名委员会认证的心脏病专家评估适用性。一个视觉Transformer网络基于适用性分级进行训练。网络与委员会认证心脏病专家之间的一致性（Kappa = 0.61）优于培训中的心脏病专家（Kappa = 0.28）。在多变量Cox回归分析中，自动和手动得出的左心室射血分数（LVEF）测量值在预测心力衰竭（HF）恶化方面性能相当（pdifference = 0.30）。然而，自动LVEF测量值仅在从适用视频中获得时才能预测HF恶化（HR：1.96[1.69;2.33]，p < 0.001），而从非适用视频中获得时则不然（HR：1.20[0.87;1.69]，p = 0.26）。全因死亡率也观察到类似趋势（HR不适用 = 1.30[1.03;1.64] 对比 HR适用 = 1.61[1.43;1.85]）。LVEF与图像适用性在HF恶化预测中的交互作用对专家（p = 0.005）和网络预测（p < 0.001）均显著。当图像不适用性由DL网络判定时，预后性能的降低更为明显。自动图像适用性评估可为可靠的基于DL的超声心动图工作流程提供质量控制步骤。将适用性评估整合到AI驱动的超声心动图工作流程中可提高预后稳健性，并代表着朝着自动工具安全有效临床部署迈出的一步。",
+  "day": "2026-12-19"
+ },
+ {
+  "title": "LLM-enabled digital analysis of influenza vaccine hesitancy: decoupling delay and refusal via semantic attribution",
+  "link": "https://www.nature.com/articles/s41746-026-03661-8",
+  "date": "2026-12-17T00:00:00+00:00",
+  "source": "npj Digital Medicine",
+  "source_group": "npj Digital Medicine",
+  "home": "",
+  "evidence_hint": "同行评审",
+  "thin_src": false,
+  "thin": false,
+  "badge": "DOI 10.1038/s41746-026-03661-8",
+  "pop": null,
+  "id": "d40ef58e00f9",
+  "keep": true,
+  "zh_title": "大模型解析中文社交平台流感疫苗犹豫：区分延迟与拒绝",
+  "summary": "用大模型对 2016–2025 年中文平台 33.4 万条疫苗帖做立场与归因分析，区分延迟接种与拒绝两类犹豫。",
+  "key_points": [
+   "样本 334,176 条用户发帖，19.75% 表达疫苗犹豫",
+   "犹豫帖中延迟接种占 73.57%，拒绝占 26.43%",
+   "最常见关切为有效性 26.87% 与安全性 24.38%",
+   "拒绝帖多涉自主性与低需求感，延迟帖多涉适用性与可及性"
+  ],
+  "section": "大模型与智能体",
+  "type": "论文",
+  "tags": [
+   "临床NLP",
+   "公共卫生",
+   "医学大模型"
+  ],
+  "evidence": "同行评审",
+  "score": 6,
+  "reason": "大样本同行评审 LLM 文本分析，但为观察性社会媒体研究，无外部验证",
+  "processing": "model-enriched",
+  "abstract": "We analyzed 334,176 individual user-generated posts on influenza vaccination from multiple Chinese online platforms during 2016–2025 using large language models for stance classification and attribution analysis. Overall, 19.75% expressed vaccine hesitancy, including delayed vaccination (73.57%) and refusal (26.43%). The annual proportion of vaccine-hesitant posts varied non-monotonically, peaking in 2016 and reaching its lowest level in 2022, while posting volume increased without a corresponding monotonic rise in hesitancy. Effectiveness (26.87%) and safety (24.38%) were the most frequently expressed concerns. Refusal posts more often reflected autonomy and reactance and low perceived need, whereas delayed-vaccination posts more often reflected medical suitability and access barriers. These findings indicate that social media monitoring should distinguish posting volume from vaccination stance and expressed reasons, and that LLM-enabled analysis can support multidimensional monitoring of vaccine-related public discourse.",
+  "zh_abstract": "我们使用大语言模型对2016—2025年间来自多个中国在线平台的334,176条用户生成的流感疫苗接种相关帖子进行了立场分类与归因分析。总体而言，19.75%表达了疫苗犹豫，包括延迟接种（73.57%）和拒绝接种（26.43%）。疫苗犹豫帖子的年度占比呈非单调变化，2016年达到峰值，2022年降至最低水平，而发帖量有所增加但犹豫并未相应单调上升。有效性（26.87%）和安全性（24.38%）是最常表达的担忧。拒绝接种的帖子更多反映自主性与心理抗拒以及较低的感知需求，而延迟接种的帖子更多反映医学适宜性和可及性障碍。这些发现表明，社交媒体监测应将发帖量与疫苗接种立场及所表达的原因区分开来，并且基于大语言模型的分析可支持对疫苗相关公共话语的多维度监测。",
+  "day": "2026-12-19"
+ },
+ {
+  "title": "Opportunistic Risk Assessment of Major Osteoporotic Fractures from Routine Chest Radiographs Using Deep Learning",
+  "link": "https://ai.nejm.org/doi/full/10.1056/AIoa2600590?af=R&rss=currentIssue",
+  "date": "2026-11-16T06:00:00+00:00",
+  "source": "NEJM AI",
+  "source_group": "NEJM AI",
+  "home": "",
+  "evidence_hint": "同行评审",
+  "thin_src": false,
+  "thin": false,
+  "badge": "DOI 10.1056/AIoa2600590",
+  "pop": null,
+  "id": "16bb37eaafd4",
+  "_abs_err": "page: HTTP Error 403: Forbidden",
+  "keep": true,
+  "zh_title": "常规胸片深度学习机会性评估骨质疏松性骨折风险",
+  "summary": "在5.3万成人中开发基于胸片的卷积神经网络生存模型预测主要骨质疏松性骨折，并在两家独立机构8.5万例中外部验证。",
+  "key_points": [
+   "开发队列53,109人，外部队列85,284人",
+   "基于常规胸片的深度学习生存模型，不增加影像负担",
+   "主要结局为新发主要骨质疏松性骨折，以C-index评估"
+  ],
+  "section": "影像与病理",
+  "type": "论文",
+  "tags": [
+   "医学影像",
+   "临床预测"
+  ],
+  "evidence": "同行评审",
+  "score": 7,
+  "reason": "大样本、两家独立机构外部验证并报告临床结局，属重要档",
+  "processing": "model-enriched",
+  "day": "2026-12-19",
+  "abstract": "Background Bone mineral density (BMD) and the Fracture Risk Assessment Tool (FRAX) incompletely capture fracture risk in the osteopenic range, where much of the fracture burden occurs. Routine chest radiographs are acquired across a broad range of patients and may contain information relevant to fracture risk, offering a potential opportunistic complement without additional imaging burden. Methods We developed a convolutional neural network survival model in 53,109 adults at a tertiary hospital and externally validated it in 85,284 patients from two independent institutions. Eligibility required a chest radiograph obtained within 1 year of dual-energy X-ray absorptiometry scans, so all participants had been referred for densitometry. The primary outcome was incident major osteoporotic fracture. Discrimination was assessed by using the concordance index (C-index) and area under the receiver operating characteristic curve (AUROC) at 2, 3, 5, and 10 years, compared with FRAX with BMD and with the lowest BMD T-score. Results In the external validation cohorts (mean 58.6 years of age; 68.9% female; and follow-up of 77 months), the deep-learning (DL) model achieved a C-index of 0.843 (95% confidence interval [CI], 0.837 to 0.850) and a censoring-adjusted 10-year AUROC of 0.855 (95% CI, 0.846 to 0.863), which was higher than that of FRAX with BMD (C-index, 0.779, 95% CI, 0.770 to 0.787; 10-year AUROC, 0.785, 95% CI, 0.775 to 0.794; both P Conclusions A survival DL model applied to routine chest radiographs identified patients at high fracture risk with discrimination exceeding that of FRAX, with the greatest benefit in patients with osteopenia. As all participants had been referred for densitometry, absolute-risk and case-finding estimates require prospective evaluation in an unselected routine-radiography population. (Funded by the National Research Foundation of Korea and others.).",
+  "zh_abstract": "【背景】骨矿物质密度（BMD）与骨折风险评估工具（FRAX）无法完全捕捉骨量减少范围内的骨折风险，而大部分骨折负担正发生于该范围。常规胸部X线片在广泛的患者群体中被拍摄，可能包含与骨折风险相关的信息，可在不增加额外影像负担的情况下提供潜在的机会性补充。【方法】我们在某三级医院的53,109名成人中开发了一种卷积神经网络生存模型，并在来自两家独立机构的85,284名患者中对其进行了外部验证。入组要求为在双能X线吸收测量法扫描前后1年内获取过胸部X线片，因此所有参与者均曾被转诊进行骨密度测量。主要结局为新发主要骨质疏松性骨折。采用一致性指数（C-index）以及在2、3、5和10年时的受试者工作特征曲线下面积（AUROC）评估区分度，并与结合BMD的FRAX以及最低BMD T值进行比较。【结果】在外部验证队列中（平均年龄58.6岁；女性占68.9%；随访77个月），深度学习（DL）模型达到的C-index为0.843（95%置信区间[CI]，0.837至0.850），经删失校正的10年AUROC为0.855（95% CI，0.846至0.863），高于结合BMD的FRAX（C-index，0.779，95% CI，0.770至0.787；10年AUROC，0.785，95% CI，0.775至0.794；两者P【结论】一种应用于常规胸部X线片的生存深度学习模型能够识别出高骨折风险患者，其区分度超过FRAX，且在骨量减少患者中获益最大。由于所有参与者均曾被转诊进行骨密度测量，绝对风险及病例发现方面的估计需要在未经筛选的常规X线摄影人群中进行前瞻性评估。（由韩国国家研究基金会等资助。）"
+ },
+ {
   "title": "[Articles] Development and validation of early warning scores predicting 24 h mortality addressing intercurrent medical interventions in Denmark: a multicentre retrospective cohort study of 2·08 million hospital encounters",
   "link": "https://www.thelancet.com/journals/landig/article/PIIS2589-7500(26)00090-7/fulltext?rss=yes",
   "date": "2026-11-05T14:41:43+00:00",
@@ -140,6 +248,112 @@
   "day": "2026-12-19"
  },
  {
+  "title": "[Editorial] The high-stakes public health implications of consumer generative AI",
+  "link": "https://www.thelancet.com/journals/landig/article/PIIS2589-7500(26)00168-8/fulltext?rss=yes",
+  "date": "2026-12-14T09:41:24+00:00",
+  "source": "Lancet Digital Health",
+  "source_group": "Lancet Digital Health",
+  "home": "",
+  "evidence_hint": "同行评审",
+  "thin_src": false,
+  "thin": false,
+  "badge": "",
+  "pop": null,
+  "id": "99145c2270f8",
+  "keep": true,
+  "zh_title": "社论：消费级生成式AI的公共卫生影响",
+  "summary": "《柳叶刀·数字健康》社论讨论消费级生成式AI（个人智能体、健康专区等）带来的高风险公共卫生影响。",
+  "key_points": [
+   "2026年出现个人智能体与健康专用入口等消费级产品",
+   "社论关注其公共卫生层面的高风险影响",
+   "属观点评论，未提供原始数据或评估结果"
+  ],
+  "section": "落地与监管",
+  "type": "观点",
+  "tags": [
+   "生成模型",
+   "公共卫生",
+   "公平与安全"
+  ],
+  "evidence": "同行评审",
+  "score": 4,
+  "reason": "权威期刊社论，议题重要但为观点文章无数据，按综述观点档上限附近取4",
+  "processing": "model-enriched",
+  "abstract": "So ends another dizzying year of progress in artificial intelligence (AI). The development speed of consumer-facing generative AI has been quicker than even anticipated, with 2026 seeing the launch of personal agents, health-specific hubs such as ChatGPT Health, and agentic commerce, alongside marked improvements in performance and capabilities like computer use.",
+  "zh_abstract": "又一个令人眼花缭乱的人工智能（AI）进展之年就此结束。面向消费者的生成式AI的发展速度甚至比预期更快；2026年见证了个人智能体、ChatGPT Health等健康专用中心以及智能体商务的推出，同时性能和计算机使用等能力显著提升。",
+  "day": "2026-12-19"
+ },
+ {
+  "title": "Clinically-adapted quality-aware template matching for CT intracranial hemorrhage segmentation",
+  "link": "https://www.sciencedirect.com/science/article/pii/S1361841526005037?dgcid=rss_sd_all",
+  "date": "2026-12-19T09:30:20.549630+00:00",
+  "source": "Medical Image Analysis",
+  "source_group": "Medical Image Analysis",
+  "home": "",
+  "evidence_hint": "同行评审",
+  "thin_src": false,
+  "thin": false,
+  "badge": "",
+  "pop": null,
+  "id": "972020a2d4ce",
+  "_abs_err": "page: HTTP Error 403: Forbidden",
+  "keep": true,
+  "zh_title": "面向CT颅内出血分割的临床适配质量感知模板匹配",
+  "summary": "Medical Image Analysis 刊文（仅见标题与出版信息），提出临床适配的质量感知模板匹配方法用于 CT 颅内出血分割。",
+  "key_points": [],
+  "section": "影像与病理",
+  "type": "论文",
+  "tags": [
+   "医学影像"
+  ],
+  "evidence": "同行评审",
+  "score": 4,
+  "reason": "仅标题与期刊信息，属分割方法增量改进，无法评估验证",
+  "processing": "model-enriched",
+  "day": "2026-12-19",
+  "abstract_days": [
+   "2026-12-19"
+  ],
+  "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
+ },
+ {
+  "title": "Prospective, Randomized Evaluation of RecordTime Rosie Agentic AI Platform",
+  "link": "https://clinicaltrials.gov/study/NCT07997561",
+  "date": "2026-12-16T00:00:00+00:00",
+  "badge": "NCT07997561",
+  "source": "ClinicalTrials.gov",
+  "source_group": "ClinicalTrials.gov",
+  "home": "",
+  "evidence_hint": "",
+  "thin_src": false,
+  "thin": false,
+  "pop": null,
+  "id": "7224932eaf59",
+  "keep": true,
+  "zh_title": "Mayo Clinic随机评估RecordTime Rosie智能体AI平台",
+  "summary": "Mayo Clinic 注册前瞻性随机试验，入组 7918 名临床人员，评估 Rosie 智能体病历检索助手对阅片/查历时间与重复检查的影响。",
+  "key_points": [
+   "前瞻随机设计，入组 7918 名医生与护理执业人员",
+   "主要关注查历时间与避免重复开具已有检查",
+   "新版助手可检索 Mayo Clinic 内部病历",
+   "已注册但尚未招募，无结果"
+  ],
+  "section": "大模型与智能体",
+  "type": "论文",
+  "tags": [
+   "智能体",
+   "电子病历",
+   "临床落地"
+  ],
+  "evidence": "新闻",
+  "score": 6,
+  "reason": "大规模前瞻随机设计值得关注，但仅为注册信息、尚无结果，未达重要档",
+  "processing": "model-enriched",
+  "abstract": "[Newly registered clinical trial, no results yet; sponsor: Mayo Clinic; conditions: Medical Overuse, Workload, Electronic Health Records; type: INTERVENTIONAL; phase: NA; enrollment: 7918; status: NOT_YET_RECRUITING] The goal of this clinical trial is to learn whether giving doctors, nurse practitioners, and physician assistants an artificial intelligence (AI) assistant that can search a patient's entire medical record helps them review charts faster and avoid ordering tests the patient has already had. The participants are clinicians at Mayo Clinic, not patients. The AI assistant, called Rosie, already helps clinicians find information in records sent from other health systems. A new version can also search the records kept at Mayo Clinic. The main questions this study aims to answer are: Do clinicians with the new version spend less time reviewing the chart for each patient visit? Do clinicians with the new version order fewer repeat tests when a recent result is already in the record? For clinicians who were not using Rosie before, does starting to use it change chart-review time and repeat testing? Researchers will compare clinicians who get the new version right away with clinicians who get it 8 weeks later. Participants will be assigned by chance to one of the two groups and will care for patients as usual. Researchers will use information that the record system and Rosie already collect during routine work. Some participants will answer short optional surveys.",
+  "zh_abstract": "[新注册临床试验，尚无结果；申办方：Mayo Clinic；疾病/状况：医疗过度使用、工作负荷、电子健康记录；类型：干预性（INTERVENTIONAL）；分期：NA；入组人数：7918；状态：尚未招募（NOT_YET_RECRUITING）] 本临床试验的目标是了解向医生、执业护士和医师助理提供一种能够检索患者全部病历的人工智能（AI）助手，是否有助于他们更快地审阅病历并避免开具患者已经做过的检查。参与者是Mayo Clinic的临床医生，而非患者。该AI助手名为Rosie，已在帮助临床医生从其他卫生系统发送的记录中查找信息。新版本还可以检索保存在Mayo Clinic的记录。本研究旨在回答的主要问题是：使用新版本的临床医生每次患者就诊审阅病历的时间是否更少？使用新版本时，当记录中已有近期结果时，临床医生是否开具更少的重复检查？对于此前未使用Rosie的临床医生，开始使用它是否会改变病历审阅时间和重复检查？研究人员将比较立即获得新版本的临床医生与8周后获得新版本的临床医生。参与者将被随机分配到两组之一，并照常诊疗患者。研究人员将使用记录系统和Rosie在常规工作中已经收集的信息。部分参与者将回答简短的可选调查问卷。",
+  "day": "2026-12-19"
+ },
+ {
   "title": "Artificial Intelligence in Neuroimaging of Brain Cancer.",
   "link": "https://pubmed.ncbi.nlm.nih.gov/43211028/",
   "date": "2026-12-18T00:00:00+00:00",
@@ -216,6 +430,76 @@
   "day": "2026-12-19"
  },
  {
+  "title": "LifespanFix: Semi-supervised cortical correction across the human lifespan",
+  "link": "https://www.sciencedirect.com/science/article/pii/S1361841526004585?dgcid=rss_sd_all",
+  "date": "2026-12-19T09:30:20.549630+00:00",
+  "source": "Medical Image Analysis",
+  "source_group": "Medical Image Analysis",
+  "home": "",
+  "evidence_hint": "同行评审",
+  "thin_src": false,
+  "thin": false,
+  "badge": "",
+  "pop": null,
+  "id": "82f8b396144a",
+  "_abs_err": "page: HTTP Error 403: Forbidden",
+  "keep": true,
+  "zh_title": "LifespanFix：跨人类生命周期的半监督皮层校正",
+  "summary": "仅据标题与期刊信息：提出跨生命周期半监督皮层校正方法LifespanFix，发表于Medical Image Analysis，无摘要内容。",
+  "key_points": [],
+  "section": "影像与病理",
+  "type": "论文",
+  "tags": [
+   "神经科学",
+   "医学影像"
+  ],
+  "evidence": "同行评审",
+  "score": 3,
+  "reason": "仅有标题与作者信息，无法评估方法细节与验证，按信息不足低分",
+  "processing": "model-enriched",
+  "day": "2026-12-19",
+  "abstract_days": [
+   "2026-12-19"
+  ],
+  "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
+ },
+ {
+  "title": "Individualized skeletal metabolic heterogeneity on preoperative 18F-FDG PET/CT and survival after resection of non-small-cell lung cancer",
+  "link": "https://www.medrxiv.org/content/10.64898/2026.12.16.26370696v1?rss=1",
+  "date": "2026-12-18T00:00:00+00:00",
+  "source": "medRxiv",
+  "source_group": "medRxiv",
+  "home": "",
+  "evidence_hint": "预印本",
+  "thin_src": false,
+  "thin": false,
+  "badge": "DOI 10.64898/2026.12.16.26370696",
+  "pop": null,
+  "id": "af3d5dc2d0db",
+  "keep": true,
+  "zh_title": "PET/CT骨骼代谢异质性与NSCLC术后生存",
+  "summary": "medRxiv预印本基于治疗前18F-FDG PET/CT构建个体化骨骼代谢网络NetScore并外部验证，评估其对NSCLC术后生存的预后价值。",
+  "key_points": [
+   "回顾性多中心设计，含开发队列与独立外部验证队列",
+   "CT分割14个骨骼区域，PET摄取以主动脉血池归一化",
+   "构建91条候选边网络，筛选4个特征整合为NetScore"
+  ],
+  "section": "临床预测与决策",
+  "type": "论文",
+  "tags": [
+   "医学影像",
+   "临床预测",
+   "肿瘤"
+  ],
+  "evidence": "预印本",
+  "score": 5,
+  "reason": "多中心外部验证的回顾性预后研究，但方法学AI成分有限",
+  "processing": "model-enriched",
+  "abstract": "Background: Prognostic assessment after resection of non-small cell lung cancer (NSCLC) remains largely tumor centered and may not capture systemic metabolic alterations. We developed and externally validated an individualized skeletal metabolic network derived from pretreatment 18-FDG PET/CT and evaluated whether the resulting marker provided prognostic information complementary to established clinical-pathological factors. Methods: This retrospective multicenter study included a development cohort and an independent external validation cohort. Fourteen skeletal regions were segmented on CT, and PET uptake was normalized to the aortic blood pool. Jensen-Shannon distances between regional voxel-wise uptake distributions were used to construct individualized skeletal metabolic networks comprising 91 candidate edges. Four network features were selected and integrated into a NetScore. Internal performance was evaluated using repeated nested cross-validation, with feature selection and model tuning performed within the training folds. A clinical-pathological Cox model included age, sex, tumor SUVmax, pathological stages; the combined model additionally incorporated NetScore. Discrimination was assessed using the concordance index (C-index) and time-dependent area under the curve (AUC), with prognostic stratification assessed. Findings: The analysis included 149 patients in the development cohort and 71 in the external validation cohort, with 50 and 15 deaths, respectively, during the 6-year analysis window. In the development cohort, higher NetScore was associated with poorer overall survival after adjustment for age, sex, tumor SUVmax, and pathological T and N stages (HR per 1-SD increase, 1.62; 95% CI, 1.22-2.14; P < 0.001). In repeated nested cross-validation, the C-index increased from 0.684 (95% CI, 0.611-0.752) for the clinical-pathological model to 0.730 (95% CI, 0.654-0.797) for the combined model (paired;C-index, 0.046; 95% CI, 0.003-0.087). In external validation, the corresponding C-indices were 0.701 (95% CI, 0.588-0.814) and 0.759 (95% CI, 0.641-0.872), with a paired {Delta}C-index of 0.058 (95% CI;0.023 to 0.143). At 3 years, the time-dependent AUC increased from 0.763 to 0.826. Development-derived risk thresholds significantly stratified overall survival in the external cohort using both binary (log-rank P = 0.021) and three-tier classifications (global log-rank P = 0.015), with poorer survival primarily observed in the high-risk group. Interpre",
+  "zh_abstract": "【背景】非小细胞肺癌（NSCLC）切除后的预后评估仍主要围绕肿瘤，可能无法捕捉全身代谢改变。我们开发并外部验证了一种基于治疗前18-FDG PET/CT的个体化骨骼代谢网络，并评估由此产生的标志物是否提供与既定临床病理因素互补的预后信息。【方法】这项回顾性多中心研究包括一个开发队列和一个独立外部验证队列。在CT上分割14个骨骼区域，并将PET摄取归一化至主动脉血池。使用区域体素级摄取分布之间的Jensen-Shannon距离构建包含91条候选边的个体化骨骼代谢网络。选择4个网络特征并整合为NetScore。使用重复嵌套交叉验证评估内部性能，特征选择和模型调参均在训练折内进行。临床病理Cox模型包括年龄、性别、肿瘤SUVmax、病理分期；联合模型额外纳入NetScore。使用一致性指数（C-index）和时间依赖曲线下面积（AUC）评估区分度，并评估预后分层。【结果】分析包括开发队列149例患者和外部验证队列71例患者，在6年分析窗口内分别有50例和15例死亡。在开发队列中，校正年龄、性别、肿瘤SUVmax以及病理T和N分期后，较高的NetScore与较差的总生存相关（每增加1-SD的HR，1.62；95% CI，1.22-2.14；P < 0.001）。在重复嵌套交叉验证中，C-index从临床病理模型的0.684（95% CI，0.611-0.752）增至联合模型的0.730（95% CI，0.654-0.797）（配对C-index，0.046；95% CI，0.003-0.087）。在外部验证中，相应C-index分别为0.701（95% CI，0.588-0.814）和0.759（95% CI，0.641-0.872），配对ΔC-index为0.058（95% CI；0.023至0.143）。在3年时，时间依赖AUC从0.763增至0.826。开发队列得出的风险阈值在外部队列中通过二分类（log-rank P = 0.021）和三层分类（全局log-rank P = 0.015）均显著分层总生存，生存较差主要见于高风险组。【解释】",
+  "day": "2026-12-19"
+ },
+ {
   "title": "Leveraging Similar Patient Context from Longitudinal EHRs to Enhance LLM Clinical Prediction",
   "link": "https://arxiv.org/abs/2612.27409",
   "date": "2026-12-16T19:06:51+00:00",
@@ -249,6 +533,41 @@
   "processing": "model-enriched",
   "abstract": "Large language models (LLMs) can analyze textualized longitudinal electronic health records (EHRs), but their predictions are sensitive to the information provided as context. We investigated whether retrieving clinically relevant historical patients provides high quality, patient-specific context that improves clinical prediction. Using MIMIC-IV v2.2, we evaluated prolonged hospital length of stay of seven days or longer (LongLOS) and intensive care unit transfer after a 24-hour observation window (ICUTransfer). A clinical foundation model generated longitudinal embeddings to retrieve similar patients. Gemma-4 26B and Nemotron-3-Super 120B remained frozen during inference. On 4,000 held-out admissions per task, we compared inference from the target patient's documentation alone, from that documentation with similar patient outcomes, and from that documentation with full similar patient records and outcomes. Longitudinal embedding retrieval achieved the highest positive-query precision at five among the evaluated retrievers, reaching 0.490 for LongLOS and 0.433 for ICUTransfer. With full similar patient context, Gemma and Nemotron achieved area under the receiver operating characteristic curve (AUROC)/area under the precision-recall curve (AUPRC) values of 0.741/0.393 and 0.740/0.396 for LongLOS and 0.831/0.446 and 0.827/0.419 for ICUTransfer, respectively. Both models improved over inference from patient documentation alone on both tasks. Full context provided additional gains over similar patient outcomes alone for ICUTransfer and smaller gains for LongLOS. These findings show that relevant historical patient records provide useful case-level context for LLM clinical prediction.",
   "zh_abstract": "大型语言模型（LLM）可以分析文本化的纵向电子健康记录（EHR），但其预测对作为上下文提供的信息很敏感。我们研究了检索临床相关的历史患者是否能提供高质量、患者特异性的上下文，从而改善临床预测。使用MIMIC-IV v2.2，我们评估了住院时间延长至7天或更长（LongLOS）以及24小时观察窗后转入重症监护病房（ICUTransfer）。一个临床基础模型生成纵向嵌入以检索相似患者。Gemma-4 26B和Nemotron-3-Super 120B在推理期间保持冻结。在每个任务的4,000例留出住院记录上，我们比较了仅基于目标患者文档的推理、基于该文档加相似患者结局的推理，以及基于该文档加完整相似患者记录和结局的推理。在评估的检索器中，纵向嵌入检索在正查询前5精确率（positive-query precision at five）上最高，LongLOS达到0.490，ICUTransfer达到0.433。在具有完整相似患者上下文的情况下，Gemma和Nemotron在LongLOS上的受试者工作特征曲线下面积（AUROC）/精确率-召回率曲线下面积（AUPRC）分别为0.741/0.393和0.740/0.396，在ICUTransfer上分别为0.831/0.446和0.827/0.419。两个模型在两个任务上均优于仅基于患者文档的推理。对于ICUTransfer，完整上下文相比仅相似患者结局提供了额外增益，对LongLOS的增益较小。这些发现表明，相关的历史患者记录为LLM临床预测提供了有用的病例级上下文。",
+  "day": "2026-12-19"
+ },
+ {
+  "title": "Semantic-Guided Local-Global Multi-Instance Fusion for Label-Efficient 3D Chest CT Diagnosis",
+  "link": "https://arxiv.org/abs/2612.28089",
+  "date": "2026-12-17T07:28:50+00:00",
+  "source": "arXiv",
+  "source_group": "arXiv",
+  "home": "",
+  "evidence_hint": "预印本",
+  "thin_src": false,
+  "thin": false,
+  "badge": "arXiv 2612.28089",
+  "pop": null,
+  "id": "50a7aae87ed2",
+  "keep": true,
+  "zh_title": "语义引导局部-全局多示例融合用于3D胸部CT诊断",
+  "summary": "预印本提出Local-Global Concept MIL框架，基于冻结BiomedCLIP用固定医学概念提示融合局部与全局特征，用于标注稀缺的3D胸部CT多标签诊断。",
+  "key_points": [
+   "基于冻结BiomedCLIP，无需患者级临床报告",
+   "用固定正负医学概念提示查询全切片14×14块token",
+   "融合局部概念表征、对比分数与切片级全局先验"
+  ],
+  "section": "影像与病理",
+  "type": "论文",
+  "tags": [
+   "医学影像",
+   "多模态"
+  ],
+  "evidence": "预印本",
+  "score": 5,
+  "reason": "预印本新方法有基线对比，但评估限于少样本场景，属值得一看档",
+  "processing": "model-enriched",
+  "abstract": "Label-efficient diagnosis from 3D volumetric chest CT remains challenging under scarce patient-level annotations, particularly for multi-label abnormality screening. Purely visual multiple instance learning (MIL) methods overfit when labeled scans are limited, while existing vision-language model (VLM) adapters pool whole-slice [CLS] embeddings and blur small focal lesions. We propose Local-Global Concept MIL, a fixed medical text prior-guided local-global visual feature fusion framework built upon frozen BiomedCLIP. Without requiring patient-specific clinical reports, our method uses fixed class-specific positive and negative medical concept prompts to query 14x14 spatial patch tokens across all volumetric slices (S x 196 patches per scan), fusing local concept representations and contrast scores with slice-level global priors and zero-initialized visual residuals. Across 15 paired few-shot runs (3 subset seeds x 5 folds, with a 600-patient labeled validation fold) on CT-RATE (18 thoracic abnormalities, N_eval=1,304 unique patients from the official validation split), our method achieves the highest Macro-AUC (0.7206 +/- 0.0088 at 2% = 48 patients; 0.7381 +/- 0.0097 at 5% = 120 patients), mAP (0.3792 and 0.4041), and validation-tuned Macro-F1 (0.4217 and 0.4393) among all MIL and VLM-adapter baselines. Isolated local-branch ablations fixing the real medical global prior show that true 14x14 concept querying outperforms global-only fusion (14/15 at 2%, 11/15 at 5%), norm-matched random local queries (15/15, 13/15), mismatched medical queries (15/15), and 14x14 uniform patch pooling (15/15, 14/15). On COVID-CT (N=372), it ranks first at 5% (AUC=0.7918, mAP=0.6464). On held-out STOIC2021 (N=397/400), it achieves the highest single-run AUC at 5% (0.6904) and 10% (0.6972) and the highest Balanced Accuracy and Specificity at 0.5 among thresholded methods.",
+  "zh_abstract": "在患者级标注稀缺的情况下，基于3D容积胸部CT的标签高效诊断仍具挑战性，尤其是对于多标签异常筛查。纯视觉的多实例学习（MIL）方法在标注扫描有限时容易过拟合，而现有的视觉-语言模型（VLM）适配器对整层[CLS]嵌入进行池化，会模糊小的局灶性病变。我们提出局部-全局概念MIL（Local-Global Concept MIL），这是一个基于冻结的BiomedCLIP、由固定医学文本先验引导的局部-全局视觉特征融合框架。无需患者特异性临床报告，我们的方法使用固定的类别特异性阳性与阴性医学概念提示，在全部容积切片上查询14x14空间patch tokens（每次扫描S x 196个patches），将局部概念表示和对比得分与切片级全局先验及零初始化的视觉残差相融合。在CT-RATE（18种胸部异常，N_eval=1,304名来自官方验证划分的唯一患者）上进行的15次配对少样本运行（3个子集种子 x 5折，含一个600名患者的标注验证折）中，我们的方法在所有MIL和VLM适配器基线中取得了最高的Macro-AUC（2% = 48名患者时为0.7206 +/- 0.0088；5% = 120名患者时为0.7381 +/- 0.0097）、mAP（0.3792和0.4041）以及经验证集调优的Macro-F1（0.4217和0.4393）。在固定真实医学全局先验的条件下，隔离的局部分支消融实验显示，真正的14x14概念查询优于仅全局融合（2%时为14/15，5%时为11/15）、范数匹配的随机局部查询（15/15、13/15）、不匹配的医学查询（15/15）以及14x14均匀patch池化（15/15、14/15）。在COVID-CT（N=372）上，它在5%时排名第一（AUC=0.7918，mAP=0.6464）。在留出的STOIC2021（N=397/400）上，它在5%（0.6904）和10%（0.6972）时取得最高单次运行AUC，并在阈值化方法中于0.5阈值下取得最高平衡准确率（Balanced Accuracy）和特异性（Specificity）。",
   "day": "2026-12-19"
  },
  {
@@ -359,6 +678,41 @@
   "day": "2026-12-19"
  },
  {
+  "title": "Alcohol Research Using Electronic Health Records With Artificial Intelligence and Machine Learning: A Perspective.",
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43195995/",
+  "date": "2026-12-11T00:00:00+00:00",
+  "badge": "DOI 10.35946/arcr.v46.1.05",
+  "source": "PubMed · Alcohol research : current reviews",
+  "source_group": "PubMed",
+  "home": "",
+  "evidence_hint": "同行评审",
+  "thin_src": false,
+  "thin": false,
+  "pop": null,
+  "id": "95dbcc8ea35c",
+  "keep": true,
+  "zh_title": "观点：用AI与机器学习基于电子病历开展酒精研究",
+  "summary": "观点文章非系统综述，梳理用电子病历结合机器学习与自然语言处理识别酒精滥用的优势、局限与方向。",
+  "key_points": [
+   "非系统综述，检索 2019–2024 年 PubMed 文献",
+   "关注用 NLP 与机器学习从 EHR 识别酒精滥用",
+   "总结 EHR 数据的优势、局限与注意事项"
+  ],
+  "section": "大模型与智能体",
+  "type": "观点",
+  "tags": [
+   "电子病历",
+   "临床NLP"
+  ],
+  "evidence": "同行评审",
+  "score": 3,
+  "reason": "非系统综述的观点文章，无新数据，属常规观点档",
+  "processing": "model-enriched",
+  "abstract": "[Alcohol research : current reviews] Electronic health records (EHRs) provide a useful data source for alcohol research. Recent advances in data science and natural language processing may help improve identification of alcohol misuse in patients using EHRs. This Perspective article explores the use of EHR data in alcohol research, particularly to screen for and identify alcohol misuse. The article reviews key strengths, limitations, and potential caveats of using EHRs; outlines main methods of \"big data\" EHR analysis, including machine learning and natural language processing; and highlights future directions for use of EHRs in alcohol research. A nonsystematic review was conducted on PubMed in October 2024 for peer-reviewed literature published from 2019 to 2024 using the MESH keywords of \"Alcohol-Related Disorders\" plus one of the following: \"Electronic Health Records,\" \"Data Science,\" \"Deep Learning,\" or \"Artificial Intelligence.\" This article cites studies that use artificial intelligence (AI) or machine learning with data from EHRs.The initial search retrieved 106 papers, of which 65 were discarded for not being related to alcohol or, when they were, not using EHRs as a primary data source. Of the remaining 41 papers, 28 were EHR-driven studies of alcohol-related conditions; one paper was on usability changes to the EHR aimed at improving compliance with alcohol-related measures; two were studies where the EHR supplied labels for data; and 10 were review or perspective articles. A supplemental search in February 2026 identified 22 additional studies published from 2024 to 2026. After filtering out 12 papers that did not focus on EHRs and alcohol use, 10 papers were retained, capturing the most recent advances in generative AI and particularly large language model applications. EHRs have become a critical tool in analyzing alcohol use. Key advances in the use of EHRs for alcohol research in recent years, particularly in pretrained language models and generative AI, have made EHRs a critical source to both document and retrieve information about patients. However, challenges remain, and large language models must be monitored to prevent overgeneralization, potential fabrication, and algorithmic biases introduced in automating clinical documentation. Research on alcohol use through a multidimensional and multimodal approach (e.g., using EHRs, clinical notes, patient conversation transcripts, information from wearable devices) could open new opportunities to provide precision identification",
+  "zh_abstract": "[Alcohol Research: Current Reviews] 电子健康记录（EHRs）为酒精研究提供了有用的数据来源。数据科学和自然语言处理的最新进展可能有助于改善使用EHR对患者酒精滥用（alcohol misuse）的识别。这篇观点文章探讨了EHR数据在酒精研究中的使用，特别是用于筛查和识别酒精滥用。文章回顾了使用EHR的关键优势、局限性和潜在注意事项；概述了“大数据”EHR分析的主要方法，包括机器学习和自然语言处理；并强调了EHR在酒精研究中应用的未来方向。于2024年10月在PubMed上进行了一项非系统综述，检索2019年至2024年发表的同行评议文献，使用MESH关键词“Alcohol-Related Disorders”加上以下之一：“Electronic Health Records”、“Data Science”、“Deep Learning”或“Artificial Intelligence”。本文引用了使用人工智能（AI）或机器学习并基于EHR数据的研究。初步检索获得106篇论文，其中65篇因与酒精无关、或虽与酒精相关但未将EHR作为主要数据来源而被剔除。在剩余的41篇论文中，28篇为EHR驱动的酒精相关状况研究；1篇关于旨在提高酒精相关措施依从性的EHR可用性改进；2篇为EHR提供数据标签的研究；10篇为综述或观点文章。2026年2月的补充检索又识别出2024年至2026年发表的22项额外研究。在过滤掉12篇未聚焦于EHR和酒精使用的论文后，保留了10篇论文，涵盖生成式AI尤其是大语言模型应用的最新进展。EHR已成为分析酒精使用的关键工具。近年来EHR用于酒精研究的关键进展，特别是在预训练语言模型和生成式AI方面，使EHR成为记录和检索患者信息的关键来源。然而，挑战依然存在，必须对大语言模型进行监测，以防止在临床文档自动化过程中出现过度泛化、潜在捏造以及引入的算法偏见。通过多维度和多模态方法（例如使用EHR、临床笔记、患者对话转录、可穿戴设备信息）开展酒精使用研究，可能为提供精准识别开辟新的机会",
+  "day": "2026-12-19"
+ },
+ {
   "title": "STAT+: Experiments show AI agents currently lack the ability to reason about science",
   "link": "https://www.statnews.com/2026/12/18/neurips-conference-news-researchers-find-gaps-ai-scientific-reasoning/?utm_campaign=rss",
   "date": "2026-12-18T09:30:00+00:00",
@@ -443,6 +797,62 @@
   "processing": "model-enriched",
   "abstract": "Voice AI call systems are rapidly transforming from scripted interactive voice response menus to smarter systems that can hold human-like conversations. They are getting widely adopted in customer-facing settings like banking, finance and healthcare. A majority of voice AI systems work on a cascaded architecture, where an automatic speech recognition (ASR) model transcribes the speech to text, and the downstream decisions are made using the transcribed text. The agent never makes use of the audio signals directly, thereby losing out on prosodic and other acoustic cues. The current LALMs can process these audio signals, but are way too expensive in terms of both cost and latency, which are of utmost importance in a voice AI setting. Audio decision models offer a more efficient and cheaper way to integrate acoustic signals directly in a voice AI system. We introduce DECIDE, a benchmark for evaluating audio decision models on grounded tasks with real-world complexity. We used 570 production AI-human call recordings to create 4867 questions covering tasks like business intent, intent routing, tool selection, turn-taking and voice properties. These questions are based on clips with durations ranging from 3 seconds to 25 seconds, extracted from these AI-human call recordings.",
   "zh_abstract": "语音AI呼叫系统正在迅速从脚本化的交互式语音应答菜单转变为能够进行类人对话的更智能系统。它们正在银行、金融和医疗保健等面向客户的场景中被广泛采用。大多数语音AI系统基于级联架构工作，其中自动语音识别（ASR）模型将语音转写为文本，下游决策则使用转写文本作出。智能体从不直接利用音频信号，从而丢失了韵律和其他声学线索。当前的LALMs可以处理这些音频信号，但在成本和延迟方面过于昂贵，而这两者在语音AI场景中至关重要。音频决策模型提供了一种更高效、更廉价的方式，可将声学信号直接整合到语音AI系统中。我们推出DECIDE，这是一个用于评估音频决策模型在具有真实世界复杂性的有依据任务（grounded tasks）上表现的基准。我们使用570段生产环境中的AI与人工通话录音，创建了4867个问题，涵盖业务意图、意图路由、工具选择、话轮转换和语音属性等任务。这些问题基于从这些AI与人工通话录音中提取的时长3秒至25秒不等的片段。",
+  "day": "2026-12-19"
+ },
+ {
+  "title": "破解基层“建不起用不起”难题，四川打造医疗AI“应用超市”",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA2ZUlGb0c0MXdJLVluZGMyV1BSRlNCQ1RoczduQzZMRnJCNlY4bldmVEY1T0NycG8wLXFuLW5IaFVGTWxYRzNuZG1tTER5ekt6M01WYW82UnZnN2tibzhYajNkbk5FcXJQWUNMVHc5bmk?oc=5",
+  "date": "2026-12-18T15:31:00+00:00",
+  "source": "新浪网",
+  "source_group": "Google News · NMPA AI",
+  "home": "https://k.sina.com.cn",
+  "evidence_hint": "",
+  "thin_src": true,
+  "thin": true,
+  "badge": "",
+  "pop": null,
+  "id": "b0b845ce67b6",
+  "keep": true,
+  "zh_title": "四川打造医疗AI「应用超市」助基层",
+  "summary": "新浪网标题报道四川打造医疗AI「应用超市」，旨在破解基层「建不起、用不起」的难题。",
+  "key_points": [],
+  "section": "落地与监管",
+  "type": "观点",
+  "tags": [
+   "临床落地"
+  ],
+  "evidence": "新闻",
+  "score": 3,
+  "reason": "仅标题级的地方AI部署举措，无实施或效果信息",
+  "processing": "model-enriched",
+  "day": "2026-12-19"
+ },
+ {
+  "title": "全市105家医疗卫生机构构建225个AI应用场景",
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5xQnVrTnhySVFTb2FTX0VaUnFBbGd2VnZEWTNLMXlRMWVzZ19lRS0zOWh5eTIwSHExS0UwZlB0SVZxNFNFNGJITkpsT2JmdTJuUjEyY0Fsb0JITnBxc3dfVEltekJzZ1F4b25wanFPcllUZw?oc=5",
+  "date": "2026-12-18T02:06:02+00:00",
+  "source": "红星新闻",
+  "source_group": "Google News · 中文医疗AI",
+  "home": "https://news.chengdu.cn",
+  "evidence_hint": "",
+  "thin_src": true,
+  "thin": true,
+  "badge": "",
+  "pop": null,
+  "id": "9f657d769b2f",
+  "keep": true,
+  "zh_title": "全市105家医疗卫生机构构建225个AI应用场景",
+  "summary": "仅据标题：某市105家医疗卫生机构共构建225个AI应用场景，正文内容未提供。",
+  "key_points": [],
+  "section": "落地与监管",
+  "type": "新闻",
+  "tags": [
+   "临床落地"
+  ],
+  "evidence": "新闻",
+  "score": 3,
+  "reason": "仅标题宣传性报道，无效果数据与细节，属增量档低段",
+  "processing": "model-enriched",
   "day": "2026-12-19"
  },
  {
@@ -805,7 +1215,13 @@
   "score": 5,
   "reason": "中等规模融资，有明确产品扩展方向，一般性行业动态",
   "processing": "model-enriched",
-  "day": "2026-12-18"
+  "day": "2026-12-18",
+  "also": [
+   {
+    "source": "Modern Healthcare",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQb0Zsbm5XcmxTU0JuTzczTC1fUF9FVzB3LTJ3X2hLYVRJUFl3ZXB6TEZoMldEOXlkTXBTOVp2amNpLXFVeWlBUUd4X2dZNzlvUnB2LUoybW9LRThOY2pjN18tbnB3S2NieGMwSm9fVVBuZHprWUFrTU50Wk91ZVREV3NDZ1hvQ3RxcW9zeEMxMGs?oc=5"
+   }
+  ]
  },
  {
   "title": "Google Releases AI Model for Cross-Searching Medical Images and Clinical Records, Protecting Patient Data Through On-Device Processing",

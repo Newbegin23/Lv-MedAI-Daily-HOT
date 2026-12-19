@@ -359,7 +359,13 @@
 "score": 5,
 "reason": "中等规模融资，有明确产品扩展方向，一般性行业动态",
 "processing": "model-enriched",
-"day": "2026-12-18"
+"day": "2026-12-18",
+"also": [
+{
+"source": "Modern Healthcare",
+"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQb0Zsbm5XcmxTU0JuTzczTC1fUF9FVzB3LTJ3X2hLYVRJUFl3ZXB6TEZoMldEOXlkTXBTOVp2amNpLXFVeWlBUUd4X2dZNzlvUnB2LUoybW9LRThOY2pjN18tbnB3S2NieGMwSm9fVVBuZHprWUFrTU50Wk91ZVREV3NDZ1hvQ3RxcW9zeEMxMGs?oc=5"
+}
+]
 },
 {
 "title": "Google Releases AI Model for Cross-Searching Medical Images and Clinical Records, Protecting Patient Data Through On-Device Processing",
