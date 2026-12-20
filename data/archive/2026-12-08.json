@@ -139,7 +139,13 @@
 "processing": "model-enriched",
 "abstract": "Digital health technologies and artificial intelligence (AI) are enabling continuous precision care. In Parkinson's disease (PD), integrating longitudinal measurements is essential for interpreting evolving symptoms and treatment responses. Despite progress in remote monitoring and longitudinal assessment, many digital health approaches emphasise isolated digital biomarkers that capture physiological or behavioural features but incompletely reflect disease dynamics and multidimensionality. In this Viewpoint, we argue that advancing PD care requires continued digital biomarker development and validation alongside integration into AI-enabled Digital Disease Trajectories (AI-DDTs).",
 "zh_abstract": "数字健康技术和人工智能（AI）正在使连续精准照护成为可能。在帕金森病（PD）中，整合纵向测量对于解释不断演变的症状和治疗反应至关重要。尽管在远程监测和纵向评估方面取得进展，许多数字健康方法强调孤立的数字生物标志物，这些标志物捕捉生理或行为特征，但不能完全反映疾病动态和多维性。在本观点（Viewpoint）中，我们认为推进PD照护需要持续开发和验证数字生物标志物，并将其整合到AI赋能的数字疾病轨迹（AI-DDTs）中。",
-"day": "2026-12-08"
+"day": "2026-12-08",
+"also": [
+{
+"source": "PubMed · EClinicalMedicine",
+"link": "https://pubmed.ncbi.nlm.nih.gov/43214506/"
+}
+]
 },
 {
 "title": "Beyond pixel alignment: Anatomy- and text-guided diffusion for CT/MRI-to-ultrasound synthesis",
