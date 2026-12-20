@@ -138,7 +138,8 @@
 "day": "2026-12-18",
 "abstract_days": [
 "2026-12-18",
-"2026-12-19"
+"2026-12-19",
+"2026-12-20"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -177,7 +178,8 @@
 "day": "2026-12-18",
 "abstract_days": [
 "2026-12-18",
-"2026-12-19"
+"2026-12-19",
+"2026-12-20"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -251,7 +253,8 @@
 "day": "2026-12-18",
 "abstract_days": [
 "2026-12-18",
-"2026-12-19"
+"2026-12-19",
+"2026-12-20"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -364,6 +367,10 @@
 {
 "source": "Modern Healthcare",
 "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQb0Zsbm5XcmxTU0JuTzczTC1fUF9FVzB3LTJ3X2hLYVRJUFl3ZXB6TEZoMldEOXlkTXBTOVp2amNpLXFVeWlBUUd4X2dZNzlvUnB2LUoybW9LRThOY2pjN18tbnB3S2NieGMwSm9fVVBuZHprWUFrTU50Wk91ZVREV3NDZ1hvQ3RxcW9zeEMxMGs?oc=5"
+},
+{
+"source": "MobiHealthNews",
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMWlqVURaV0dDdU9sUlVWRmUzcDE4aFRSckJfUF91ZmhZMjhrT0tCbXVTUzRndmY3cEFDWnlsV1Q3Z3RpMTJBRng3c2xEOGNDUnZseFBNV1VkQlhtUEJVS0JCZlpnSnFZMFBybkhJNEhxTXRGMVBPVHUtUFlzVEljMHNaWUF5TkJjX0laWEpB?oc=5"
 }
 ]
 },

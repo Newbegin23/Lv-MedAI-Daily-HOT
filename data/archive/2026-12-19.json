@@ -312,7 +312,8 @@
 "processing": "model-enriched",
 "day": "2026-12-19",
 "abstract_days": [
-"2026-12-19"
+"2026-12-19",
+"2026-12-20"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -459,7 +460,8 @@
 "processing": "model-enriched",
 "day": "2026-12-19",
 "abstract_days": [
-"2026-12-19"
+"2026-12-19",
+"2026-12-20"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
