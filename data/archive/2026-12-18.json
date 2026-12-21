@@ -139,7 +139,8 @@
 "abstract_days": [
 "2026-12-18",
 "2026-12-19",
-"2026-12-20"
+"2026-12-20",
+"2026-12-21"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -179,7 +180,8 @@
 "abstract_days": [
 "2026-12-18",
 "2026-12-19",
-"2026-12-20"
+"2026-12-20",
+"2026-12-21"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -254,7 +256,8 @@
 "abstract_days": [
 "2026-12-18",
 "2026-12-19",
-"2026-12-20"
+"2026-12-20",
+"2026-12-21"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -640,7 +643,13 @@
 "score": 3,
 "reason": "观点评论，信息量有限，仅提示患者自行使用 AI 解读影像现象",
 "processing": "model-enriched",
-"day": "2026-12-18"
+"day": "2026-12-18",
+"also": [
+{
+"source": "STAT",
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNV050UXJ0SGJWMUh0VXg4dTRCem4xZ1JjeG0zRUFucGV3bUtNT2E2MWlPQVJWV2JxWVU1QkN6Rnp6WXY1QktVd3hTb013U2E2SnBvek0xNXZWWGxsYUNQVVdZdE8yV3JlcEVsQmdUbm1LVTlOakZqUDlhb0Q1WFp3M2dmSER0LWlpX3d0VllEeHF6ZGJqV0lyTjFFTUZ5M1EzTUFn?oc=5"
+}
+]
 },
 {
 "title": "Contribution of Artificial Intelligence to the Diagnosis and Monitoring of Structural Lung Damage in Primary Ciliary Dyskinesia Using Computed Tomography Scanning",
