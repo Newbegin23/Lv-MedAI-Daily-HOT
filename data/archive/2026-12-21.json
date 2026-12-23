@@ -359,7 +359,8 @@
 "day": "2026-12-21",
 "abstract_days": [
 "2026-12-21",
-"2026-12-22"
+"2026-12-22",
+"2026-12-23"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -737,7 +738,13 @@
 "score": 3,
 "reason": "仅标题的产业合作消息，无技术细节或验证数据，属一般行业动态",
 "processing": "model-enriched",
-"day": "2026-12-21"
+"day": "2026-12-21",
+"also": [
+{
+"source": "Yahoo Finance",
+"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdVlnZERNcHBsMzU2Z2cwNW1fakVXd3kwVV9ZRWthNWpsN0R2b1R1Sy1nbi1WcHMyLThNc2FkZmJ2RjdBb0RRWm9JSGxqV3p1WUxPQmF1Y3RtNWk5Yml0R2hKb2xVUk85OFdidG9fX2Y3ZHBuZWQ2dkREM3dsMEFERHRUaUlQMm8?oc=5"
+}
+]
 },
 {
 "title": "Science critics have seized on the ‘Great AI Audit’ of research papers to sow public doubt",
