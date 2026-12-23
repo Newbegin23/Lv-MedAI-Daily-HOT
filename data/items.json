@@ -32,7 +32,50 @@
   "processing": "model-enriched",
   "abstract": "Ultrasound screening is constrained by operator-dependent acquisition and interpretation, limiting scalability and consistency. Here we present IS-MAN, an embodied multi-agent robotic ultrasound system integrating adaptive control, visual servoing and large language model-driven reasoning for supervised workflow-level autonomy. IS-MAN’s motion module combines adaptive force control with visual servoing for stable probe contact, while its cognitive module uses large language model agents for orchestration, scanning strategy generation, diagnostic reasoning and clinical reporting. Through this cognition–motion architecture, IS-MAN unifies patient triage, scan planning, robotic probe control, image interpretation, report generation and management recommendation. In a dual-centre prospective randomized crossover diagnostic study involving 301 participants, IS-MAN achieved a 91.7% scanning success rate, improved scanning completeness and image quality compared with junior radiologists, and generated interpretable image sets supporting thyroid nodule risk stratification with an acquisition-dependent area under the curve of 0.849. Participant acceptance was high, with 98.7% perceiving the examination as safe. These findings provide prospective evidence that large language model-driven embodied intelligence can extend medical artificial intelligence from passive image interpretation to supervised autonomous examination, supporting more standardized and accessible ultrasound services.",
   "zh_abstract": "超声筛查受制于依赖操作者的图像采集与判读，限制了其可扩展性与一致性。在此我们提出 IS-MAN，一种具身多智能体机器人超声系统，整合了自适应控制、视觉伺服与大语言模型驱动的推理，以实现有监督的工作流级自主性。IS-MAN 的运动模块将自适应力控制与视觉伺服相结合，以保持探头接触的稳定性；其认知模块则使用大语言模型智能体进行流程编排、扫描策略生成、诊断推理与临床报告。通过这一认知–运动架构，IS-MAN 统一了患者分诊、扫描规划、机器人探头控制、图像判读、报告生成与管理建议。在一项纳入 301 名参与者的双中心前瞻性随机交叉诊断研究中，IS-MAN 实现了 91.7% 的扫描成功率，与初级放射科医师相比改善了扫描完整性和图像质量，并生成了可解释的图像集，支持甲状腺结节风险分层，其采集依赖性的曲线下面积为 0.849。参与者接受度高，98.7% 的人认为该检查是安全的。这些发现提供了前瞻性证据，表明大语言模型驱动的具身智能可将医学人工智能从被动的图像判读扩展至有监督的自主检查，从而支持更标准化、更可及的超声服务。",
-  "day": "2026-12-23"
+  "day": "2026-12-23",
+  "also": [
+   {
+    "source": "PubMed · Nature biomedical engineering",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43228893/"
+   }
+  ]
+ },
+ {
+  "title": "Deep Learning–Based Automated Echocardiographic Measurements in Pediatric and Congenital Heart Disease",
+  "link": "https://ai.nejm.org/doi/full/10.1056/AIoa2600228?af=R&rss=currentIssue",
+  "date": "2026-12-21T06:00:00+00:00",
+  "source": "NEJM AI",
+  "source_group": "NEJM AI",
+  "home": "",
+  "evidence_hint": "同行评审",
+  "thin_src": false,
+  "thin": false,
+  "badge": "DOI 10.1056/AIoa2600228",
+  "pop": null,
+  "id": "c3349ba33463",
+  "_abs_err": "page: HTTP Error 403: Forbidden",
+  "keep": true,
+  "zh_title": "深度学习自动测量儿童及先天性心脏病超声心动图",
+  "summary": "NEJM AI 刊出 EchoFocus-Measure 平台，可从完整超声心动图自动提取18项定量参数与10项定性评估，并在外部转诊与 EchoNet-Peds 数据上验证。",
+  "key_points": [
+   "由 Boston Children's Hospital 80/20 划分训练与内部测试",
+   "在外部转诊研究与 EchoNet-Peds 公开数据集上进一步评估",
+   "基于 PanEcho 多任务视角无关架构加研究级 transformer",
+   "覆盖18项定量参数与10项定性评估，面向儿童与先心病"
+  ],
+  "section": "影像与病理",
+  "type": "论文",
+  "tags": [
+   "医学影像",
+   "数据集"
+  ],
+  "evidence": "同行评审",
+  "score": 7,
+  "reason": "同行评审，含外部转诊与公开数据集外部验证，属重要档；未报告临床结局与样本量",
+  "processing": "model-enriched",
+  "day": "2026-12-23",
+  "abstract": "Background Echocardiography is a cornerstone of pediatric cardiology, yet access to expert interpreters is limited worldwide, particularly in low-resource settings. Although AI could expand access to expert-level precision and standardize measurements, AI for comprehensive automated measurements in pediatric and congenital heart disease (CHD) echocardiography remains underdeveloped. Methods We created EchoFocus-Measure, an AI platform that automatically extracts 18 quantitative parameters and 10 qualitative assessments from full echocardiographic studies. The method extends a multitask, view-agnostic architecture (PanEcho) with a study-level transformer to prioritize diagnostically informative views. Training (80%) and internal testing (20%) were performed on echocardiograms from Boston Children's Hospital, with further evaluation on outside referral studies and the EchoNet-Peds dataset. Left ventricular ejection fraction (LVEF) was the primary end point. Results The internal cohort included 11.4 million videos from 217,435 echocardiograms (75,337 patients; median age 8.5 years; median LVEF 61%), and the referral cohort encompassed 149,668 videos from 3096 echocardiograms (2506 patients; median age 3.5 years; median LVEF 62%). For LVEF, EchoFocus-Measure exhibited a median absolute error (MAE) of 2.8%, 3.8%, and 6.7% for internal, referral, and EchoNet-Peds cohorts, respectively, maintaining accuracy across infants (MAE=3.2%) and complex CHD lesions (e.g., MAE=3.4% for L-loop transposition of the great arteries). EchoFocus-Measure outperformed a fine-tuned PanEcho benchmark. Discrepant case (>50th percentile absolute error) adjudication of LVEF demonstrated that model errors (MAE=2.4%) were within human variability (MAE=3.7%). For qualitative measures, EchoFocus-Measure performed well internally (area under the receiver operating curve [AUROC] 0.88-0.95) and modestly on referral studies (AUROC 0.77-0.92). Explainability analyses highlighted the model's focus on clinically appropriate echocardiographic views for LVEF estimation (apical four-chamber, parasternal short-axis, parasternal long-axis) and mitral regurgitation assessment (apical four-chamber color Doppler, parasternal short- and long-axis color Doppler). Conclusions EchoFocus-Measure represents a step toward rapid and reliable automated pediatric and congenital echocardiographic measurements across ages and lesions, which may facilitate scalable, global access to high-quality pediatric cardiovascu",
+  "zh_abstract": "【背景】超声心动图是儿科心脏病学的基石，但全球范围内获得专家判读的机会有限，尤其是在资源匮乏地区。尽管人工智能（AI）可以扩大获得专家级精准度和标准化测量的机会，但用于儿科和先天性心脏病（CHD）超声心动图全面自动化测量的人工智能仍不发达。【方法】我们创建了 EchoFocus-Measure，一个可从完整超声心动图检查中自动提取18项定量参数和10项定性评估的AI平台。该方法扩展了一种多任务、视图无关架构（PanEcho），并加入检查级 transformer 以优先处理具有诊断信息价值的视图。训练（80%）和内部测试（20%）在波士顿儿童医院（Boston Children's Hospital）的超声心动图上进行，并在外部转诊研究和 EchoNet-Peds 数据集上进一步评估。左心室射血分数（LVEF）是主要终点。【结果】内部队列包括来自217,435份超声心动图的1140万段视频（75,337名患者；中位年龄8.5岁；中位LVEF 61%），转诊队列包括来自3096份超声心动图的149,668段视频（2506名患者；中位年龄3.5岁；中位LVEF 62%）。对于LVEF，EchoFocus-Measure在内部、转诊和 EchoNet-Peds 队列中的中位绝对误差（MAE）分别为2.8%、3.8%和6.7%，在婴儿（MAE=3.2%）和复杂CHD病变（例如，L环型大动脉转位的MAE=3.4%）中保持准确性。EchoFocus-Measure 优于微调后的 PanEcho 基准。对LVEF差异病例（绝对误差>第50百分位）的裁定显示，模型误差（MAE=2.4%）在人类变异性（MAE=3.7%）范围内。对于定性指标，EchoFocus-Measure在内部表现良好（受试者工作特征曲线下面积[AUROC] 0.88-0.95），在转诊研究中表现中等（AUROC 0.77-0.92）。可解释性分析突出显示，模型在估计LVEF时关注临床适当的超声心动图视图（心尖四腔、胸骨旁短轴、胸骨旁长轴），在评估二尖瓣反流时关注（心尖四腔彩色多普勒、胸骨旁短轴和长轴彩色多普勒）。【结论】EchoFocus-Measure 代表了朝着在不同年龄和病变中快速、可靠地自动进行儿科和先天性超声心动图测量迈出的一步，这可能有助于可扩展地在全球范围内获得高质量儿科心血管"
  },
  {
   "title": "Artificial intelligence-based clinical decision support systems in pediatric care: a systematic review",
@@ -106,6 +149,42 @@
   "day": "2026-12-23"
  },
  {
+  "title": "Complementary human-AI clinical reasoning in ophthalmology",
+  "link": "https://www.nature.com/articles/s41746-026-03530-4",
+  "date": "2026-12-22T00:00:00+00:00",
+  "source": "npj Digital Medicine",
+  "source_group": "npj Digital Medicine",
+  "home": "",
+  "evidence_hint": "同行评审",
+  "thin_src": false,
+  "thin": false,
+  "badge": "DOI 10.1038/s41746-026-03530-4",
+  "pop": null,
+  "id": "b6ca60f22398",
+  "keep": true,
+  "zh_title": "眼科临床推理中的人机互补研究",
+  "summary": "前瞻性人机交互研究：眼科医生先独立给出诊断与处理方案，再参考 AMIE（Gemini 医疗微调对话模型）回答进行修订。",
+  "key_points": [
+   "AMIE 顶级-1诊断准确率83.0%",
+   "以临床病例短文评估，按医师年资与亚专分层",
+   "比较阅前阅后诊断排名与处理方案变化"
+  ],
+  "section": "大模型与智能体",
+  "type": "论文",
+  "tags": [
+   "医学大模型",
+   "临床决策支持",
+   "眼科"
+  ],
+  "evidence": "同行评审",
+  "score": 6,
+  "reason": "同行评审人机协作对照设计有信息量，但仅病例短文、无真实患者结局，属值得一看",
+  "processing": "model-enriched",
+  "abstract": "Large language models may support clinical decision-making in ophthalmology. We evaluate Articulate Medical Intelligence Explorer (AMIE), a medically fine-tuned conversational system based on Gemini with integrated web search and self-critique reasoning, using clinical vignettes that reflect cases a general ophthalmologist would be expected to manage. In this human-AI interactive study, ophthalmologists reviewed clinical vignettes, listed differential diagnoses & management plans, reviewed AMIE’s response, and then revised their responses if indicated. We reported top-1/2/3 diagnostic accuracy for AMIE and ophthalmologists before and after viewing AMIE’s responses, stratified by clinical grade and vignette subspecialty. Diagnostic ranking before and after AMIE was assessed using a 0–3 ordinal score. Changes to management plans were thematically analysed. AMIE achieved 83.0% top-1, 91.0% top-2, and 92.0% top-3 accuracy, comparable to clinician baseline. After reviewing AMIE, clinician accuracy increased (top-1 83.7% → 87.3%; top-2 89.0% → 93.3%; top-3 91.3% → 95.3%) and the correct diagnosis tended to move higher in clinicians’ ranked differential diagnoses, with a significant increase in ordinal diagnostic rank score on paired clinician analysis (p = 0.036). Management plans changed in 34% of cases, most often by amending planned investigations. Even without ophthalmology-specific fine-tuning, AMIE matched clinician baseline and was associated with improvements in ophthalmologist diagnostic ranking.",
+  "zh_abstract": "大语言模型或可支持眼科临床决策。我们评估 Articulate Medical Intelligence Explorer（AMIE）——一个基于 Gemini 并经医学微调的对话系统，整合了网络搜索与自我批判推理——所用临床病例（vignettes）反映普通眼科医生预期应能处理的病例。在这项人机交互研究中，眼科医生审阅临床病例，列出鉴别诊断与管理计划，审阅 AMIE 的回复，然后在有指征时修改其回复。我们报告 AMIE 与眼科医生在查看 AMIE 回复前后的 top-1/2/3 诊断准确率，并按临床级别与病例亚专科分层。查看 AMIE 前后的诊断排序采用 0–3 序数评分评估。管理计划的变更采用主题分析。AMIE 达到 83.0% 的 top-1、91.0% 的 top-2 和 92.0% 的 top-3 准确率，与临床医生基线相当。审阅 AMIE 后，临床医生准确率提高（top-1 83.7% → 87.3%；top-2 89.0% → 93.3%；top-3 91.3% → 95.3%），且正确诊断在临床医生排序的鉴别诊断中倾向于上移，配对临床医生分析显示序数诊断排序评分显著增加（p = 0.036）。34% 的病例管理计划发生改变，最常见的是修改计划中的检查。即使未针对眼科进行专门微调，AMIE 仍与临床医生基线相当，并与眼科医生诊断排序的改善相关。",
+  "day": "2026-12-23"
+ },
+ {
   "title": "Large language models-enhanced survival analysis.",
   "link": "https://pubmed.ncbi.nlm.nih.gov/43223293/",
   "date": "2026-12-21T00:00:00+00:00",
@@ -140,6 +219,41 @@
   "day": "2026-12-23"
  },
  {
+  "title": "FDA-Authorized AI/ML Tool for Sepsis Prediction: Development and Validation",
+  "link": "https://ai.nejm.org/doi/full/10.1056/AIx2601439?af=R&rss=currentIssue",
+  "date": "2026-11-19T06:00:00+00:00",
+  "source": "NEJM AI",
+  "source_group": "NEJM AI",
+  "home": "",
+  "evidence_hint": "同行评审",
+  "thin_src": false,
+  "thin": true,
+  "badge": "DOI 10.1056/AIx2601439",
+  "pop": null,
+  "id": "855c2cb223ed",
+  "_abs_err": "page: HTTP Error 403: Forbidden",
+  "keep": true,
+  "zh_title": "FDA授权脓毒症预测AI/ML工具的开发与验证",
+  "summary": "NEJM AI 刊载一项关于获 FDA 授权的脓毒症预测 AI/ML 工具的开发与验证研究（仅见标题）。",
+  "key_points": [],
+  "section": "临床预测与决策",
+  "type": "论文",
+  "tags": [
+   "临床预测",
+   "临床决策支持",
+   "监管政策"
+  ],
+  "evidence": "同行评审",
+  "score": 5,
+  "reason": "已获FDA授权的脓毒症预测工具同行评审研究，但仅标题、细节未知，title_only封顶6分，取5",
+  "processing": "model-enriched",
+  "day": "2026-12-23",
+  "abstract_days": [
+   "2026-12-23"
+  ],
+  "abstract_err": "page: HTTP Error 403: Forbidden; europepmc: empty; openalex: empty"
+ },
+ {
   "title": "FDA Clears Two a2z Radiology AI Products",
   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54RWNMSzJtemtZdzAzVzBTN0xYc0p6S2tMWlRUdzVQUHNhbkdzaEJCVmRJU0M1emRQZ0xlMFZ5bnBTc3gwWV82R0ZhZUFRcEd4TjBnWGxlbEhMckFlLWNfUjdPQm9xTkdGTW1RS0djOUxJbjNJdm5yUklsZ0xNRHM?oc=5",
   "date": "2026-12-22T20:53:05+00:00",
@@ -167,6 +281,40 @@
   "reason": "监管批准属实质进展但仅标题、无细节，title_only 封顶 6，取中位 5",
   "processing": "model-enriched",
   "day": "2026-12-23"
+ },
+ {
+  "title": "Ordinal conformal partial-label prediction for medical image grading",
+  "link": "https://www.sciencedirect.com/science/article/pii/S1361841526004688?dgcid=rss_sd_all",
+  "date": "2026-12-23T10:40:50.136945+00:00",
+  "source": "Medical Image Analysis",
+  "source_group": "Medical Image Analysis",
+  "home": "",
+  "evidence_hint": "同行评审",
+  "thin_src": false,
+  "thin": false,
+  "badge": "",
+  "pop": null,
+  "id": "de1642f50bad",
+  "_abs_err": "page: HTTP Error 403: Forbidden",
+  "keep": true,
+  "zh_title": "医疗图像分级的序数保形部分标签预测",
+  "summary": "Medical Image Analysis 一篇方法论文（仅见标题与作者），提出面向医疗图像分级的序数保形部分标签预测方法。",
+  "key_points": [],
+  "section": "影像与病理",
+  "type": "论文",
+  "tags": [
+   "医学影像",
+   "可解释性"
+  ],
+  "evidence": "同行评审",
+  "score": 4,
+  "reason": "仅标题与作者，方法细节与验证情况不可见，属增量档",
+  "processing": "model-enriched",
+  "day": "2026-12-23",
+  "abstract_days": [
+   "2026-12-23"
+  ],
+  "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
  },
  {
   "title": "The Johns Hopkins Research Enclave for Analyzing Clinical Health Data (REACH): A Governed Electronic Health Record Resource for Reproducible Clinical Research",
@@ -202,6 +350,113 @@
   "processing": "model-enriched",
   "abstract": "Objectives To describe the Johns Hopkins Research Enclave for Analyzing Clinical Health Data (REACH), a governed, multimodal, deidentified electronic health record (EHR) research resource designed to support reproducible research within an academic medical center (AMC). Materials and Methods REACH integrates 11 years of longitudinal EHR data from six Johns Hopkins Health System hospitals and 40 practice sites in a secure enclave. Multimodal structured and unstructured data, including tabular, note, and imaging data are extracted from corresponding source data warehouses (e.g. Epic Clarity, Vendor Neutral Archive) into derived tables. Data are additionally transformed into an Observational Medical Outcomes Partnership (OMOP) common data model (CDM). Deidentification used re-identification risk measures and natural language processing (NLP) based PHI redaction. Access is governed through technical controls and administrative oversight. Results As of November 2026, REACH includes 8.4 million unique patients, 324 million encounters, 381 million clinical notes, and >1 billion records spanning 2015-2026. Available domains include demographics, encounters, diagnoses, procedures, medications, laboratory results, vitals, and clinical notes. Discussion REACH addresses barriers to EHR research in AMCs by pairing a governed enclave with dual representations (derived and OMOP CDM). By documenting provenance, deidentification, data composition, and validation, this manuscript provides a reference for REACH users to cite in future work. Conclusion REACH provides governed access to longitudinal EHR data in two complementary representations: derived tables preserving EHR fidelity and an OMOP CDM supporting standardized analytics. Investigators using REACH should cite this manuscript and REACH data resource directly, as well as the representation(s) used, the data coverage window, and modalities included.",
   "zh_abstract": "【目的】描述约翰斯·霍普金斯临床健康数据分析研究飞地（Johns Hopkins Research Enclave for Analyzing Clinical Health Data, REACH），这是一个受治理的、多模态的、去标识化的电子健康记录（EHR）研究资源，旨在支持学术医疗中心（AMC）内的可重复研究。【材料与方法】REACH在安全飞地中整合了来自六家约翰斯·霍普金斯健康系统医院和40个执业站点的11年纵向EHR数据。多模态结构化和非结构化数据，包括表格、病历记录和影像数据，从相应的源数据仓库（如Epic Clarity、Vendor Neutral Archive）提取到派生表中。数据还被转换为观察性医疗结果合作组织（Observational Medical Outcomes Partnership, OMOP）通用数据模型（CDM）。去标识化采用了再识别风险度量以及基于自然语言处理（NLP）的PHI脱敏。访问通过技术控制和行政监督进行治理。【结果】截至2026年11月，REACH包括840万名唯一患者、3.24亿次就诊、3.81亿份临床记录以及超过10亿条记录，时间跨度为2015—2026年。可用领域包括人口统计学资料、就诊、诊断、操作、药物、实验室结果、生命体征和临床记录。【讨论】REACH通过将受治理的飞地与双重表征（派生表和OMOP CDM）相结合，解决了AMC中EHR研究的障碍。通过记录来源、去标识化、数据组成和验证情况，本手稿为REACH用户在未来工作中引用提供了参考。【结论】REACH以两种互补表征提供对纵向EHR数据的受治理访问：保留EHR保真度的派生表和支持标准化分析的OMOP CDM。使用REACH的研究者应直接引用本手稿和REACH数据资源，以及所用的表征、数据覆盖窗口和纳入的模态。",
+  "day": "2026-12-23"
+ },
+ {
+  "title": "Artificial intelligence in pediatric oncology imaging: current applications, challenges, and future perspectives.",
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43228944/",
+  "date": "2026-12-22T00:00:00+00:00",
+  "badge": "DOI 10.1007/s12519-026-01137-z",
+  "source": "PubMed · World journal of pediatrics : WJP",
+  "source_group": "PubMed",
+  "home": "",
+  "evidence_hint": "同行评审",
+  "thin_src": false,
+  "thin": false,
+  "pop": null,
+  "id": "e8339b113c3d",
+  "keep": true,
+  "zh_title": "儿童肿瘤影像中的人工智能综述",
+  "summary": "叙述性综述梳理 AI 在儿童肿瘤影像中的应用现状、临床转化障碍与未来方向，并与成人肿瘤影像进展作对比。",
+  "key_points": [
+   "儿童肿瘤异质性强、发病率低，AI 应用相对不成熟",
+   "纳入原创研究、meta 分析、指南与共识",
+   "讨论临床转化障碍与儿科专用 AI 发展路径"
+  ],
+  "section": "影像与病理",
+  "type": "观点",
+  "tags": [
+   "医学影像",
+   "肿瘤"
+  ],
+  "evidence": "同行评审",
+  "score": 4,
+  "reason": "叙述性综述无新数据，按规则综述最高6分，属增量档",
+  "processing": "model-enriched",
+  "abstract": "[World journal of pediatrics : WJP] Pediatric tumors represent a unique oncological challenge, characterized by high biological heterogeneity, developmental variability, limited disease prevalence, and stringent requirements for long-term quality of life. Although artificial intelligence (AI) has achieved substantial advances in adult oncology imaging, its application to pediatric tumors remains comparatively immature. This narrative review summarizes current applications of AI in pediatric oncology imaging, evaluates barriers to clinical translation, and discusses future directions for developing pediatric-specific AI approaches. A narrative review was conducted on the application of AI in pediatric oncology imaging. We included original research studies, meta-analyses, systematic reviews, clinical guidelines, and consensus statements. Databases searched included PubMed, Embase, Cochrane Library, Web of Science, Google Scholar, the China National Knowledge Infrastructure, and WanFang, covering records from inception to March 2026. Search terms were \"artificial intelligence\", \"machine learning\", \"deep learning\", \"pediatric oncology imaging\", and \"pediatric tumor imaging\". AI applications in pediatric oncology imaging are expanding from image acquisition and lesion detection toward quantitative assessment and precision medicine. AI-assisted low-dose computed tomography (CT) and positron emission tomography (PET) reconstruction may reduce radiation exposure while maintaining diagnostic image quality, whereas accelerated magnetic resonance imaging (MRI) protocols can shorten acquisition time and potentially reduce the need for sedation or anesthesia. Deep learning models, particularly 3D U-Net and related architectures, enable automated tumor segmentation and volumetric quantification across pediatric brain tumors, Wilms tumor, osteosarcoma, and other malignancies, may offer measurements that are less operator-dependent than manual assessment. Radiomics and machine learning can extract imaging features associated with histopathological, genomic, and clinical characteristics, supporting non-invasive tumor classification, molecular characterization, and prognostic assessment. AI-based models have also shown potential for predicting response to neoadjuvant chemotherapy and distinguishing treatment-related changes from tumor recurrence. Nevertheless, clinical translation remains limited. The major barriers include the scarcity and fragmentation of pediatric imaging datasets, annotation burden, deve",
+  "zh_abstract": "[World journal of pediatrics : WJP] 儿童肿瘤代表着一类独特的肿瘤学挑战，其特征为高度的生物学异质性、发育变异性、疾病患病率有限以及对长期生活质量的严格要求。尽管人工智能（AI）在成人肿瘤影像学中已取得实质性进展，但其在儿童肿瘤中的应用仍相对不成熟。本叙述性综述总结了 AI 在儿童肿瘤影像学中的当前应用，评估了临床转化的障碍，并讨论了开发儿童特异性 AI 方法的未来方向。我们针对 AI 在儿童肿瘤影像学中的应用开展了叙述性综述。纳入原始研究、荟萃分析、系统综述、临床指南和共识声明。检索数据库包括 PubMed、Embase、Cochrane Library、Web of Science、Google Scholar、中国国家知识基础设施（China National Knowledge Infrastructure）和万方（WanFang），覆盖自建库至 2026 年 3 月的记录。检索词为“artificial intelligence”“machine learning”“deep learning”“pediatric oncology imaging”和“pediatric tumor imaging”。AI 在儿童肿瘤影像学中的应用正从图像采集和病灶检测扩展至定量评估和精准医学。AI 辅助的低剂量计算机断层扫描（CT）和正电子发射断层扫描（PET）重建可在维持诊断图像质量的同时减少辐射暴露，而加速磁共振成像（MRI）方案可缩短采集时间并可能减少镇静或麻醉的需求。深度学习模型，尤其是 3D U-Net 及相关架构，可实现跨儿童脑肿瘤、Wilms 瘤、骨肉瘤及其他恶性肿瘤的自动肿瘤分割和体积定量，可能提供比人工评估更少依赖操作者的测量。影像组学（radiomics）与机器学习可提取与组织病理学、基因组学和临床特征相关的影像特征，支持无创性肿瘤分类、分子表征和预后评估。基于 AI 的模型也显示出预测新辅助化疗反应以及区分治疗相关改变与肿瘤复发的潜力。然而，临床转化仍然有限。主要障碍包括儿童影像数据集的稀缺与碎片化、标注负担、deve",
+  "day": "2026-12-23"
+ },
+ {
+  "title": "Agentic vs Conventional Retrieval-Augmented Generation for Recommending Support Resources in Cancer Navigation",
+  "link": "https://www.medrxiv.org/content/10.64898/2026.12.21.26371203v1?rss=1",
+  "date": "2026-12-22T00:00:00+00:00",
+  "source": "medRxiv",
+  "source_group": "medRxiv",
+  "home": "",
+  "evidence_hint": "预印本",
+  "thin_src": false,
+  "thin": false,
+  "badge": "DOI 10.64898/2026.12.21.26371203",
+  "pop": null,
+  "id": "c2338c711238",
+  "keep": true,
+  "zh_title": "智能体式RAG与传统RAG在癌症导航资源推荐中的比较",
+  "summary": "预印本在加拿大BC Cancer用100条患者咨询，比较考虑癌种与照护阶段的智能体式RAG助手推荐888项资源的准确性。",
+  "key_points": [
+   "横断面研究，100条真实咨询改写去标识",
+   "知识库含888项资源，覆盖多种癌症",
+   "评估结合癌种与照护阶段的推荐一致性"
+  ],
+  "section": "大模型与智能体",
+  "type": "论文",
+  "tags": [
+   "智能体",
+   "临床NLP",
+   "肿瘤"
+  ],
+  "evidence": "预印本",
+  "score": 5,
+  "reason": "单中心小样本回顾性评估，无临床结局，预印本，属值得一看档",
+  "processing": "model-enriched",
+  "abstract": "Importance: People with cancer and their caregivers often struggle to identify appropriate resources. Artificial intelligence (AI)-based navigation assistants offer a scalable approach, but published cancer chatbots each cover 1 cancer type and draw on up to 144 resources; an assistant for any type of cancer must choose among many more. Objective: To evaluate whether an agentic retrieval-augmented generation (RAG) assistant that considers cancer type and phase of care recommends resources accurately and consistently. Design: This cross-sectional study evaluated the assistant and its design components. Setting: BC Cancer, British Columbia, Canada, October 2025 to December 2026. Participants: One hundred patient inquiries to the BC Cancer Library, reworded to remove identifying details, each linked to appropriate resources in a hand-curated knowledge base of 888 resources across cancer types. To test robustness to wording, we generated 400 rephrased questions after the pipeline was frozen, at 3 reading levels and as search-style queries (keywords with abbreviations and typos). Exposures: The agentic assistant vs conventional RAG. Design components: large language model (LLM)-inferred navigation-site and journey-phase filters, example patient questions, and LLM-based verification. Main Outcomes and Measures: The primary outcome was Recall@3 (proportion of appropriate resources among the top 3 recommendations). Secondary outcomes were Recall@5, Hit@1 (an appropriate resource ranked first), and the change in Recall@3 for rephrased questions (prespecified margin, 5 percentage points). Results: Across 100 questions, the agentic assistant outperformed conventional RAG (Recall@3, 84.7% vs 64.0%; difference, 20.7 percentage points; 95% CI, 15.0-26.3; Recall@5, 80.8% vs 58.6%; Hit@1, 92.0% vs 79.0%). LLM-based verification yielded the largest improvement (7.3 percentage points; 95% CI, 2.0-12.7). Accuracy remained consistent at low and medium reading levels (changes, -1.3 and -0.6 percentage points), but consistency was not established at a high reading level (-2.3 percentage points; 95% CI, -5.8 to 0.9) or for search-style queries (-6.9 percentage points; 95% CI, -11.0 to -3.0). Conclusions and Relevance: In this cross-sectional study, an agentic RAG assistant choosing among 888 vetted resources across cancer types outperformed conventional RAG and ranked an appropriate resource first for 92% of questions. Such assistants could help extend navigation services and ap",
+  "zh_abstract": "【重要性】癌症患者及其照护者常常难以找到合适的资源。基于人工智能（AI）的导航助手提供了一种可扩展的方法，但已发表的癌症聊天机器人各自仅覆盖 1 种癌症类型、最多利用 144 项资源；适用于任何癌症类型的助手必须在远多于这些的资源中作出选择。【目的】评估一个考虑癌症类型与照护阶段的智能体式检索增强生成（RAG）助手是否能准确且一致地推荐资源。【设计】本横断面研究评估了该助手及其设计组件。【机构与地点】BC Cancer（加拿大不列颠哥伦比亚省），2025 年 10 月至 2026 年 12 月。【参与者】向 BC Cancer 图书馆提出的 100 条患者咨询，经改写以去除可识别身份的信息，每条均链接到人工整理的、涵盖各癌症类型的 888 项资源知识库中的适当资源。为测试对措辞的稳健性，我们在流程冻结后生成了 400 个改写问题，涵盖 3 个阅读水平以及搜索式查询（带缩写和拼写错误的关键词）。【暴露】智能体式助手 vs 传统 RAG。设计组件：大语言模型（LLM）推断的导航站点与病程阶段过滤器、患者问题示例，以及基于 LLM 的验证。【主要结局与指标】主要结局为 Recall@3（前 3 条推荐中适当资源的比例）。次要结局为 Recall@5、Hit@1（适当资源排名第一）以及改写问题的 Recall@3 变化（预设界值，5 个百分点）。【结果】在 100 个问题上，智能体式助手优于传统 RAG（Recall@3，84.7% vs 64.0%；差值，20.7 个百分点；95% CI，15.0-26.3；Recall@5，80.8% vs 58.6%；Hit@1，92.0% vs 79.0%）。基于 LLM 的验证带来最大改善（7.3 个百分点；95% CI，2.0-12.7）。在低、中阅读水平下准确率保持一致（变化，-1.3 和 -0.6 个百分点），但在高阅读水平（-2.3 个百分点；95% CI，-5.8 至 0.9）或搜索式查询（-6.9 个百分点；95% CI，-11.0 至 -3.0）下未能确立一致性。【结论与意义】在本横断面研究中，一个在 888 项经审核的跨癌症类型资源中作选择的智能体式 RAG 助手优于传统 RAG，并在 92% 的问题中将适当资源排在第一。此类助手可帮助扩展导航服务并 ap",
+  "day": "2026-12-23"
+ },
+ {
+  "title": "Artificial Intelligence Assistance for Physician Treatment Decision-Making in Hepatocellular Carcinoma",
+  "link": "https://clinicaltrials.gov/study/NCT08007649",
+  "date": "2026-12-22T00:00:00+00:00",
+  "badge": "NCT08007649",
+  "source": "ClinicalTrials.gov",
+  "source_group": "ClinicalTrials.gov",
+  "home": "",
+  "evidence_hint": "",
+  "thin_src": false,
+  "thin": false,
+  "pop": null,
+  "id": "0bec66423def",
+  "keep": true,
+  "zh_title": "LLM 智能体辅助肝细胞癌治疗决策的试验注册",
+  "summary": "中山大学注册一项前瞻性医师评估研究，检验 LLM 临床智能体对肝细胞癌治疗决策的辅助作用，尚未招募，拟入组 8 例，无结果。",
+  "key_points": [
+   "前瞻性多阅片者多病例（MRMC）医师评估设计",
+   "基于回顾性队列，拟入组8例，尚未招募",
+   "旨在弥补LLM临床智能体在HCC决策中证据不足"
+  ],
+  "section": "大模型与智能体",
+  "type": "论文",
+  "tags": [
+   "医学大模型",
+   "智能体",
+   "临床决策支持"
+  ],
+  "evidence": "新闻",
+  "score": 4,
+  "reason": "仅有试验注册信息、无结果且样本量极小，属增量档",
+  "processing": "model-enriched",
+  "abstract": "[Newly registered clinical trial, no results yet; sponsor: Sun Yat-sen University; conditions: Hepatocellular Carcinoma (HCC); type: INTERVENTIONAL; phase: NA; enrollment: 8; status: NOT_YET_RECRUITING] Hepatocellular carcinoma (HCC) imposes a substantial disease burden, and its treatment decision-making involves complex, multidimensional considerations. Although multidisciplinary team (MDT) management can improve the quality of clinical decision-making, resource constraints limit its widespread and standardized implementation. Large language model (LLM)-powered clinical agents offer a novel approach to supporting treatment decision-making in HCC. However, evidence from multi-reader multi-case (MRMC) studies demonstrating their effectiveness in improving physician decision-making remains lacking. This study is designed as a prospective physician evaluation study using a retrospective cohort of de-identified clinical cases, employing a fully crossed MRMC design. Licensed physicians specializing in hepatobiliary surgery or oncology will be recruited to participate in two decision-making conditions. Under the usual practice condition(Condition 1), physicians will independently perform disease staging and formulate treatment recommendations under usual practice conditions, with access to search engines and LLMs permitted. Under the AI-assisted decision-making condition(Condition 2), physicians will reassess their treatment recommendations after reviewing the outputs generated by the HCC treatment decision-support agent developed in this study. Treatment recommendations established by an independent, blinded MDT expert panel will serve as the reference standard. The primary endpoint is the concordance rate between physicians' first-choice (Top-1) treatment recommendations and MDT recommendations. Secondary endpoints include Top-3 treatment recommendation concordance, concordance between AI-generated recommendations and MDT recommendations, the proportion of physician decisions modified following AI assistance, and physician confidence in treatment decision-making. Exploratory analyses will assess the occurrence of AI-generated hallucinations and factors influencing human-AI collaboration. A pilot study will be conducted to inform the sample size calculation for the main study using the Obuchowski-Rockette model. If the estimated sample size differs substantially from the initially planned sample size, the latter will be revised accordingly. This study aims to evaluate the effectiveness of an LLM-powered clinical agent in improving the quality of physician treatment decision-making for HCC and to establish empirical evidence supporting the clinical application ",
+  "zh_abstract": "[新注册临床试验，尚无结果；申办方：中山大学（Sun Yat-sen University）；疾病：肝细胞癌（Hepatocellular Carcinoma, HCC）；类型：干预性（INTERVENTIONAL）；分期：NA；入组人数：8；状态：NOT_YET_RECRUITING] 肝细胞癌（HCC）造成沉重的疾病负担，其治疗决策涉及复杂的多维考量。尽管多学科团队（MDT）管理可提高临床决策质量，但资源限制阻碍了其广泛和规范化的实施。由大语言模型（LLM）驱动的临床智能体（clinical agents）为支持 HCC 治疗决策提供了一种新方法。然而，仍缺乏来自多读者多病例（MRMC）研究、证明其可改善医生决策效力的证据。本研究设计为前瞻性医生评估研究，使用回顾性、去标识化临床病例队列，采用完全交叉 MRMC 设计。将招募专攻肝胆外科或肿瘤学的执业医师参与两种决策条件。在常规实践条件下（条件 1），医师在常规实践条件下独立进行疾病分期并制定治疗推荐，允许使用搜索引擎和 LLM。在 AI 辅助决策条件下（条件 2），医师在审阅本研究开发的 HCC 治疗决策支持智能体生成的输出后，重新评估其治疗推荐。由独立、盲法的 MDT 专家小组确定的治疗推荐作为参考标准。主要终点为医师首选（Top-1）治疗推荐与 MDT 推荐之间的一致率。次要终点包括 Top-3 治疗推荐一致性、AI 生成推荐与 MDT 推荐之间的一致性、AI 辅助后医师决策被修改的比例，以及医师对治疗决策的信心。探索性分析将评估 AI 生成幻觉的发生情况以及影响人机协作的因素。将开展一项预试验，以使用 Obuchowski-Rockette 模型为主要研究的样本量计算提供依据。如果估计的样本量与最初计划的样本量存在实质差异，则将相应修订后者。本研究旨在评估 LLM 驱动的临床智能体在提高 HCC 医师治疗决策质量方面的有效性，并建立支持临床应用",
   "day": "2026-12-23"
  },
  {
@@ -264,6 +519,76 @@
   "evidence": "新闻",
   "score": 4,
   "reason": "仅标题信息，并购规模较大但缺乏细节与监管进展，受标题-only上限约束",
+  "processing": "model-enriched",
+  "day": "2026-12-23"
+ },
+ {
+  "title": "uni-medical/med-e1",
+  "link": "https://github.com/uni-medical/med-e1",
+  "date": "2026-12-22T03:01:36Z",
+  "pop": "★ 34",
+  "image": "https://avatars.githubusercontent.com/u/101503755?v=4",
+  "shot": "https://opengraph.githubassets.com/1/uni-medical/med-e1",
+  "source": "GitHub",
+  "source_group": "GitHub",
+  "home": "",
+  "evidence_hint": "",
+  "thin_src": false,
+  "thin": false,
+  "badge": "",
+  "id": "8a963d8c2e3f",
+  "keep": true,
+  "zh_title": "uni-medical开源医疗智能体行动基础设施med-e1",
+  "summary": "GitHub仓库med-e1发布面向医疗智能体的Python行动基础设施，涉及临床决策支持与床旁工具调用。",
+  "key_points": [
+   "Python实现，定位医疗智能体行动基础设施",
+   "主题涵盖临床决策支持与床旁场景",
+   "包含工具与插件机制，标注为概念验证"
+  ],
+  "section": "大模型与智能体",
+  "type": "模型",
+  "tags": [
+   "智能体",
+   "临床决策支持"
+  ],
+  "evidence": "新闻",
+  "score": 3,
+  "reason": "仅仓库简介与标签，缺少评测与文档细节，属增量开源工具",
+  "processing": "model-enriched",
+  "abstract": "Action Infrastructure for Medical Agents (language: Python, homepage: , topics: cdss, clinical-decision-support, deepseek-harness, medical-agents, plugins, poc, point-of-care, recursive-self-improvement, rsi, tools)",
+  "zh_abstract": "Medical Agents（医疗智能体）的动作基础设施（语言：Python，主页：，主题：cdss、临床决策支持（clinical-decision-support）、deepseek-harness、医疗智能体（medical-agents）、插件（plugins）、概念验证（poc）、床旁（point-of-care）、递归自我改进（recursive-self-improvement）、rsi、工具（tools））",
+  "day": "2026-12-23"
+ },
+ {
+  "title": "Opinion: Your AI remembers your health history. Can you take it with you?",
+  "link": "https://www.statnews.com/2026/12/23/health-chatbots-medical-records-portability-privacy-ai/?utm_campaign=rss",
+  "date": "2026-12-23T09:30:00+00:00",
+  "source": "STAT News",
+  "source_group": "STAT News",
+  "home": "",
+  "evidence_hint": "",
+  "thin_src": false,
+  "thin": false,
+  "badge": "",
+  "pop": null,
+  "id": "2b61190487bd",
+  "_abs_err": "page: no abstract in meta (180644 bytes; title: Who gets to keep the health data you share with AI? | STAT; text: Who gets to keep the health data you share with AI? | STAT Skip to Main Content Manage alerts for th)",
+  "keep": true,
+  "zh_title": "评论：AI记住的健康史能否随身携带",
+  "summary": "STAT 评论文章主张患者应有权获取与 AI 对话中生成的「医疗交互数据」。",
+  "key_points": [
+   "提出患者应可访问与AI对话产生的医疗交互数据",
+   "聚焦健康数据可携带性议题"
+  ],
+  "section": "落地与监管",
+  "type": "观点",
+  "tags": [
+   "隐私与联邦学习",
+   "监管政策"
+  ],
+  "evidence": "新闻",
+  "score": 3,
+  "reason": "评论文章主张数据可携带权，无实证数据，属常规观点档",
   "processing": "model-enriched",
   "day": "2026-12-23"
  },
@@ -368,6 +693,41 @@
   "score": 3,
   "reason": "仅有仓库简介、无评测与对比信息，方法类增量贡献",
   "processing": "model-enriched",
+  "day": "2026-12-23"
+ },
+ {
+  "title": "Startup Raises $2M To Help Patients Navigate Healthcare with AI",
+  "link": "https://medcitynews.com/2026/12/startup-raises-2m-to-help-patients-navigate-healthcare-with-ai/",
+  "date": "2026-12-22T23:19:22+00:00",
+  "source": "MedCity News",
+  "source_group": "MedCity News",
+  "home": "",
+  "evidence_hint": "",
+  "thin_src": false,
+  "thin": false,
+  "badge": "",
+  "pop": null,
+  "id": "01f5c3f8b608",
+  "keep": true,
+  "zh_title": "Arul Health获200万美元种子前融资，助患者导航就医",
+  "summary": "报道称Arul Health完成200万美元种子前轮融资，由Redesign Health领投，用于AI就医导航。",
+  "key_points": [
+   "融资200万美元，Redesign Health领投",
+   "Techstars、西北医学、美国癌症协会参与",
+   "定位为AI辅助患者医疗服务导航"
+  ],
+  "section": "产业动态",
+  "type": "融资",
+  "tags": [
+   "融资与并购",
+   "临床落地"
+  ],
+  "evidence": "新闻",
+  "score": 3,
+  "reason": "小额融资且产品信息有限，属增量产业动态档",
+  "processing": "model-enriched",
+  "abstract": "Arul Health’s pre-seed round was led by Redesign Health, with support from Techstars, Northwestern Medicine, the American Cancer Society and several angel investors. The post Startup Raises $2M To Help Patients Navigate Healthcare with AI appeared first on MedCity News .",
+  "zh_abstract": "Arul Health 的 pre-seed 轮由 Redesign Health 领投，Techstars、Northwestern Medicine、美国癌症协会（American Cancer Society）以及多位天使投资人的支持。该文《初创公司融资 200 万美元，以人工智能帮助患者导航医疗保健流程》首次发布于 MedCity News。",
   "day": "2026-12-23"
  },
  {
