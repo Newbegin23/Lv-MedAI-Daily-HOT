@@ -105,7 +105,8 @@
 "processing": "model-enriched",
 "day": "2026-12-24",
 "abstract_days": [
-"2026-12-24"
+"2026-12-24",
+"2026-12-25"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -382,6 +383,12 @@
 "score": 4,
 "reason": "标准发布属监管进展，但仅标题无细节，仅能打低档",
 "processing": "model-enriched",
-"day": "2026-12-24"
+"day": "2026-12-24",
+"also": [
+{
+"source": "证券之星",
+"link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wWHo3cHp1WlRDdDNMWXdXZFczakNMOHBzWnJhaTBYTVZvdjV1cTlRbC1jbXM1NGNFOGhLbjdIclQtOUc0YlMzSEM3WmNmblNpbFllMFZHRmR1Ql9CZWc?oc=5"
+}
+]
 }
 ]
