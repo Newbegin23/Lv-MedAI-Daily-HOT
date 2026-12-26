@@ -251,7 +251,8 @@
 "abstract_days": [
 "2026-12-23",
 "2026-12-24",
-"2026-12-25"
+"2026-12-25",
+"2026-12-26"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; europepmc: empty; openalex: empty"
 },
@@ -316,7 +317,8 @@
 "abstract_days": [
 "2026-12-23",
 "2026-12-24",
-"2026-12-25"
+"2026-12-25",
+"2026-12-26"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },

@@ -70,7 +70,8 @@
 "processing": "model-enriched",
 "day": "2026-12-25",
 "abstract_days": [
-"2026-12-25"
+"2026-12-25",
+"2026-12-26"
 ],
 "abstract_err": "springer: HTTP Error 503: Backend is unhealthy; page: HTTP Error 503: Backend is unhealthy; europepmc: empty; openalex: HTTP Error 404: Not Found"
 },
@@ -107,7 +108,8 @@
 "processing": "model-enriched",
 "day": "2026-12-25",
 "abstract_days": [
-"2026-12-25"
+"2026-12-25",
+"2026-12-26"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -182,7 +184,8 @@
 "processing": "model-enriched",
 "day": "2026-12-25",
 "abstract_days": [
-"2026-12-25"
+"2026-12-25",
+"2026-12-26"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
