@@ -1,5 +1,41 @@
 [
  {
+  "title": "The autoPET3 challenge: Automated lesion segmentation in whole-body PET/CT — Multitracer multicenter generalization",
+  "link": "https://www.sciencedirect.com/science/article/pii/S136184152600469X?dgcid=rss_sd_all",
+  "date": "2026-12-26T10:26:45.398240+00:00",
+  "source": "Medical Image Analysis",
+  "source_group": "Medical Image Analysis",
+  "home": "",
+  "evidence_hint": "同行评审",
+  "thin_src": false,
+  "thin": false,
+  "badge": "",
+  "pop": null,
+  "id": "3e0dc07ae5e1",
+  "keep": true,
+  "zh_title": "autoPET3 挑战赛：全身PET/CT病灶分割多示踪多中心泛化",
+  "summary": "Medical Image Analysis 刊出 autoPET3 挑战赛论文，主题是全身 PET/CT 病灶自动分割在多示踪剂、多中心条件下的泛化。",
+  "key_points": [
+   "主题为全身 PET/CT 病灶自动分割",
+   "强调多示踪剂与多中心泛化评估",
+   "发表于 Medical Image Analysis，属同行评审"
+  ],
+  "section": "影像与病理",
+  "type": "论文",
+  "tags": [
+   "医学影像",
+   "基准",
+   "数据集"
+  ],
+  "evidence": "同行评审",
+  "score": 7,
+  "reason": "大型多中心多示踪剂基准，同行评审发表，属重要档",
+  "processing": "model-enriched",
+  "abstract": "Publication date: February 2027 Source: Medical Image Analysis, Volume 116 Author(s): Jakob Dexl, Katharina Jeblick, Andreas Mittermeier, Balthasar Schachtner, Anna Theresa Stüber, Johanna Topalis, Maximilian Rokuss, Fabian Isensee, Klaus H. Maier-Hein, Hamza Kalisch, Jens Kleesiek, Constantin M. Seibold, Hussain Alasmawi, Lap Yan Lennon Chan, Yixuan Yuan, Alexander Jaus, Rainer Stiefelhagen, Pauline Ornela Megne Choudja, Konstantin Nikolaou, Christian La Fougère",
+  "zh_abstract": "发表日期：2027年2月 来源：Medical Image Analysis，第116卷 作者：Jakob Dexl, Katharina Jeblick, Andreas Mittermeier, Balthasar Schachtner, Anna Theresa Stüber, Johanna Topalis, Maximilian Rokuss, Fabian Isensee, Klaus H. Maier-Hein, Hamza Kalisch, Jens Kleesiek, Constantin M. Seibold, Hussain Alasmawi, Lap Yan Lennon Chan, Yixuan Yuan, Alexander Jaus, Rainer Stiefelhagen, Pauline Ornela Megne Choudja, Konstantin Nikolaou, Christian La Fougère",
+  "day": "2026-12-26"
+ },
+ {
   "title": "Surgery-R1: Advancing surgical-VQLA with Reasoning Multimodal Large Language Model via reinforcement learning",
   "link": "https://www.sciencedirect.com/science/article/pii/S1361841526005013?dgcid=rss_sd_all",
   "date": "2026-12-26T03:13:13.323984+00:00",
@@ -35,7 +71,13 @@
   "abstract_days": [
    "2026-12-26"
   ],
-  "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
+  "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID",
+  "also": [
+   {
+    "source": "PubMed · Medical image analysis",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43240383/"
+   }
+  ]
  },
  {
   "title": "An integrated framework for prosthetically driven implant planning via occlusion-aware crown reconstruction and spatial energy minimization",
@@ -68,6 +110,44 @@
   "evidence": "同行评审",
   "score": 5,
   "reason": "有新意的图像重建与手术规划方法、同行评审，但条目未给出验证与样本信息",
+  "processing": "model-enriched",
+  "day": "2026-12-26",
+  "abstract_days": [
+   "2026-12-26"
+  ],
+  "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
+ },
+ {
+  "title": "Jigsaw-based hierarchical modeling self-supervised learning method for explainable ultrasound images recognition",
+  "link": "https://www.sciencedirect.com/science/article/pii/S1361841526005049?dgcid=rss_sd_all",
+  "date": "2026-12-26T10:26:45.398240+00:00",
+  "source": "Medical Image Analysis",
+  "source_group": "Medical Image Analysis",
+  "home": "",
+  "evidence_hint": "同行评审",
+  "thin_src": false,
+  "thin": false,
+  "badge": "",
+  "pop": null,
+  "id": "758c687cd212",
+  "_abs_err": "page: HTTP Error 403: Forbidden",
+  "keep": true,
+  "zh_title": "拼图分层自监督的可解释超声识别",
+  "summary": "同行评审论文提出基于拼图式分层建模的自监督学习，用于可解释的超声图像识别。",
+  "key_points": [
+   "提出拼图式分层建模的自监督方法",
+   "面向超声图像识别任务",
+   "强调识别结果可解释性"
+  ],
+  "section": "影像与病理",
+  "type": "论文",
+  "tags": [
+   "医学影像",
+   "可解释性"
+  ],
+  "evidence": "同行评审",
+  "score": 5,
+  "reason": "同行评审新方法，摘要仅含标题信息、未见外部验证，属值得一看档",
   "processing": "model-enriched",
   "day": "2026-12-26",
   "abstract_days": [
@@ -143,6 +223,112 @@
   "processing": "model-enriched",
   "abstract": "A complete picture of a patient's health requires many measurements, yet most AI systems learn from one data type and need complete inputs. We present BRAN, a deep learning method that learns from complete and incomplete blood, retinal and clinical records, builds unified patient representations from any combination of measurements, and imputes missing ones. In 1,928 AI-READI participants, BRAN detected 26 conditions (macro AUROC 0.703) and stayed ahead of gradient boosting and imputation baselines as clinical fields were removed, and its embedding readout (0.695) outperformed four single-modality foundation models. With all blood count measurements removed, BRAN estimated each with lower error than median imputation. Without retinal input, frozen BRAN embeddings were associated with liver stiffness and mortality in NHANES and performed like raw-measurement baselines in external KNHANES (macro AUROC 0.731) and INSPIRE (AUROC 0.942) cohorts. BRAN is a step toward a unified model of patient health that tolerates missing measurements.",
   "zh_abstract": "要全面了解患者的健康状况需要多种测量数据，然而大多数AI系统仅从单一数据类型学习，且需要完整输入。我们提出BRAN：一种深度学习方法，可从完整与不完整的血液、视网膜及临床记录中学习，基于任意测量组合构建统一的患者表征，并对缺失测量值进行插补。在1,928名AI-READI参与者中，BRAN检测出26种疾病（宏AUROC 0.703），并且在临床字段被移除时仍领先于梯度提升与插补基线，其嵌入读出（0.695）优于四种单模态基础模型。在移除全部血细胞计数测量值后，BRAN对每项测量值的估计误差均低于中位数插补。在无视网膜输入时，冻结的BRAN嵌入在NHANES中与肝脏硬度及死亡率相关，并在外部KNHANES（宏AUROC 0.731）与INSPIRE（AUROC 0.942）队列中表现与原始测量基线相当。BRAN是迈向能够容忍缺失测量值的统一患者健康模型的一步。",
+  "day": "2026-12-26"
+ },
+ {
+  "title": "DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support",
+  "link": "https://arxiv.org/abs/2612.41344",
+  "date": "2026-12-24T18:00:43+00:00",
+  "source": "arXiv",
+  "source_group": "arXiv",
+  "home": "",
+  "evidence_hint": "预印本",
+  "thin_src": false,
+  "thin": false,
+  "badge": "arXiv 2612.41344",
+  "pop": null,
+  "id": "332051dfb66a",
+  "keep": true,
+  "zh_title": "DemenCare：面向痴呆症非正式照护者的 LLM 评测框架与试点评估",
+  "summary": "预印本提出以照护者为中心的评测框架，含安全、可操作、共情、清晰与依据性五类共十项指标并做小规模人工评分。",
+  "key_points": [
+   "十项指标聚焦安全、可操作性、共情、清晰与依据性",
+   "指出临床正确性与检索忠实度不足覆盖照护场景",
+   "仅开展小规模人工评分试点，未经同行评审"
+  ],
+  "section": "大模型与智能体",
+  "type": "论文",
+  "tags": [
+   "医学大模型",
+   "基准"
+  ],
+  "evidence": "预印本",
+  "score": 5,
+  "reason": "新的评测框架有方法新意，但仅有小规模人工试点，属预印本有限证据档",
+  "processing": "model-enriched",
+  "abstract": "Informal caregivers of persons with Alzheimer's disease and related dementias often need timely, practical, and emotionally supportive guidance, yet existing large language model (LLM) evaluations for healthcare primarily emphasize clinical correctness, retrieval faithfulness, or general text quality. These criteria are necessary but insufficient for dementia caregiver support, where a response may be factually accurate while still being too abstract, emotionally insensitive, difficult to understand, or unrealistic for home-based care. We introduce DemenCare, a caregiver-centric evaluation framework with pilot human evaluation for assessing LLM-generated educational support for informal dementia caregivers. DemenCare defines ten metrics across five categories: safety, actionability, empathy, clarity, and grounding. We conduct two human rating studies comparing peer-written and LLM-generated answers to informal caregiver questions. The results show that AI-generated responses generally receive higher ratings than sampled peer-written responses on most dimensions. Additionally, we find that grounding alone does not guarantee stronger empathy, redirection, or crisis-sensitive support. In particular, retrieval-augmented generation (RAG) answers score higher than baseline LLM answers on reading level and are otherwise rated similarly, with no gain in empathy or redirection. DemenCare provides a literature-informed candidate metric set, an operational scoring rubric, and pilot evidence about its use for developing and auditing AI systems for informal dementia caregiver support, without implying readiness for autonomous clinical deployment. The present evaluation covers 45 answers spanning 25 unique caregiver questions and should be read as hypothesis-generating rather than as a comprehensive benchmark.",
+  "zh_abstract": "阿尔茨海默病及相关痴呆症患者的非正式照护者常常需要及时、实用且具有情感支持的指导，然而现有面向医疗保健的大语言模型（LLM）评估主要强调临床正确性、检索忠实性或一般文本质量。这些标准对于痴呆症照护者支持是必要但不充分的，因为一条回答可能事实准确，却仍然过于抽象、情感上不敏感、难以理解，或对居家照护而言不切实际。我们提出 DemenCare，一个以照护者为中心的评估框架，并开展初步人工评估，用于评估 LLM 生成的面向非正式痴呆症照护者的教育支持。DemenCare 定义了跨五个类别的十项指标：安全性、可操作性、共情、清晰性和依据性（grounding）。我们开展了两项人工评分研究，比较同伴撰写的回答与 LLM 生成的回答，二者均针对非正式照护者的问题。结果显示，在大多数维度上，AI 生成的回答通常比抽样的同伴撰写回答获得更高的评分。此外，我们发现仅凭依据性并不能保证更强的共情、引导（redirection）或对危机敏感的支持。具体而言，检索增强生成（RAG）回答在阅读水平上得分高于基线 LLM 回答，其他方面评分相似，在共情或引导方面没有提升。DemenCare 提供了基于文献的候选指标集、可操作的评分细则，以及关于其用于开发和审核面向非正式痴呆症照护者支持的人工智能系统的初步证据，但并不意味着已准备好用于自主临床部署。本评估涵盖 45 条回答，涉及 25 个不同的照护者问题，应被理解为生成假设性质的研究，而非全面的基准测试。",
+  "day": "2026-12-26"
+ },
+ {
+  "title": "Synthetic Dermatology: Applications for Clinical Practice, Research, and Education.",
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43238842/",
+  "date": "2026-11-27T00:00:00+00:00",
+  "badge": "DOI 10.3390/jpm16120600",
+  "source": "PubMed · Journal of personalized medicine",
+  "source_group": "PubMed",
+  "home": "",
+  "evidence_hint": "同行评审",
+  "thin_src": false,
+  "thin": false,
+  "pop": null,
+  "id": "55171dae644a",
+  "keep": true,
+  "zh_title": "合成皮肤科：临床应用、研究与教育中的生成式技术综述",
+  "summary": "综述梳理 GAN、潜扩散模型、数字分身、临床大模型与多模态张量分解在皮肤科图像合成、病历生成与诊疗轨迹模拟中的应用。",
+  "key_points": [
+   "覆盖临床实践、研究与教育三大应用方向",
+   "技术包括 GAN、潜扩散模型、临床大模型与多模态张量分解",
+   "属既有研究综述，未提供新的原始验证数据"
+  ],
+  "section": "影像与病理",
+  "type": "观点",
+  "tags": [
+   "生成模型",
+   "医学影像",
+   "多模态"
+  ],
+  "evidence": "同行评审",
+  "score": 5,
+  "reason": "同行评审综述，方向清晰有信息量，但无原创数据或外部验证，属值得一看档",
+  "processing": "model-enriched",
+  "abstract": "[Journal of personalized medicine] The integration of artificial intelligence (AI) and machine learning into medicine is driving a major technological shift in dermatology, a specialty traditionally anchored in visual pattern recognition. While early machine learning research focused primarily on binary diagnostic classification, contemporary advancements have given rise to the concept of Synthetic Dermatology. This approach uses deep generative models such as Generative Adversarial Networks (GANs) and Latent Diffusion Models (LDMs) together with personalized digital avatars, clinical large language models (LLMs), and multimodal tensor decompositions to synthesize complex clinical and histopathological images, generate structured patient vignettes, and model real-world clinical trajectories. Herein, we review the state-of-the-art applications of synthetic technologies across three fundamental domains: clinical practice, dermatological research, and medical education, with a focus on personalizing dermatological care. By bridging the current clinical realities of human-AI collaboration with a visionary perspective of the next decades, we outline how synthetic methodologies can mitigate data scarcity, address skin phototype disparities in algorithmic diagnostics, optimize therapeutic regimens via cutaneous digital twins, and redefine student curricula. Finally, we critically appraise the technical, ethical, and regulatory hurdles that must be resolved to ensure the safe, equitable, and responsible translation of synthetic dermatology to patients.",
+  "zh_abstract": "[Journal of personalized medicine] 人工智能（AI）与机器学习融入医学，正推动皮肤病学发生重大技术变革，这一学科传统上以视觉模式识别为根基。早期机器学习研究主要集中于二分类诊断，而当代进展催生了“合成皮肤病学”（Synthetic Dermatology）的概念。该方法利用深度生成模型，如生成对抗网络（GANs）与潜在扩散模型（LDMs），并结合个性化数字虚拟形象、临床大语言模型（LLMs）和多模态张量分解，以合成复杂的临床与组织病理学图像、生成结构化患者案例摘要，并建模真实世界的临床轨迹。本文综述合成技术在三个基本领域的最新应用：临床实践、皮肤病学研究与医学教育，并重点关注皮肤病诊疗的个性化。通过将当前人类-AI协作的临床现实与对未来数十年的前瞻性视角相衔接，我们概述了合成方法学如何缓解数据稀缺、解决算法诊断中的皮肤光型差异、通过皮肤数字孪生优化治疗方案，并重新定义学生课程。最后，我们批判性评估了为确保合成皮肤病学安全、公平、负责任地转化应用于患者而必须解决的技术、伦理与监管障碍。",
+  "day": "2026-12-26"
+ },
+ {
+  "title": "Longitudinal Cardiac Progression Prediction From ICU Records: Comparing Sequence Models and Temporal Feature Gradient Boosting",
+  "link": "https://www.medrxiv.org/content/10.64898/2026.12.22.26371207v1?rss=1",
+  "date": "2026-12-22T00:00:00+00:00",
+  "source": "medRxiv",
+  "source_group": "medRxiv",
+  "home": "",
+  "evidence_hint": "预印本",
+  "thin_src": false,
+  "thin": false,
+  "badge": "DOI 10.64898/2026.12.22.26371207",
+  "pop": null,
+  "id": "7488b5994415",
+  "keep": true,
+  "zh_title": "ICU 病历纵向心脏恶化预测：序列模型与时间特征梯度提升比较",
+  "summary": "预印本基于 MIMIC-IV 比较 BiLSTM、BiGRU、Transformer 与时间特征梯度提升在预测心脏严重度指数进展上的表现。",
+  "key_points": [
+   "以六次 ICU 住院窗口、59 项特征构建样本",
+   "梯度提升集成在 5289 个留出窗口上 ROC-AUC 0.9462",
+   "结果来自 MIMIC-IV 回顾性数据，无外部验证"
+  ],
+  "section": "临床预测与决策",
+  "type": "论文",
+  "tags": [
+   "临床预测",
+   "电子病历"
+  ],
+  "evidence": "预印本",
+  "score": 5,
+  "reason": "公开数据集上方法对比充分，但仅回顾性内部验证，未开源，属值得一看档",
+  "processing": "model-enriched",
+  "abstract": "Cardiovascular deterioration is a longitudinal process, yet many predictive models summarize a patient with a single encounter. We study binary prediction of worsening cardiac progression from chronologically ordered intensive-care unit (ICU) stays in MIMIC-IV and ask whether gradient boosting on engineered temporal descriptors predicts progression more effectively than sequence models (BiLSTM with attention, BiGRU, Transformer) under rigorous evaluation. In the original experiments on MIMIC-IV 2.1, each sample is a six-stay window with 59 features per stay; worsening is a Cardiac Severity Index (CSI) increase above 10% at the next ICU stay, with in-hospital mortality substituted when no next stay exists. On 5,289 held-out windows (16.9% positive), a calibrated soft-voting ensemble of HistGradientBoosting, LightGBM, and XGBoost reached ROC-AUC 0.9462 and F1 0.7334. Sequence models with the same calibration and validation-threshold policy reached ROC-AUC 0.868-0.886 and F1 0.588-0.605. A code-level audit, informed by a companion leakage study, shows that this protocol cannot answer the question. The mortality substitution labels every window ending at a patient's final stay, so CSI labels arise only for patients with at least seven ICU stays. Features summarize entire stays and admissions, windows were split at the sample level, and the reported ensemble was chosen on the test set. Those results are therefore internal and likely optimistic. We then evaluated a patient-disjoint, prediction-time-bounded protocol on MIMIC-IV 3.1, fixed in a version-controlled analysis plan before any model was trained. Its primary endpoint is CSI change between consecutive ICU stays, analyzed on the 12,882 transitions in which troponin T and NT-proBNP had the same measurement status in both stays (49.6% worsening). In the pre-specified comparison of the gradient-boosting and sequence models selected on validation (Soft vote and BiLSTM-attention), temporal feature gradient boosting outperformed the sequence models in both AUROC and AUPRC (paired test-set differences 0.042 (0.027-0.058) in AUROC and 0.048 (0.030-0.068) in AUPRC). A gradient-boosting model given only the final stay performed about as well as the full model, so the advantage did not depend on the temporal descriptors. The study is retrospective and not intended for clinical use.",
+  "zh_abstract": "心血管功能恶化是一个纵向过程，然而许多预测模型仅用单次就诊来概括患者。我们研究基于 MIMIC-IV 中按时间顺序排列的重症监护病房（ICU）住院记录，对心脏进展恶化进行二元预测，并探讨在严格评估下，基于工程化时间描述符的梯度提升是否比序列模型（带注意力的 BiLSTM、BiGRU、Transformer）更有效地预测进展。在 MIMIC-IV 2.1 的原始实验中，每个样本是一个包含六次住院的窗口，每次住院有 59 个特征；恶化定义为下一次 ICU 住院时心脏严重程度指数（CSI）升高超过 10%，当不存在下一次住院时，以院内死亡替代。在 5,289 个留出窗口（16.9% 为阳性）上，由 HistGradientBoosting、LightGBM 和 XGBoost 组成的经校准软投票集成达到 ROC-AUC 0.9462 和 F1 0.7334。采用相同校准和验证阈值策略的序列模型达到 ROC-AUC 0.868-0.886 和 F1 0.588-0.605。一项参考了配套泄漏研究的代码级审计表明，该方案无法回答这一问题。死亡替代方案会为所有以患者最后一次住院结尾的窗口贴上死亡标签，因此 CSI 标签仅出现在至少有七次 ICU 住院的患者中。特征总结了整个住院和入院过程，窗口在样本层面进行划分，且所报告的集成模型是在测试集上选择的。因此，这些结果是内部结果，且可能偏乐观。随后，我们在 MIMIC-IV 3.1 上评估了一个患者不重叠、预测时间有界的方案，该方案在任何模型训练之前已在版本控制的分析计划中固定。其主要终点是连续 ICU 住院之间的 CSI 变化，在 12,882 次住院间转换中进行分析，其中肌钙蛋白 T 和 NT-proBNP 在两次住院中的测量状态相同（49.6% 恶化）。在预先指定的比较中，对在验证集上选出的梯度提升模型和序列模型（软投票和 BiLSTM-attention）进行比较，时间特征梯度提升在 AUROC 和 AUPRC 上均优于序列模型（配对测试集差异：AUROC 为 0.042（0.027-0.058），AUPRC 为 0.048（0.030-0.068））。仅输入最后一次住院的梯度提升模型表现与完整模型大致相当，因此该优势并不依赖于时间描述符。本研究为回顾性研究，不用于临床用途。",
   "day": "2026-12-26"
  },
  {
@@ -256,6 +442,41 @@
   "day": "2026-12-26"
  },
  {
+  "title": "Development and application of large language model-based rapid comprehensive medicine-use evaluation.",
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43236152/",
+  "date": "2026-12-09T00:00:00+00:00",
+  "badge": "DOI 10.3389/frai.2026.1953298",
+  "source": "PubMed · Frontiers in artificial intelligence",
+  "source_group": "PubMed",
+  "home": "",
+  "evidence_hint": "同行评审",
+  "thin_src": false,
+  "thin": false,
+  "pop": null,
+  "id": "4358cb7a43ce",
+  "keep": true,
+  "zh_title": "大模型用于医院快速综合用药评价的流程与一致性",
+  "summary": "中国单家三级医院开发 LLM 七维度综合用药评价流程，对同一批 100 份药品申请评分，报告与三位资深药师的一致性和完成时间。",
+  "key_points": [
+   "七维度评价量规＋结构化提示模板",
+   "四种 LLM 与三位药师独立评同一百份申请",
+   "单中心，仅报告一致性与耗时，无临床结局"
+  ],
+  "section": "大模型与智能体",
+  "type": "论文",
+  "tags": [
+   "医学大模型",
+   "临床落地"
+  ],
+  "evidence": "同行评审",
+  "score": 4,
+  "reason": "单中心百例、仅一致性比较无临床结局，属增量档",
+  "processing": "model-enriched",
+  "abstract": "[Frontiers in artificial intelligence] Large Language Models (LLMs) are increasingly utilized in clinical and biomedical research, demonstrating potential in pharmaceutical applications. However, the current practice of comprehensive drug evaluation faces several challenges in data integration, evidence lag, subjective bias, and inefficiency. To develop an LLM-based rapid comprehensive medicine-use evaluation workflow and to quantify, in a single tertiary hospital in China, its agreement with three senior pharmacists and its recorded completion time under a predefined protocol. We developed a rapid evaluation workflow by integrating LLMs with a seven-dimension comprehensive medicine-use evaluation rubric and a structured prompt template. Four LLMs (Gemini 3 Pro, Claude Opus 4.5, Kimi K2, and DeepSeek V3.2) and three senior hospital pharmacists independently scored the same 100 drug applications, covering five therapeutic categories: respiratory, anti-infective, anti-tumor, digestive, and cardiovascular. The primary outcome was absolute agreement among the seven raters, quantified by the intraclass correlation coefficient ICC (2,1); recorded completion time per application under the study protocol was the secondary outcome. Mean total scores were 59.1 ± 10.9 to 60.5 ± 11.5 for the three pharmacists and 58.9 ± 13.8 to 69.0 ± 11.0 for the four LLMs. Absolute agreement across the seven-rater panel was moderate (ICC (2,1) = 0.718, 95% CI: 0.611-0.800, p < 0.001). Agreement was highest for respiratory drugs (ICC = 0.787, 95% CI: 0.645-0.895) and lowest for anti-tumor drugs (ICC = 0.608, 95% CI: 0.420-0.786). Under the study protocol, recorded completion time per application was 1676.6 ± 206.9 s for the pharmacists and 147.5 ± 35.4 s for the LLMs, that is 91.2% shorter for the LLMs. Within the single-centre framework and predefined conditions of this study, general-purpose LLMs completed the evaluation far faster than pharmacists but reached only moderate agreement with them, with the lowest agreement for anti-tumor drugs. These findings do not establish absolute clinical correctness, and prospective validation is required. Therefore, we advocate positioning LLMs as tools for helping generate evidence-based drafts, while human experts retain responsibility for critical contextualization and final decision-making.",
+  "zh_abstract": "[Frontiers in artificial intelligence] 大语言模型（Large Language Models, LLMs）在临床与生物医学研究中的应用日益增多，在药学应用中展现出潜力。然而，当前全面药物评价的实践在数据整合、证据滞后、主观偏倚和效率低下等方面面临诸多挑战。本研究旨在开发一种基于LLM的快速全面用药评价工作流程，并在中国一家三级医院内，量化该流程与三名资深药师的一致性以及在预设方案下记录的完成时间。我们通过将LLM与七维度全面用药评价量表及结构化提示词模板相结合，开发了快速评价工作流程。四种LLM（Gemini 3 Pro、Claude Opus 4.5、Kimi K2 和 DeepSeek V3.2）与三名资深医院药师独立对相同的100份用药申请进行评分，涵盖五个治疗类别：呼吸系统、抗感染、抗肿瘤、消化系统和心血管。主要结局为七名评分者之间的绝对一致性，以组内相关系数 ICC (2,1) 量化；次要结局为研究方案下记录的每份申请完成时间。三名药师的每份申请平均总分为 59.1 ± 10.9 至 60.5 ± 11.5，四种LLM为 58.9 ± 13.8 至 69.0 ± 11.0。七名评分者组的绝对一致性为中等（ICC (2,1) = 0.718，95% CI：0.611-0.800，p < 0.001）。呼吸系统药物的一致性最高（ICC = 0.787，95% CI：0.645-0.895），抗肿瘤药物最低（ICC = 0.608，95% CI：0.420-0.786）。在研究方案下，药师每份申请记录的完成时间为 1676.6 ± 206.9 s，LLM为 147.5 ± 35.4 s，即LLM缩短了91.2%。在本研究的单中心框架和预设条件下，通用LLM完成评价远快于药师，但与药师仅达到中等一致性，其中抗肿瘤药物的一致性最低。这些发现并不能确立绝对的临床正确性，尚需前瞻性验证。因此，我们主张将LLM定位为帮助生成循证草稿的工具，而人类专家仍负责关键的语境化与最终决策。",
+  "day": "2026-12-26"
+ },
+ {
   "title": "Interpersonal Psychotherapy-Based AI Tele-Nursing for Caregivers of Patients With Schizophrenia",
   "link": "https://clinicaltrials.gov/study/NCT08009053",
   "date": "2026-12-22T00:00:00+00:00",
@@ -287,6 +508,41 @@
   "processing": "model-enriched",
   "abstract": "[Newly registered clinical trial, no results yet; sponsor: Kirsehir Ahi Evran Universitesi; conditions: Caregiver Burden, Schizophrenia, Expressed Emotion, Tele-nursing, Interpersonal Psychotherapy; type: INTERVENTIONAL; phase: NA; enrollment: 70; status: NOT_YET_RECRUITING] This study evaluates whether a 12-week Interpersonal Psychotherapy (IPT)-based, artificial intelligence (AI)-supported tele-nursing program can help primary family caregivers of people living with schizophrenia. Caring for a relative with schizophrenia often causes heavy emotional and practical burden, negative caregiving reactions, and high expressed emotion within the family. A total of 70 primary family caregivers (such as parents, spouses, siblings, or adult children) recruited from the Psychiatry Outpatient Clinics and Community Mental Health Center (TRSM) at Kirsehir Training and Research Hospital will be randomly assigned to one of two groups: Intervention Group (35 caregivers): Participants will receive access to an IPT-based conversational AI mobile assistant (available daily from 08:00 to 22:00) for 12 weeks, combined with weekly 20-to-30-minute structured tele-nursing phone calls conducted by a psychiatric nurse. The AI assistant is monitored under a human-in-the-loop safety protocol so that any crisis or risk signal triggers direct nurse follow-up. Control Group (35 caregivers): Participants and their relatives will continue to receive routine standard outpatient and TRSM care. Following a wait-list ethical design, caregivers in the control group who wish to use the mobile application will be offered access after completing the final 24-week follow-up assessment. Caregiver burden, caregiving reactions, and expressed emotion will be assessed by a blinded independent evaluator at baseline (Week 0), post-intervention (Week 12), and 3-month follow-up (Week 24).",
   "zh_abstract": "【新注册临床试验，尚无结果；申办方：Kirsehir Ahi Evran Universitesi；疾病/主题：照护者负担、精神分裂症、情感表达、远程护理、人际心理治疗；类型：干预性（INTERVENTIONAL）；分期：NA；入组人数：70；状态：尚未招募（NOT_YET_RECRUITING）】本研究评估一项为期12周、基于人际心理治疗（Interpersonal Psychotherapy，IPT）并由人工智能（AI）支持的远程护理项目能否帮助精神分裂症患者的主要家庭照护者。照护患有精神分裂症的亲属常带来沉重的情绪与实际负担、负性照护反应以及家庭内高情感表达。共70名主要家庭照护者（如父母、配偶、兄弟姐妹或成年子女）将从Kirsehir培训与研究医院的精神科门诊及社区心理健康中心（TRSM）招募，并被随机分配至两组之一：干预组（35名照护者）：参与者将获得基于IPT的对话式AI移动助手的使用权限（每日08:00至22:00可用），为期12周，同时由精神科护士每周进行一次20至30分钟的结构化远程护理电话。AI助手在“人在环中”（human-in-the-loop）安全方案下接受监测，使任何危机或风险信号都能触发护士直接随访。对照组（35名照护者）：参与者及其亲属将继续接受常规标准门诊及TRSM照护。遵循等待名单伦理设计，对照组中希望使用该移动应用的照护者可在完成最终24周随访评估后获得使用权限。照护者负担、照护反应及情感表达将由一名设盲的独立评估者在基线（第0周）、干预后（第12周）及3个月随访（第24周）进行评估。",
+  "day": "2026-12-26"
+ },
+ {
+  "title": "Predicting Survival in People Receiving Palliative Radiotherapy for Bone Metastases (SMART-RT)",
+  "link": "https://clinicaltrials.gov/study/NCT08007896",
+  "date": "2026-12-22T00:00:00+00:00",
+  "badge": "NCT08007896",
+  "source": "ClinicalTrials.gov",
+  "source_group": "ClinicalTrials.gov",
+  "home": "",
+  "evidence_hint": "",
+  "thin_src": false,
+  "thin": false,
+  "pop": null,
+  "id": "61e31192ecb8",
+  "keep": true,
+  "zh_title": "SMART-RT：姑息性放疗骨转移患者生存预测观察性研究",
+  "summary": "延世大学注册的观察性研究，拟入组 180 人，检验 RT-Surv+ 模型基于病历预测姑息放疗患者生存的准确性。",
+  "key_points": [
+   "观察性设计，计划入组 180 例，正在招募",
+   "医生按常规选择放疗方案，不参考预测结果",
+   "随访 12 个月，另观察放疗占用余生时间与再治疗率"
+  ],
+  "section": "临床预测与决策",
+  "type": "论文",
+  "tags": [
+   "临床预测",
+   "肿瘤"
+  ],
+  "evidence": "新闻",
+  "score": 4,
+  "reason": "仅有注册方案、无结果，样本 180 例偏小，属增量档",
+  "processing": "model-enriched",
+  "abstract": "[Newly registered clinical trial, no results yet; sponsor: Yonsei University; conditions: Bone Metastases From Solid Tumors; type: OBSERVATIONAL; enrollment: 180; status: RECRUITING] This study will test how accurately a computer model called RT-Surv+ predicts survival in adults referred for radiation treatment to relieve symptoms from cancer that has spread to bone. The model uses information already in the medical record. Doctors will choose the radiation schedule as part of usual care without seeing the predictions. Participants will be followed for up to 12 months. The study will also examine how much of a patient's remaining life is spent receiving radiation and how often the same site needs treatment again.",
+  "zh_abstract": "[新注册临床试验，尚无结果；申办方：延世大学（Yonsei University）；疾病：实体瘤骨转移；类型：观察性（OBSERVATIONAL）；入组人数：180；状态：招募中（RECRUITING）] 本研究将检验一种名为 RT-Surv+ 的计算机模型对因癌症骨转移症状而转诊接受放射治疗缓解的成人患者生存期预测的准确性。该模型使用病历中已有的信息。医生将按常规诊疗选择放疗方案，且不会看到预测结果。参与者将被随访最长12个月。本研究还将考察患者剩余生命中有多少时间用于接受放疗，以及同一部位需要再次治疗的频率。",
   "day": "2026-12-26"
  },
  {
@@ -379,6 +635,64 @@
   "evidence": "新闻",
   "score": 3,
   "reason": "仅标题的观点类问答，涉及 AI 安全与临床判断，属增量档",
+  "processing": "model-enriched",
+  "day": "2026-12-26"
+ },
+ {
+  "title": "从“看起来很惊喜”到“好用” 医疗AI如何跨越“最后一公里”",
+  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBvNWdwYUpkaFFsVWthMGpody1qd2dOMFphVkpvS2VIb3JzczltOXFFUld2X3NxaTl0ODhHa1IxdlVGTlgzOU5sS3B1QWtLTGZEZVp1VXBWaGNzdzJPcjV5UlJEY2NfMHdwMl9ZeUxnS3RKdUZ2YXphWA?oc=5",
+  "date": "2026-12-25T02:35:32+00:00",
+  "source": "央视网",
+  "source_group": "Google News · 中文医疗AI",
+  "home": "https://news.cctv.com",
+  "evidence_hint": "",
+  "thin_src": true,
+  "thin": true,
+  "badge": "",
+  "pop": null,
+  "id": "d513e7acd3f1",
+  "keep": true,
+  "zh_title": "医疗 AI 如何跨越落地最后一公里",
+  "summary": "央视网评论文章讨论医疗 AI 从演示效果好到临床真正好用的落地障碍（仅见标题）。",
+  "key_points": [],
+  "section": "落地与监管",
+  "type": "观点",
+  "tags": [
+   "临床落地"
+  ],
+  "evidence": "新闻",
+  "score": 3,
+  "reason": "媒体评论仅见标题，无实证内容，属增量档",
+  "processing": "model-enriched",
+  "day": "2026-12-26"
+ },
+ {
+  "title": "2026医疗AI大模型场景落地研究报告：全产业链、智能体应用趋势",
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBnUS1ZQnFZdlVKblFUTGJPOGFCZW11RGxKSkZjRHdGZkZtYXFNLXl2S2xodm54UV80TGRyT1N2OTBlUF8tNDJydVpkM0o1WEVhWTdUbV8xcFNHbXMwblotdkZHNEdteUhxUWNfR1JVSXl3Qjg?oc=5",
+  "date": "2026-12-23T20:17:39+00:00",
+  "source": "腾讯云",
+  "source_group": "Google News · 中文医疗AI融资",
+  "home": "https://cloud.tencent.com",
+  "evidence_hint": "",
+  "thin_src": true,
+  "thin": true,
+  "badge": "",
+  "pop": null,
+  "id": "595361b744bb",
+  "keep": true,
+  "zh_title": "医疗 AI 大模型场景落地研究报告",
+  "summary": "腾讯云发布医疗 AI 大模型场景落地报告，涉及全产业链与智能体应用趋势（仅见标题）。",
+  "key_points": [],
+  "section": "落地与监管",
+  "type": "观点",
+  "tags": [
+   "医学大模型",
+   "临床落地",
+   "智能体"
+  ],
+  "evidence": "新闻",
+  "score": 3,
+  "reason": "仅有标题的行业报告，无方法与数据，属增量档",
   "processing": "model-enriched",
   "day": "2026-12-26"
  },
