@@ -1,5 +1,41 @@
 [
 {
+"title": "Development and validation of an AI-driven multimodal model integrating clinical and radiomic features for pretreatment risk stratification in HPV-associated oropharynx cancer.",
+"link": "https://pubmed.ncbi.nlm.nih.gov/43243125/",
+"date": "2026-12-26T00:00:00+00:00",
+"badge": "DOI 10.1016/j.radonc.2026.111923",
+"source": "PubMed · Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology",
+"source_group": "PubMed",
+"home": "",
+"evidence_hint": "同行评审",
+"thin_src": false,
+"thin": false,
+"pop": null,
+"id": "2b3d91b5f220",
+"keep": true,
+"zh_title": "HPV相关口咽癌治疗前多模态AI风险分层模型",
+"summary": "基于临床与CT影像组学特征构建口咽癌复发风险分层模型，并进行了外部验证。",
+"key_points": [
+"双中心1428例HPV阳性口咽癌患者队列",
+"整合临床变量与肿瘤及淋巴结CT影像组学特征",
+"开发队列1075例，独立外部队列353例验证"
+],
+"section": "临床预测与决策",
+"type": "论文",
+"tags": [
+"多模态",
+"医学影像",
+"临床预测"
+],
+"evidence": "同行评审",
+"score": 7,
+"reason": "同行评审的双中心研究，含独立外部队列验证，大样本，属重要档。",
+"processing": "model-enriched",
+"abstract": "[Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology] Treatment de-escalation remains a major goal in human papillomavirus-associated oropharyngeal cancer (HPV-positive OPSCC) but remains limited by inadequate pretreatment risk stratification. We aimed to develop and externally validate a pretreatment multimodal artificial intelligence model integrating clinical and radiomic features to improve recurrence risk stratification. This was a two-center cohort study including 1,428 patients with HPV-positive OPSCC treated with definitive (chemo)radiotherapy at two Canadian tertiary centers, comprising a development cohort (n = 1,075) and an independent external validation cohort (n = 353). Pretreatment clinical variables and CT-derived radiomic features from the primary tumor and cervical lymph nodes were integrated into multimodal prediction models. PET-derived SUVmax was evaluated in patients with available imaging. The primary endpoint was 2-year freedom from recurrence (2Y-FFR). Models were developed using multimodal early fusion and ensembling with five-fold cross-validation. Performance was assessed using the area under the receiver operating characteristic curve (AUROC) and Kaplan-Meier risk stratification. Median follow-up was 44.4 and 57.8 months in the development and validation cohorts, respectively. The multimodal model achieved a mean internal AUROC of 0.796 ± 0.045 and an external AUROC of 0.770. Incorporation of PET-derived features improved the internal AUROC to 0.830 ± 0.037. The multimodal model outperformed the clinical-only model (ΔAUROC = 0.045; P < 0.01). The model identified predicted low-risk groups with 2Y-FFR estimates of 96%-97% across internal and external validation analyses, while exploratory three-tier stratification identified a very high-risk subgroup with 51% 2Y-FFR. We developed and externally validated a pretreatment multimodal model that improved recurrence risk stratification beyond clinical variables alone in HPV-positive OPSCC. Prospective validation may support its use in risk-adapted de-escalation trials.",
+"zh_abstract": "[《Radiotherapy and Oncology》：欧洲放射治疗与肿瘤学学会杂志] 治疗降阶梯仍是人乳头瘤病毒（HPV）相关口咽癌（HPV阳性OPSCC）的主要目标，但仍受限于治疗前风险分层不充分。我们旨在开发并外部验证一个整合临床和影像组学特征的治疗前多模态人工智能模型，以改善复发风险分层。这是一项双中心队列研究，纳入在加拿大两家三级中心接受根治性（化疗）放疗的1,428例HPV阳性OPSCC患者，包括开发队列（n = 1,075）和一个独立外部验证队列（n = 353）。治疗前临床变量以及来自原发肿瘤和颈部淋巴结的CT衍生影像组学特征被整合到多模态预测模型中。在具有可用影像的患者中评估了PET衍生的SUVmax。主要终点为2年无复发（2Y-FFR）。模型采用多模态早期融合和集成方法开发，并进行五折交叉验证。使用受试者工作特征曲线下面积（AUROC）和Kaplan-Meier风险分层评估性能。开发队列和验证队列的中位随访时间分别为44.4个月和57.8个月。多模态模型的平均内部AUROC为0.796 ± 0.045，外部AUROC为0.770。纳入PET衍生特征后，内部AUROC提高至0.830 ± 0.037。多模态模型优于仅临床模型（ΔAUROC = 0.045；P < 0.01）。该模型在内部和外部验证分析中识别出的预测低风险组2Y-FFR估计值为96%-97%，而探索性三层分层识别出一个极高风险亚组，其2Y-FFR为51%。我们开发并外部验证了一个治疗前多模态模型，在HPV阳性OPSCC中改进了超越单纯临床变量的复发风险分层。前瞻性验证可能支持其在风险适应性降阶梯试验中的应用。",
+"day": "2026-12-27"
+},
+{
 "title": "Integrating prior knowledge into Mamba-guided diffusion model for diagnosis of benign and malignant thyroid nodules and lymph node metastasis",
 "link": "https://www.sciencedirect.com/science/article/pii/S136184152600513X?dgcid=rss_sd_all",
 "date": "2026-12-27T02:42:08.976062+00:00",
@@ -37,6 +73,43 @@
 "2026-12-27"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
+},
+{
+"title": "Multi-center validation of DeSURVAE for meningioma tumor segmentation on contrast-enhanced MRI: robustness, domain shift, and performance confounders",
+"link": "https://www.sciencedirect.com/science/article/pii/S1361841526004779?dgcid=rss_sd_all",
+"date": "2026-12-27T10:36:29.587238+00:00",
+"source": "Medical Image Analysis",
+"source_group": "Medical Image Analysis",
+"home": "",
+"evidence_hint": "同行评审",
+"thin_src": false,
+"thin": false,
+"badge": "",
+"pop": null,
+"id": "93f6603322f8",
+"_abs_err": "page: HTTP Error 403: Forbidden",
+"keep": true,
+"zh_title": "DeSURVAE脑膜瘤MRI分割多中心验证",
+"summary": "Medical Image Analysis刊出DeSURVAE脑膜瘤增强MRI分割模型的多中心验证，关注稳健性、域偏移与性能混杂因素（仅见期刊元数据）。",
+"key_points": [
+"多中心验证脑膜瘤增强MRI分割模型",
+"关注域偏移与稳健性",
+"探讨影响分割性能的混杂因素"
+],
+"section": "影像与病理",
+"type": "论文",
+"tags": [
+"医学影像",
+"神经科学",
+"肿瘤"
+],
+"evidence": "同行评审",
+"score": 5,
+"reason": "仅期刊元数据无摘要，多中心验证+域偏移，证据有限",
+"processing": "model-enriched",
+"abstract": "Publication date: February 2027 Source: Medical Image Analysis, Volume 116 Author(s): Nima Sadeghzadeh, Jason A. Correia, Samantha J. Holdsworth, Jiantao Shen, Sung-Min Jun, Poul M.F. Nielsen, Michael Dragunow, Richard L.M. Faull, Hamid Abbasi",
+"zh_abstract": "出版日期：2027年2月 来源：Medical Image Analysis（医学图像分析），第116卷 作者：Nima Sadeghzadeh, Jason A. Correia, Samantha J. Holdsworth, Jiantao Shen, Sung-Min Jun, Poul M.F. Nielsen, Michael Dragunow, Richard L.M. Faull, Hamid Abbasi",
+"day": "2026-12-27"
 },
 {
 "title": "Bayesian generative models can flag performance loss and bias in medical imaging",
@@ -113,6 +186,42 @@
 "day": "2026-12-27"
 },
 {
+"title": "OphENV: Do VLM Agents Selectively Rely on Real, Imperfect Ophthalmic Diagnostic Tools?",
+"link": "https://arxiv.org/abs/2612.40861",
+"date": "2026-12-24T12:03:10+00:00",
+"source": "arXiv",
+"source_group": "arXiv",
+"home": "",
+"evidence_hint": "预印本",
+"thin_src": false,
+"thin": false,
+"badge": "arXiv 2612.40861",
+"pop": null,
+"id": "f1c1e5e2336f",
+"keep": true,
+"zh_title": "OphENV：VLM 智能体是否信任有缺陷的眼科诊断工具",
+"summary": "预印本提出 OphENV 眼科智能体环境，258 例专家审核病例接入真实但有缺陷的诊断工具，评测 9 个 VLM 面对静默工具错误时的表现。",
+"key_points": [
+"258 例专家审核医院病例对接真实有缺陷诊断工具",
+"同模型配对无工具回合，分离触及工具、保留正确输出、纠错三问题",
+"9 个 VLM 接入工具后准确率未见可靠提升，错误输出会带来损害"
+],
+"section": "大模型与智能体",
+"type": "论文",
+"tags": [
+"智能体",
+"眼科",
+"基准"
+],
+"evidence": "预印本",
+"score": 6,
+"reason": "新发布眼科智能体环境与基准，258 例专家审核病例，但为预印本、规模中等，属5–6档",
+"processing": "model-enriched",
+"abstract": "Vision-language model (VLM) agents increasingly call specialist tools for clinical diagnosis, and their evaluation implicitly assumes that a successful call provides reliable evidence. Real clinical tools break this assumption: they can return plausible, well-formed results that are wrong, without reporting an error. We call these silent tool failures and ask whether agents reject them or follow them. We introduce OphENV, an ophthalmic agent environment that connects 258 expert-reviewed hospital cases to real, imperfect diagnostic tools. By pairing each episode with a no-tool episode of the same model on the same case, OphENV separates three questions: whether the agent reaches the decisive tool, whether it keeps a correct output, and whether it recovers from a wrong one. Across nine VLMs, tool access brings no reliable gain in accuracy. Correct outputs help and wrong outputs hurt, and the two effects largely cancel. Agents reach the decisive tool in 56-79% of cases but recover from silent failures in only 2-23%, and guaranteeing access to the decisive tool does not repair this. Current agents respond to tools without relying on them selectively, a failure that end-to-end accuracy conceals.",
+"zh_abstract": "视觉语言模型（Vision-language model, VLM）智能体越来越多地调用专科工具进行临床诊断，而对其评估隐含假设成功调用可提供可靠证据。真实临床工具打破了这一假设：它们可能返回看似合理、格式规范但错误的结果，且不报告错误。我们称这些为静默工具失败，并探究智能体是拒绝还是遵循这些结果。我们推出OphENV，一个眼科智能体环境，将258例经专家审阅的医院病例与真实但有缺陷的诊断工具相连接。通过将每个回合与同一模型在同一病例上的无工具回合配对，OphENV区分三个问题：智能体是否到达决定性工具、是否保留正确输出，以及是否能从错误输出中恢复。在九个VLM中，使用工具并未带来可靠的准确性提升。正确输出有帮助，错误输出有害，两种效应基本相互抵消。智能体在56%-79%的病例中到达决定性工具，但仅能在2%-23%的病例中从静默失败中恢复，而保证可获得决定性工具并不能弥补这一点。当前智能体对工具作出响应，但并未有选择地依赖它们；这一失败被端到端准确性所掩盖。",
+"day": "2026-12-27"
+},
+{
 "title": "An EEG foundation model trained on 250,000 hours of clinical recordings from a single epilepsy center",
 "link": "https://arxiv.org/abs/2612.38557",
 "date": "2026-12-23T08:22:58+00:00",
@@ -145,6 +254,41 @@
 "processing": "model-enriched",
 "abstract": "Electroencephalography (EEG) is central to diagnosing epilepsy and other neurological diseases, yet laborious to read and only moderately reproducible between experts. Foundation models could ease this burden by learning one representation reusable across many clinical tasks. Existing models, however, are limited in pretraining scale, rely on EEG-specific architectures and are often evaluated on data seen in pretraining. We pretrained a generic hierarchical vision transformer (EPI-250K), without EEG-specific tokenizers, by joint-embedding prediction on about 250,000 hours of clinical EEG from 8,352 patients at one epilepsy center, to our knowledge the largest single-site EEG pretraining corpus. Montages were reduced to six regional averages, each encoded separately and located by scalp coordinates. EPI-300K added 50,000 hours of generated paroxysmal EEG. Both models were evaluated frozen against five open foundation models on 21 public tasks unseen in pretraining. Both models exceeded the strongest comparator REVE in mean balanced accuracy (0.531 and 0.533 vs 0.528), and together had the highest AUROC on 5/9 clinical tasks, most clearly for Parkinson disease (0.802 vs 0.772). EPI-250K retained 93% of full-montage accuracy with one electrode (REVE 90%), and both models encoded less patient identity (0.59 and 0.62 vs 0.92). Generated data improved seizure discrimination (AUROC +0.053, P=0.001) as much as oversampling the real events from which they were generated. A generic transformer pretrained at single-site scale is competitive with specialized multi-site EEG models and generalizes across institutions. Raising the share of rare paroxysmal events in pretraining strengthens their encoding. The representation is a plausible basis for epilepsy diagnosis, seizure annotation and prognosis in neurodegenerative disease. We release the weights, evaluation framework and preprocessing tools.",
 "zh_abstract": "脑电图（EEG）是诊断癫痫和其他神经系统疾病的核心手段，但判读费力，且专家间的可重复性仅为中等。基础模型可以通过学习一种可复用于多种临床任务的统一表征来减轻这一负担。然而，现有模型预训练规模有限，依赖 EEG 专用架构，并且通常在预训练中见过的数据上进行评估。我们通过联合嵌入预测（joint-embedding prediction），在一个癫痫中心 8,352 名患者的约 250,000 小时临床 EEG 上预训练了一个通用的分层视觉变换器（EPI-250K），未使用 EEG 专用分词器；据我们所知，这是最大的单中心 EEG 预训练语料库。导联组合被简化为六个区域平均值，各自单独编码并通过头皮坐标定位。EPI-300K 额外加入了 50,000 小时生成的阵发性 EEG。两个模型均以冻结方式在 21 项预训练中未见的公开任务上与五个开放基础模型进行比较评估。两个模型在平均平衡准确率上均超过最强对照 REVE（0.531 和 0.533 对 0.528），且二者合计在 5/9 项临床任务上具有最高 AUROC，其中在帕金森病上最为明显（0.802 对 0.772）。EPI-250K 仅使用一个电极即保留了全导联准确率的 93%（REVE 为 90%），且两个模型编码的患者身份信息更少（0.59 和 0.62 对 0.92）。生成数据改善癫痫发作判别（AUROC +0.053，P=0.001）的程度与对其所生成的真实事件进行过采样相当。在单中心规模预训练的通用变换器与专门的多中心 EEG 模型相当，并可跨机构泛化。提高预训练中罕见阵发性事件的比例可增强对其的编码。该表征可作为癫痫诊断、发作标注以及神经退行性疾病预后判断的合理基础。我们公开模型权重、评估框架和预处理工具。",
+"day": "2026-12-27"
+},
+{
+"title": "Learned or fixed distance metrics for patient retrieval in ICU prediction models: a pre-registered factorial study reconciling discordant findings",
+"link": "https://www.medrxiv.org/content/10.64898/2026.12.21.26368375v1?rss=1",
+"date": "2026-12-22T00:00:00+00:00",
+"source": "medRxiv",
+"source_group": "medRxiv",
+"home": "",
+"evidence_hint": "预印本",
+"thin_src": false,
+"thin": false,
+"badge": "DOI 10.64898/2026.12.21.26368375",
+"pop": null,
+"id": "daae2641aa5d",
+"keep": true,
+"zh_title": "ICU 预测模型患者检索：学习式与固定距离度量析因研究",
+"summary": "预注册析因研究在四个 ICU 数据库上交叉检索流程因素，试图解释 PERISIM 与 PRAM 关于距离度量结论相反的原因。",
+"key_points": [
+"预注册析因设计，交叉使用方式、投票、NCA 实现三因素",
+"覆盖四个 ICU 数据库、六个目标病区",
+"目标为调和两项研究关于检索距离度量的相反结论"
+],
+"section": "临床预测与决策",
+"type": "论文",
+"tags": [
+"临床预测",
+"电子病历"
+],
+"evidence": "预印本",
+"score": 6,
+"reason": "预注册、跨四个ICU数据库的方法学析因研究，但为预印本且聚焦既有分歧调和，属5–6档",
+"processing": "model-enriched",
+"abstract": "Background. Retrieving similar patients from a destination hospital is one way to adapt intensive care unit (ICU) prediction models. Two studies reached opposite conclusions about the distance used for retrieval. PRAM found a fixed cosine distance better than a learned neighbourhood components analysis (NCA) metric; PERISIM found a learned diagonal NCA metric better than cosine. We aimed to identify which differences between the two pipelines explain the discordance. Methods. Pre-registered factorial study (OSF 10.17605/OSF.IO/3SBFG). Four factors had a PERISIM and a PRAM level: use of the neighbours (standalone k-nearest-neighbour prediction or a mixture with a frozen model), vote (smoothed count or inverse distance), NCA implementation (diagonal or full matrix) and setting. Tier 1 crossed the first three factors in PERISIM's setting: four ICU databases, six destination units, hypotension within 6 h. Tier 2 rebuilt PRAM's setting (MIMIC-IV to eICU-CRD; acute kidney injury and 168-h mortality) and crossed the same factors. The estimand was the difference in AUROC between the NCA arm and the cosine arm, with bootstrap 95 % confidence intervals and a pre-specified attribution rule. Results. With PERISIM's pipeline, NCA had a higher AUROC than cosine in all six Tier 1 units (+0.0067 to +0.0190). With PRAM's pipeline in its rebuilt setting, cosine had a higher AUROC than NCA for acute kidney injury (-0.0018, 95 % CI -0.0033 to -0.0003) and mortality (-0.0041, -0.0057 to -0.0024). No single factor reversed the ordering in both tiers. Switching use and implementation together to PRAM's levels removed the NCA advantage in five of six Tier 1 units. Switching both to PERISIM's levels in Tier 2 gave NCA an advantage for acute kidney injury (+0.0343, +0.0303 to +0.0383) and no difference for mortality (-0.0025, -0.0069 to +0.0019). The vote changed the difference by at most 0.0007. Conclusions. The discordance between the two studies is mainly methodological. A learned diagonal metric helps when the nearest neighbours carry the prediction; when they correct a frozen model, metric choice matters little and cosine is a reasonable default. The two findings are complementary.",
+"zh_abstract": "【背景】从目标医院检索相似患者是调整重症监护病房（ICU）预测模型的一种方法。两项研究就检索所用距离得出了相反结论。PRAM发现固定余弦距离优于学习型邻域成分分析（neighbourhood components analysis, NCA）度量；PERISIM发现学习型对角NCA度量优于余弦距离。我们旨在识别两条流程之间的哪些差异解释了这一不一致。【方法】预注册析因研究（OSF 10.17605/OSF.IO/3SBFG）。四个因素各具有PERISIM水平和PRAM水平：邻居的使用方式（独立k近邻预测或与冻结模型混合）、投票方式（平滑计数或逆距离）、NCA实现（对角矩阵或全矩阵）以及研究设置。Tier 1在PERISIM的研究设置中交叉前三个因素：四个ICU数据库、六个目标单元、6小时内低血压。Tier 2重建PRAM的研究设置（MIMIC-IV至eICU-CRD；急性肾损伤和168小时死亡率），并交叉相同因素。估计目标为NCA组与余弦组之间AUROC的差异，采用bootstrap 95%置信区间和预先设定的归因规则。【结果】采用PERISIM流程时，NCA在所有六个Tier 1单元中的AUROC均高于余弦距离（+0.0067至+0.0190）。在重建设置的PRAM流程中，对于急性肾损伤（-0.0018，95% CI -0.0033至-0.0003）和死亡率（-0.0041，-0.0057至-0.0024），余弦距离的AUROC高于NCA。没有任何单一因素能在两个层级中均逆转这一顺序。将使用方式和实现同时切换至PRAM水平，在六个Tier 1单元中的五个消除了NCA优势。在Tier 2中将两者均切换至PERISIM水平，使NCA在急性肾损伤方面具有优势（+0.0343，+0.0303至+0.0383），而在死亡率方面无差异（-0.0025，-0.0069至+0.0019）。投票方式对差异的改变最多为0.0007。【结论】两项研究之间的不一致主要是方法学层面的。当最近邻承担预测时，学习型对角度量有帮助；当最近邻用于校正冻结模型时，度量选择影响不大，余弦距离是合理的默认选择。两项发现是互补的。",
 "day": "2026-12-27"
 },
 {
@@ -253,6 +397,76 @@
 "day": "2026-12-27"
 },
 {
+"title": "A national platform for postoperative morbidity and mortality risk estimation",
+"link": "https://www.medrxiv.org/content/10.64898/2026.12.21.26371151v1?rss=1",
+"date": "2026-12-22T00:00:00+00:00",
+"source": "medRxiv",
+"source_group": "medRxiv",
+"home": "",
+"evidence_hint": "预印本",
+"thin_src": false,
+"thin": false,
+"badge": "DOI 10.64898/2026.12.21.26371151",
+"pop": null,
+"id": "1e464a8a5458",
+"keep": true,
+"zh_title": "国家级术后并发症与死亡风险估计平台ASSURE",
+"summary": "medRxiv预印本基于新西兰2010-2024年全国最小数据集和11项常规术前变量，训练梯度提升模型估计术后并发症与死亡风险。",
+"key_points": [
+"全国住院手术队列，11项常规术前预测变量",
+"采用直方图梯度提升与序数分箱模型",
+"以AUROC、校准指数等多指标评估"
+],
+"section": "临床预测与决策",
+"type": "论文",
+"tags": [
+"临床预测",
+"手术"
+],
+"evidence": "预印本",
+"score": 5,
+"reason": "全国性队列+规范校准评估，仅内部划分，预印本",
+"processing": "model-enriched",
+"abstract": "Background Preoperative risk stratification is an integral component of perioperative care. We introduce Aotearoa's Smart SUrgical Risk Estimator (ASSURE) to provide a machine-learning-based national postoperative risk-estimation platform. Methods Patients undergoing surgery were identified in the New Zealand National Minimum Dataset (January 2010 to December 2024). Eleven routinely available preoperative predictors were used to train histogram-gradient-boosted and ordinal-binning gradient-boosted models. Discrimination and calibration were assessed using area under the receiver operating characteristic curve (AUROC), integrated calibration index (ICI), mean absolute error (MAE), continuous ranked probability scores (CRPS), area under the marginal calibration curve (MCA), and probability integral transform (PIT) histogram alpha scores. Results The training, calibration, and test cohorts comprised 2,239,441, 177,395, and 168,750 patients, respectively. At geographic cross-validation, models demonstrated excellent discrimination (AUROC 0.70-0.95) and calibration (ICI less than 1.40%) across all outcomes. In temporal external validation, strong discrimination was maintained for mortality (AUROC 0.92-0.95), specific complications (AUROC 0.74-0.94), with moderate performance for readmission (AUROC 0.68-0.69). Calibration was excellent across the clinically relevant probability range (ICI less than 0.40%). Discrete outcomes showed good accuracy (MAE of 3.9 days and CRPS of 2.95 days) and calibration (MCA of 0.89 and PIT alpha of 0.06). Fairness analyses demonstrated minimal performance bias across ethnicity, sex, surgical acuity, and age groups. Conclusions ASSURE is a nationally validated machine learning platform that predicts 24 postoperative outcomes from 11 preoperative inputs. The model is freely accessible at app.assure.cloud.edu.au and supports individualised perioperative risk stratification.",
+"zh_abstract": "【背景】术前风险分层是围手术期护理不可或缺的组成部分。我们介绍Aotearoa的智能手术风险估计器（Aotearoa's Smart SUrgical Risk Estimator，ASSURE），以提供一个基于机器学习的全国性术后风险估计平台。【方法】从新西兰国家最小数据集（2010年1月至2024年12月）中识别接受手术的患者。使用11项常规可用的术前预测因子训练直方图梯度提升（histogram-gradient-boosted）和有序分箱梯度提升（ordinal-binning gradient-boosted）模型。采用受试者工作特征曲线下面积（AUROC）、综合校准指数（ICI）、平均绝对误差（MAE）、连续排序概率评分（CRPS）、边际校准曲线下面积（MCA）和概率积分变换（PIT）直方图alpha评分评估区分度和校准度。【结果】训练、校准和测试队列分别包括2,239,441、177,395和168,750名患者。在地理交叉验证中，模型在所有结局上均表现出极佳的区分度（AUROC 0.70-0.95）和校准度（ICI低于1.40%）。在时间外部验证中，死亡率保持强区分度（AUROC 0.92-0.95），特定并发症（AUROC 0.74-0.94），再入院表现为中等性能（AUROC 0.68-0.69）。在临床相关概率范围内校准度极佳（ICI低于0.40%）。离散结局显示出良好的准确度（MAE为3.9天，CRPS为2.95天）和校准度（MCA为0.89，PIT alpha为0.06）。公平性分析显示，不同族裔、性别、手术急迫程度和年龄组之间的性能偏倚极小。【结论】ASSURE是一个经全国验证的机器学习平台，可根据11项术前输入预测24种术后结局。该模型可在app.assure.cloud.edu.au免费访问，并支持个体化围手术期风险分层。",
+"day": "2026-12-27"
+},
+{
+"title": "Radiomics in meningioma: a narrative review with a focus on radiation oncology.",
+"link": "https://pubmed.ncbi.nlm.nih.gov/43235888/",
+"date": "2026-12-24T00:00:00+00:00",
+"badge": "DOI 10.1093/jrr/rrag108",
+"source": "PubMed · Journal of radiation research",
+"source_group": "PubMed",
+"home": "",
+"evidence_hint": "同行评审",
+"thin_src": false,
+"thin": false,
+"pop": null,
+"id": "32542ff55098",
+"keep": true,
+"zh_title": "脑膜瘤影像组学叙述性综述（放疗视角）",
+"summary": "放疗领域综述，概述脑膜瘤影像组学在分级、疗效与预后预测中的应用及机器学习进展。",
+"key_points": [
+"聚焦放疗决策中的脑膜瘤特征评估",
+"影像组学结合统计与机器学习方法",
+"属叙述性综述，无原始数据"
+],
+"section": "影像与病理",
+"type": "观点",
+"tags": [
+"医学影像",
+"肿瘤"
+],
+"evidence": "同行评审",
+"score": 3,
+"reason": "叙述性综述，无新数据，属常规综述档",
+"processing": "model-enriched",
+"abstract": "[Journal of radiation research] Surgical resection is the main procedure employed in the treatment for meningiomas; however, radiotherapy plays an important role in the management of patients with unresectable tumors or residual disease after surgery. Assessment of tumor characteristics, including histological grade, is essential for treatment planning. Further, the ability to predict treatment response, adverse events and prognosis may facilitate optimal treatment selection and personalized patient management. Radiomics is an approach that extracts a large number of quantitative features from medical images, including computed tomography and magnetic resonance imaging, and analyzes their associations with clinically relevant outcomes using statistical methods and machine learning. In recent years, radiomics research has expanded rapidly alongside advances in machine learning and deep learning, as well as an increasing understanding of the molecular characteristics of tumors. In meningiomas, radiomics has been investigated for differential diagnosis and for predicting tumor grade, molecular features, treatment response, adverse events, recurrence and prognosis. However, substantial challenges remain before clinical implementation, including considerable heterogeneity in study methodologies and outcome definitions, the predominance of retrospective single-institution studies and limited independent external validation. This review summarizes the current landscape of radiomics research in meningiomas from a radiation oncology perspective, highlights key methodological and clinical challenges and discusses future directions, including the importance of standardization and external validation, along with the potential role of radiomics in advancing personalized radiotherapy.",
+"zh_abstract": "[Journal of Radiation Research] 手术切除是脑膜瘤治疗中采用的主要术式；然而，放射治疗在不可切除肿瘤或术后残留病变患者的管理中发挥重要作用。评估包括组织学分级在内的肿瘤特征对于治疗计划至关重要。此外，预测治疗反应、不良事件和预后的能力可能有助于优化治疗选择并实现个体化患者管理。影像组学（radiomics）是一种从医学图像（包括计算机断层扫描和磁共振成像）中提取大量定量特征，并使用统计方法和机器学习分析其与临床相关结局之间关联的方法。近年来，随着机器学习和深度学习的发展，以及对肿瘤分子特征理解的不断深入，影像组学研究迅速扩展。在脑膜瘤中，影像组学已被研究用于鉴别诊断，以及预测肿瘤分级、分子特征、治疗反应、不良事件、复发和预后。然而，在临床实施之前仍存在重大挑战，包括研究方法学和结局定义存在相当大的异质性、以回顾性单机构研究为主，以及独立的外部验证有限。本综述从放射肿瘤学角度总结脑膜瘤影像组学研究的现状，强调关键的方法学和临床挑战，并讨论未来方向，包括标准化和外部验证的重要性，以及影像组学在推进个体化放射治疗中的潜在作用。",
+"day": "2026-12-27"
+},
+{
 "title": "AI-augmented diagnostic reasoning in pediatric residency: an evidence-informed framework for integration and a research agenda.",
 "link": "https://pubmed.ncbi.nlm.nih.gov/43236066/",
 "date": "2026-12-09T00:00:00+00:00",
@@ -285,6 +499,40 @@
 "processing": "model-enriched",
 "abstract": "[Frontiers in medicine] Pediatric diagnostic reasoning is error-prone. Children present with non-specific, age-dependent symptoms, often cannot report them reliably, and rare, serious diseases must be distinguished from a large background of benign illnesses, often while residents' illness scripts are still forming. Artificial intelligence (AI), including machine learning, large language models (LLMs), and clinical decision support systems, has been proposed to enhance this reasoning without displacing it. This narrative review synthesizes evidence on how AI tools that residents use, or could use, for diagnosis affect diagnostic accuracy, cognitive bias, and clinical reasoning. We searched PubMed, Scopus, arXiv, and medRxiv and prioritized primary studies, particularly randomized trials measuring clinician performance with and without AI. Studies were classified by outcome type (model-alone accuracy vs. clinician-with-AI performance) and by design. Kawasaki disease is examined as a model case, with diagnostic models distinguished from post-diagnosis risk stratification models. No published randomized trial has tested AI-assisted diagnosis in pediatric residents. In randomized trials of practicing physicians and mixed resident-attending samples, access did not improve diagnostic reasoning in one trial, modestly improved management reasoning in another, and improved differential diagnosis accuracy when the tool was purpose-built. Erroneous LLM output reduced diagnostic accuracy in AI literacy-trained physicians (73.3% vs. 84.9%; adjusted difference -14.0 percentage points). Evidence for pediatric trainees is limited to surveys, model-vs.-resident comparisons, and one educational trial involving pediatric interns. For Kawasaki disease, several models distinguish it from other febrile illnesses with high internal accuracy, but none has been tested for its effect on clinicians' recognition. AI should be integrated as a cognitive aid that follows an independent resident assessment and is bounded by verification, supervision, and monitoring for automation bias and deskilling. We propose an eight-step framework, with evidence supporting the rationale for each step graded separately from evidence of its effectiveness, which is not yet available for any step, measurable outcomes for evaluating it, and a research agenda targeting the absence of resident-specific trials.",
 "zh_abstract": "[Frontiers in medicine] 儿科诊断推理容易出错。儿童表现为非特异性、年龄依赖的症状，往往不能可靠地报告这些症状，并且必须从大量良性疾病背景中区分出罕见、严重的疾病，而此时住院医师的疾病脚本往往仍在形成中。人工智能（AI），包括机器学习、大语言模型（LLMs）和临床决策支持系统，已被提出用于增强而非取代这种推理。本叙述性综述综合了关于住院医师使用或可能使用的AI诊断工具如何影响诊断准确性、认知偏倚和临床推理的证据。我们检索了PubMed、Scopus、arXiv和medRxiv，并优先纳入原始研究，尤其是测量临床医生在有和无AI时表现的随机试验。研究按结局类型（单独模型准确性 vs. 临床医生借助AI的表现）和研究设计进行分类。川崎病被作为一个模型案例进行考察，其中诊断模型与诊断后风险分层模型被加以区分。尚无已发表的随机试验在儿科住院医师中测试AI辅助诊断。在针对执业医师和住院医师-主治医师混合样本的随机试验中，在一项试验中，使用AI工具并未改善诊断推理；在另一项试验中，适度改善了管理推理；而当工具为专门构建时，改善了鉴别诊断准确性。错误的LLM输出降低了接受过AI素养培训的医师的诊断准确性（73.3% vs. 84.9%；校正差异 -14.0 个百分点）。针对儿科受训者的证据仅限于调查、模型与住院医师的比较，以及一项涉及儿科实习医师的教育试验。对于川崎病，若干模型能以较高的内部准确性将其与其他发热性疾病区分开来，但尚无模型针对其对临床医生识别能力的影响进行过测试。AI应作为认知辅助工具整合，其使用应遵循住院医师独立评估之后，并受核实、监督以及对自动化偏倚和技能退化的监测所约束。我们提出了一个八步框架，其中支持每一步理由的证据与有效性证据分别分级（目前尚无任何步骤的有效性证据），并提出了用于评估每一步的可测量结局，以及一项针对缺乏住院医师特异性试验这一空白的研究议程。",
+"day": "2026-12-27"
+},
+{
+"title": "DASH Diet for Preeclampsia Prevention in High-Risk Pregnant Women Identified by Machine Learning",
+"link": "https://clinicaltrials.gov/study/NCT08008104",
+"date": "2026-12-22T00:00:00+00:00",
+"badge": "NCT08008104",
+"source": "ClinicalTrials.gov",
+"source_group": "ClinicalTrials.gov",
+"home": "",
+"evidence_hint": "",
+"thin_src": false,
+"thin": false,
+"pop": null,
+"id": "58f53ab9fe7f",
+"keep": true,
+"zh_title": "机器学习识别高危孕妇的DASH饮食预防子痫前期随机试验",
+"summary": "注册一项单中心前瞻性随机试验，在ML模型识别的高危孕妇中评价DASH饮食预防子痫前期。",
+"key_points": [
+"单中心前瞻性随机对照设计，计划入组440例",
+"用机器学习预测模型筛选子痫前期高风险孕妇",
+"干预为DASH饮食，目前尚未开始招募，也无结果"
+],
+"section": "临床预测与决策",
+"type": "论文",
+"tags": [
+"临床预测"
+],
+"evidence": "新闻",
+"score": 4,
+"reason": "前瞻性RCT设计加分，但尚无结果、单中心，ML仅用于风险识别，属增量档。",
+"processing": "model-enriched",
+"abstract": "[Newly registered clinical trial, no results yet; sponsor: The Affiliated Nanjing Drum Tower Hospital of Nanjing University Medical School; conditions: Preeclampsia (PE); type: INTERVENTIONAL; phase: NA; enrollment: 440; status: NOT_YET_RECRUITING] Preeclampsia is a major pregnancy complication associated with adverse maternal and perinatal outcomes. Early identification of pregnant women at high risk of preeclampsia may provide an opportunity for targeted preventive interventions. This is a single-center, prospective, randomized controlled clinical trial designed to evaluate the effects of a Dietary Approaches to Stop Hypertension (DASH) dietary intervention on the incidence of preeclampsia and other pregnancy outcomes in high-risk pregnant women identified using a machine learning-based prediction model. A total of 440 eligible pregnant women will be enrolled and randomly assigned in a 1:1 ratio to either the DASH diet group or the observation group. Participants in both groups will receive routine antenatal care. In addition, participants in the DASH diet group will receive structured dietary guidance based on the DASH dietary pattern, while participants in the observation group will receive routine care without the structured DASH intervention. All participants will be followed from randomization until delivery. The primary outcome is the incidence of preeclampsia. Secondary outcomes include other maternal and perinatal outcomes, as specified in the study protocol. This study aims to evaluate whether a structured DASH dietary intervention can reduce the incidence of preeclampsia among pregnant women identified as being at high risk by a machine learning-based prediction model.",
+"zh_abstract": "[新注册临床试验，尚无结果；申办者：南京大学医学院附属鼓楼医院；疾病：子痫前期（PE）；类型：干预性；分期：不适用；入组：440；状态：尚未招募] 子痫前期是一种与不良母体和围产结局相关的重大妊娠并发症。早期识别子痫前期高风险孕妇可能为针对性预防干预提供机会。这是一项单中心、前瞻性、随机对照临床试验，旨在评估终止高血压膳食疗法（Dietary Approaches to Stop Hypertension, DASH）饮食干预对通过机器学习预测模型识别的高风险孕妇中子痫前期发生率及其他妊娠结局的影响。共将纳入440名符合条件的孕妇，并按1:1比例随机分配至DASH饮食组或观察组。两组参与者均接受常规产前保健。此外，DASH饮食组参与者将接受基于DASH饮食模式的结构化饮食指导，而观察组参与者接受常规护理，不进行结构化DASH干预。所有参与者将从随机分组随访至分娩。主要结局为子痫前期发生率。次要结局包括研究方案中规定的其他母体和围产结局。本研究旨在评估结构化DASH饮食干预能否降低由机器学习预测模型识别为高风险的孕妇中子痫前期的发生率。",
 "day": "2026-12-27"
 },
 {
@@ -349,6 +597,41 @@
 "score": 4,
 "reason": "监管指南修订对器械合规有参考价值，但仅标题无要点",
 "processing": "model-enriched",
+"day": "2026-12-27"
+},
+{
+"title": "Generative AI-Guided Milestone Self-Assessment and Workload Among Anesthesiology Residents",
+"link": "https://clinicaltrials.gov/study/NCT08009040",
+"date": "2026-12-22T00:00:00+00:00",
+"badge": "NCT08009040",
+"source": "ClinicalTrials.gov",
+"source_group": "ClinicalTrials.gov",
+"home": "",
+"evidence_hint": "",
+"thin_src": false,
+"thin": false,
+"pop": null,
+"id": "35b7088498a2",
+"keep": true,
+"zh_title": "生成式AI辅助麻醉住院医师里程碑自评试点研究",
+"summary": "新注册小样本试点试验（n=20，尚未招募），比较生成式AI聊天机器人辅助与自行填写里程碑自评表的工作负荷、耗时与可接受性。",
+"key_points": [
+"交叉随机设计，每位住院医师两种方式",
+"主要比较心理负荷、耗时与可接受性",
+"AI输出仅作建议，尚无可报告结果"
+],
+"section": "落地与监管",
+"type": "论文",
+"tags": [
+"生成模型",
+"临床落地"
+],
+"evidence": "新闻",
+"score": 3,
+"reason": "小样本试点试验注册，尚无结果，属边缘增量",
+"processing": "model-enriched",
+"abstract": "[Newly registered clinical trial, no results yet; sponsor: Chang Gung Memorial Hospital; conditions: Medical Education, Competency-Based Education, Mental Workload; type: INTERVENTIONAL; phase: NA; enrollment: 20; status: NOT_YET_RECRUITING] Anesthesiology residents regularly complete a long self-assessment form called the Milestone form, which asks them to rate 25 competencies and write improvement plans. This can take a lot of time and mental effort. This small pilot study compares two ways of completing the same form: with the help of a generative AI chatbot that asks questions about training experiences and drafts suggested scores and plans, or by filling in the form without AI. Each resident tries both ways, in random order, at least 14 days apart. We will compare how demanding each method feels, how long it takes, and how acceptable residents find the AI tool. The AI output is only a draft, the resident makes all final decisions, and the results are not part of any formal training evaluation.",
+"zh_abstract": "[新注册的临床试验，尚无结果；申办方：长庚纪念医院；疾病/状况：医学教育、基于能力的教育、心理工作负荷；类型：干预性；分期：不适用；入组人数：20；状态：尚未招募] 麻醉科住院医师定期完成一份名为里程碑表（Milestone form）的长篇自我评估表，该表要求他们对25项能力进行评分并撰写改进计划。这可能耗费大量时间和脑力。这项小型试点研究比较了完成同一份表的两种方式：在生成式人工智能聊天机器人的帮助下，该聊天机器人会询问培训经历并起草建议的评分和计划；或者不使用人工智能填写表格。每位住院医师以随机顺序尝试两种方式，两次至少间隔14天。我们将比较每种方法让人感觉有多大负担、需要多长时间，以及住院医师对人工智能工具的接受程度。人工智能输出仅为草稿，所有最终决定均由住院医师做出，且结果不属于任何正式培训评估的一部分。",
 "day": "2026-12-27"
 },
 {
