@@ -69,7 +69,8 @@
 "processing": "model-enriched",
 "day": "2026-12-26",
 "abstract_days": [
-"2026-12-26"
+"2026-12-26",
+"2026-12-27"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID",
 "also": [
@@ -113,7 +114,8 @@
 "processing": "model-enriched",
 "day": "2026-12-26",
 "abstract_days": [
-"2026-12-26"
+"2026-12-26",
+"2026-12-27"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -151,7 +153,8 @@
 "processing": "model-enriched",
 "day": "2026-12-26",
 "abstract_days": [
-"2026-12-26"
+"2026-12-26",
+"2026-12-27"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -664,7 +667,17 @@
 "score": 3,
 "reason": "媒体评论仅见标题，无实证内容，属增量档",
 "processing": "model-enriched",
-"day": "2026-12-26"
+"day": "2026-12-26",
+"also": [
+{
+"source": "搜狐网",
+"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVzBYR1c2MUxIS2lya2llTS1kN1FkYkVmcExacUt4RWNfRUQ3VFptNVVraUtBUWxOanN1b0Y4MTllblhMR1BqYnVScTRFSnV6SEItaXhBM2VwT29fME1mLXdUZXpuZTlfODJWd3hOQjNBbjhJbkEtTkZWRHMxZWlNbmhBakUyd0hza0RqbQ?oc=5"
+},
+{
+"source": "凤凰网",
+"link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB6cExXNWZQZVpBRXA2Y1dwUDBlNVY5MGRvS01odHRZaVkxTGpINkpqdnA2bFlUSU4yRDBiY1hUOXlLVDF5U0FUOTQ5cmU?oc=5"
+}
+]
 },
 {
 "title": "2026医疗AI大模型场景落地研究报告：全产业链、智能体应用趋势",
