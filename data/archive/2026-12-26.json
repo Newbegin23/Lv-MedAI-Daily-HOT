@@ -70,7 +70,8 @@
 "day": "2026-12-26",
 "abstract_days": [
 "2026-12-26",
-"2026-12-27"
+"2026-12-27",
+"2026-12-28"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID",
 "also": [
@@ -115,7 +116,8 @@
 "day": "2026-12-26",
 "abstract_days": [
 "2026-12-26",
-"2026-12-27"
+"2026-12-27",
+"2026-12-28"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -154,7 +156,8 @@
 "day": "2026-12-26",
 "abstract_days": [
 "2026-12-26",
-"2026-12-27"
+"2026-12-27",
+"2026-12-28"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },

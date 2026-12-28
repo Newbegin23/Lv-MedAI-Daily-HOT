@@ -70,7 +70,8 @@
 "processing": "model-enriched",
 "day": "2026-12-27",
 "abstract_days": [
-"2026-12-27"
+"2026-12-27",
+"2026-12-28"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -145,7 +146,8 @@
 "processing": "model-enriched",
 "day": "2026-12-27",
 "abstract_days": [
-"2026-12-27"
+"2026-12-27",
+"2026-12-28"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -689,6 +691,12 @@
 "score": 3,
 "reason": "仅标题的企业合作公告，缺乏细节，属一般行业动态",
 "processing": "model-enriched",
-"day": "2026-12-27"
+"day": "2026-12-27",
+"also": [
+{
+"source": "东方财富",
+"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9CRzNkLTdEMlczX1NMTUhkNjRtWnhaN2dlc0Y1WU9Nc2dGQUpoeDBqQ2NoUHh4NXBGZjNpTzlrd1p4VEt2QlRadjhHT2xLcDRaQ0ZNU0xYN1Z0TjFhVzFVZw?oc=5"
+}
+]
 }
 ]
