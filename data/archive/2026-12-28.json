@@ -38,6 +38,42 @@
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
 {
+"title": "Boundary-aware feature analysis of clinical time series via k-nearest neighbour ego-networks.",
+"link": "https://pubmed.ncbi.nlm.nih.gov/43242803/",
+"date": "2026-12-22T00:00:00+00:00",
+"badge": "DOI 10.1016/j.artmed.2026.103603",
+"source": "PubMed · Artificial intelligence in medicine",
+"source_group": "PubMed",
+"home": "",
+"evidence_hint": "同行评审",
+"thin_src": false,
+"thin": false,
+"pop": null,
+"id": "23fd4ff1425d",
+"keep": true,
+"zh_title": "基于k近邻自我网络的临床时间序列边界特征分析",
+"summary": "Artificial Intelligence in Medicine论文提出k近邻自我网络特征分析，用于定位结局分歧的边界病例相关变量。",
+"key_points": [
+"针对画像相似但结局分歧的边界临床病例",
+"纵向检验数据稀疏、采样不规则且异质",
+"指出现有SHAP等归因方法难以隔离分歧变量"
+],
+"section": "临床预测与决策",
+"type": "论文",
+"tags": [
+"临床预测",
+"可解释性",
+"电子病历"
+],
+"evidence": "同行评审",
+"score": 5,
+"reason": "同行评审方法学研究针对可解释性痛点，但未见外部验证或前瞻设计，属值得一看档",
+"processing": "model-enriched",
+"abstract": "[Artificial intelligence in medicine] Borderline clinical cases, characterised by highly similar patient profiles but divergent outcomes, present a persistent challenge in medical decision-making. Longitudinal laboratory measurements in electronic health records provide critical data for tracing temporal disease trajectories, but their sparsity, irregular sampling, and heterogeneity pose substantial modelling challenges. Tree ensemble methods have shown competitive predictive performance on these data, frequently outperforming deep learning models, while feature attribution and post-hoc explainability methods (e.g., SHAP, permutation importance) have been used to evaluate feature contributions either globally across the population or locally for individual instances. However, these methods fail to isolate the specific variables associated with divergence in borderline clinical cases. To address this gap, this study proposes a boundary-aware feature analysis framework integrating patient similarity modelling with neighbourhood structure learning. Rather than predicting clinical outcomes, the framework learns from an auxiliary task that compares each patient with same-outcome and opposite-outcome neighbours to identify the features and difference thresholds associated with outcome divergence among clinically similar patients. Specifically, the method embeds longitudinal patient trajectories into a similarity space, leverages k-nearest neighbour (kNN) ego-networks to isolate local neighbourhoods exhibiting outcome divergence, and trains a constrained tree ensemble on aggregated neighbourhood feature differences, yielding both feature importance rankings and interpretable decision rules. By formulating boundary-aware feature analysis as a learning problem, the framework captures patterns that generalise across boundary patients, thus bridging global feature importance with local neighbourhood structure. The approach is evaluated on three landmark ICU datasets: PhysioNet 2012, MIMIC-III, and eICU. Across all cohorts, the method captures systematic feature differences between same-outcome and opposite-outcome neighbours, and the resulting importance rankings remain stable across data splits, distance metrics, and neighbourhood sizes. A dedicated evaluation framework based on data pruning, mutual information analysis, and local model fit further demonstrates that the identified boundary features provide superior local discriminative power compared with traditional feature attribution methods, neighbo",
+"zh_abstract": "[医学中的人工智能] 以患者特征高度相似但结局不同为特征的临界临床病例，在医疗决策中持续构成挑战。电子健康记录中的纵向实验室测量为追踪时间性疾病轨迹提供了关键数据，但其稀疏性、不规则采样和异质性带来了重大的建模挑战。树集成方法在这些数据上已显示出有竞争力的预测性能，常常优于深度学习模型；而特征归因和事后可解释性方法（如 SHAP、置换重要性）已被用于在总体层面全局或针对个体实例局部评估特征贡献。然而，这些方法未能分离出与临界临床病例中结局分化相关的特定变量。为填补这一空白，本研究提出了一种边界感知的特征分析框架，将患者相似性建模与邻域结构学习相结合。该框架并非预测临床结局，而是从一个辅助任务中学习：将每名患者与结局相同和结局相反的邻居进行比较，以识别临床相似患者中与结局分化相关的特征和差异阈值。具体而言，该方法将纵向患者轨迹嵌入相似性空间，利用 k 近邻（kNN）自我网络（ego-networks）分离出表现出结局分化的局部邻域，并在聚合的邻域特征差异上训练约束树集成，从而产生特征重要性排序和可解释的决策规则。通过将边界感知特征分析构建为一个学习问题，该框架捕捉了可在边界患者间泛化的模式，从而将全局特征重要性与局部邻域结构衔接起来。该方法在三个里程碑式的 ICU 数据集上进行评估：PhysioNet 2012、MIMIC-III 和 eICU。在所有队列中，该方法捕捉到了结局相同与结局相反邻居之间的系统性特征差异，且所得重要性排序在数据划分、距离度量和邻域大小之间保持稳定。一个基于数据剪枝、互信息分析和局部模型拟合的专门评估框架进一步表明，与传统的特征归因方法相比，所识别出的边界特征具有更优的局部判别能力，neighbo",
+"day": "2026-12-28"
+},
+{
 "title": "Experimental design and scoring shape model rankings across biological AI benchmarks",
 "link": "https://arxiv.org/abs/2612.40659",
 "date": "2026-12-24T09:28:17+00:00",
@@ -70,6 +106,75 @@
 "abstract": "Leaderboards guide the choice of AI models in biology, yet the reliability of their rankings has not been examined across the field. We treat biological benchmarks as experimental designs, whose tasks are few, related and different in kind, and analyze 16 configurations of six benchmarks spanning protein fitness and structure, single-cell analysis, genomics, pathology and drug discovery, with about 530 entrants and 840 tasks. No single best model could be identified in 12 of the 16 configurations, and rankings were less reliable for new kinds of task than for new experiments of the kinds already included. To compare sources of uncertainty in one unit, we rebuilt each leaderboard under alternative samples of experiments and scoring choices. Experimental design and scoring protocol reordered the leading models by similar amounts, and together changed a median of 16% of leading pairs. These changes fell mainly on differences that the benchmark had not resolved: resolved pairs were reversed in 4% of rebuilds on average, against 32% for unresolved pairs, and the new leader came from the original confidence set in a median of 99% of rebuilds. The same analysis shows which experiments are worth adding: in ProteinGym, assigning 50 new proteins to the least represented function types is projected to narrow the resolution by 27%, against 10% if present proportions are kept. Leaderboards should report sets of candidate best models and resolved differences, not only a single ranked list.",
 "zh_abstract": "排行榜指导生物学中人工智能模型的选择，但其排名的可靠性尚未在该领域得到检验。我们将生物学基准视为实验设计，其任务数量少、彼此相关且类型不同，并分析了涵盖蛋白质适应度和结构、单细胞分析、基因组学、病理学和药物发现的六个基准的16种配置，约530个参赛条目和840项任务。在16种配置中的12种，无法确定单一最佳模型；对于新型任务，排名的可靠性低于对已纳入类型的新实验。为在同一尺度上比较不确定性来源，我们在实验的替代抽样和评分选择下重建了每个排行榜。实验设计和评分方案对领先模型排序的改变幅度相似，二者合计使领先模型对的中位数16%发生变化。这些变化主要落在基准尚未解决的差异上：已解决模型对在平均4%的重建中发生逆转，而未解决模型对为32%；新领先者在中位数99%的重建中来自原始置信集。同一分析显示了哪些实验值得添加：在 ProteinGym 中，将50个新蛋白质分配到代表性最低的功能类型，预计可将分辨率缩小27%，而若保持当前比例则为10%。排行榜应报告候选最佳模型集合和已解决的差异，而不仅仅是一个排序列表。",
 "day": "2026-12-28"
+},
+{
+"title": "Close Enough to Be Dangerous: Structural Shortcuts Behind Large Language Models' Knowledge of ICD Codes",
+"link": "https://arxiv.org/abs/2612.40022",
+"date": "2026-12-23T21:55:01+00:00",
+"source": "arXiv",
+"source_group": "arXiv",
+"home": "",
+"evidence_hint": "预印本",
+"thin_src": false,
+"thin": false,
+"badge": "arXiv 2612.40022",
+"pop": null,
+"id": "7ff74199947b",
+"keep": true,
+"zh_title": "大模型 ICD 编码知识的结构性捷径",
+"summary": "预印本发现语言模型对 ICD 编码的“熟悉”源于类别层面的结构性捷径，而非细分编码知识。",
+"key_points": [
+"用虚构细分区编码与真编码配对测试",
+"模型对虚构细分编码接受度接近真编码",
+"激活修补示模型依赖类别层面表征"
+],
+"section": "大模型与智能体",
+"type": "论文",
+"tags": [
+"临床NLP",
+"可解释性"
+],
+"evidence": "预印本",
+"score": 6,
+"reason": "新机制性发现且有对照实验，但为预印本、无临床验证，属值得一看档",
+"processing": "model-enriched",
+"abstract": "Language models (LMs) are widely explored to assign and interpret the medical codes that underlie clinical documentation, billing, and research, but remain limited by inaccurate or imprecise coding. We investigate these failures and show that LMs' apparent familiarity with coding reflects structural shortcuts drawn from broad disease categories rather than knowledge of the lower-level subdivisions where clinical details reside. Specifically, we pair real codes with look-alike variants that substitute fictitious characters across hierarchical subdivision, category, and chapter levels, finding that models accept codes with fictitious subdivisions almost as often as real codes. Through activation patching, we provide mechanistic evidence that models rely primarily on category-level representations rather than subdivisions. In addition, we demonstrate how open-ended generation and chain-of-thought reasoning can exacerbate shortcuts, while common safeguards, from uncertainty monitoring to activation steering, may fail to reliably detect or mitigate them. Lastly, we demonstrate how such shortcuts may drive biases toward certain country-specific code sets over others. As LMs witness rapid adoption in healthcare, our work highlights the risk of subtle, shortcut-driven errors that may propagate across patient records, claims, and care, underscoring the need for more rigorous evaluation and localized safeguards in clinical deployment.",
+"zh_abstract": "语言模型（LM）被广泛探索用于分配和解释构成临床文档、计费和研究基础的医学编码，但仍受限于不准确或不精确的编码。我们研究了这些失败，并表明语言模型对编码的表面熟悉反映的是从广泛疾病类别中提取的结构性捷径，而非对临床细节所在的下级细分的知识。具体而言，我们将真实编码与相似变体配对，这些变体在层级细分、类别和章节层面替换了虚构字符，发现模型接受具有虚构细分的编码的频率几乎与接受真实编码一样高。通过激活修补，我们提供了机制性证据，表明模型主要依赖类别层面的表征而非细分。此外，我们展示了开放式生成和思维链推理如何加剧捷径，而常见保障措施——从不确定性监测到激活引导——可能无法可靠地检测或缓解这些捷径。最后，我们展示了此类捷径如何可能驱动对某些国家特定编码集优于其他编码集的偏倚。随着语言模型在医疗保健中的快速采用，我们的工作凸显了微妙、捷径驱动的错误可能在患者记录、索赔和诊疗中传播的风险，强调在临床部署中需要更严格的评估和本地化保障措施。",
+"day": "2026-12-28"
+},
+{
+"title": "Dual-domain regularized deep unrolled MR fingerprinting reconstruction using structural and spatial constraints",
+"link": "https://www.sciencedirect.com/science/article/pii/S1361841526004743?dgcid=rss_sd_all",
+"date": "2026-12-28T12:03:16.130543+00:00",
+"source": "Medical Image Analysis",
+"source_group": "Medical Image Analysis",
+"home": "",
+"evidence_hint": "同行评审",
+"thin_src": false,
+"thin": false,
+"badge": "",
+"pop": null,
+"id": "2cb009e07d8a",
+"_abs_err": "page: HTTP Error 403: Forbidden",
+"keep": true,
+"zh_title": "结构-空间约束的双域正则化深度展开MR指纹重建",
+"summary": "Medical Image Analysis刊载，仅见题录作者信息，提出融合结构与空间约束的双域正则化深度展开MR指纹成像重建方法；未阅读全文。",
+"key_points": [],
+"section": "影像与病理",
+"type": "论文",
+"tags": [
+"医学影像",
+"生成模型"
+],
+"evidence": "同行评审",
+"score": 3,
+"reason": "仅题录信息、无摘要，方法类影像重建研究，本轮信息量不足以超出增量档",
+"processing": "model-enriched",
+"day": "2026-12-28",
+"abstract_days": [
+"2026-12-28"
+],
+"abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
 {
 "title": "Wavelet-enhanced deep learning for early differential diagnosis of ALS and myopathy from surface EMG: A subject-wise validated framework.",
@@ -108,6 +213,43 @@
 "day": "2026-12-28"
 },
 {
+"title": "The emerging role of artificial intelligence in cardiac transplantation.",
+"link": "https://pubmed.ncbi.nlm.nih.gov/43242701/",
+"date": "2026-12-01T00:00:00+00:00",
+"badge": "DOI 10.1097/MOT.0000000000001326",
+"source": "PubMed · Current opinion in organ transplantation",
+"source_group": "PubMed",
+"home": "",
+"evidence_hint": "同行评审",
+"thin_src": false,
+"thin": false,
+"pop": null,
+"id": "d3b2be516e7e",
+"keep": true,
+"zh_title": "人工智能在心脏移植中的新兴作用",
+"summary": "综述梳理 AI 在供体评估、受者风险评估与移植后管理中的应用，含深度学习与 LLM 提取心理社会风险因素。",
+"key_points": [
+"供体心脏功能与冠脉病变自动评估",
+"受者死亡、移植物失败等结局预测",
+"大语言模型从病历提取风险因素",
+"为叙述性综述，未报告原始数据"
+],
+"section": "临床预测与决策",
+"type": "观点",
+"tags": [
+"临床预测",
+"多模态",
+"医学大模型"
+],
+"evidence": "同行评审",
+"score": 5,
+"reason": "同行评审叙述性综述，属综述最高 6 分档，无系统评价或外部验证，取 5",
+"processing": "model-enriched",
+"abstract": "[Current opinion in organ transplantation] Artificial intelligence (AI) is increasingly being integrated into cardiovascular medicine and has the potential to transform heart transplantation by enabling more comprehensive analysis of complex, multimodal clinical data. This review summarizes emerging applications of AI across donor evaluation, recipient risk assessment, and posttransplant management. Machine learning and deep learning approaches have demonstrated potential for automated assessment of donor cardiac function, coronary artery disease, donor-recipient size matching, and immunologic compatibility. In transplant recipients, AI models have been applied to predict mortality, graft failure, primary graft dysfunction, and outcomes associated with frailty and sarcopenia. Large language models may facilitate extraction of psychosocial risk factors from clinical documentation, while AI-enabled ECG, echocardiographic, and histopathologic analysis may improve detection and assessment of cardiac allograft rejection. AI has the potential to improve risk stratification, diagnostic accuracy, efficiency, and individualized decision-making throughout the transplantation process. However, limitations including retrospective study designs, limited external validation, data heterogeneity, algorithmic bias, interpretability, and workflow integration remain important barriers. Prospective multicenter studies are needed to establish clinical utility and determine how AI can best complement multidisciplinary transplant expertise.",
+"zh_abstract": "【器官移植当前观点】人工智能（AI）正日益融入心血管医学，并有望通过实现对复杂多模态临床数据更全面的分析，转变心脏移植。本综述总结了 AI 在供者评估、受者风险评估和移植后管理中的新兴应用。机器学习和深度学习方法已显示出在自动评估供者心功能、冠状动脉疾病、供者-受者大小匹配和免疫相容性方面的潜力。在移植受者中，AI 模型已被用于预测死亡率、移植物衰竭、原发性移植物功能障碍以及与衰弱和肌少症相关的结果。大语言模型可能有助于从临床文档中提取社会心理风险因素，而 AI 支持的心电图、超声心动图和病理组织学分析可能改善对心脏移植物排斥反应的检测和评估。AI 有潜力改善整个移植过程中的风险分层、诊断准确性、效率和个体化决策。然而，包括回顾性研究设计、外部验证有限、数据异质性、算法偏倚、可解释性和工作流程整合在内的局限性仍是重要障碍。需要前瞻性多中心研究来确立临床效用，并确定 AI 如何最好地补充多学科移植专业知识。",
+"day": "2026-12-28"
+},
+{
 "title": "Korean AI firm Lunit selected for Egypt’s national breast cancer screening program",
 "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAxdlpRVXJaREVoRFREbW9YQ3dlV1NBRURlNFRWbXN3SlMzWDBJenA4ZWpfUWNwVEFBSzZpQ1BNQ0hsMGMyZDJxQW1JTEU2bDdxTlZMN2ppbWsyaTJsZ0o4VHAtdzVGeGhtQW00MUlhVjg4bWFneDFraXBzTFEtZw?oc=5",
 "date": "2026-12-28T00:10:41+00:00",
@@ -135,6 +277,41 @@
 "score": 5,
 "reason": "国家级筛查项目落地属实质进展，但仅标题无细节，按标题档取中位",
 "processing": "model-enriched",
+"day": "2026-12-28"
+},
+{
+"title": "From Specialty Cases to Physician-Style Prompts: DR. INFO Synapse on RheumBench and HealthBench",
+"link": "https://www.medrxiv.org/content/10.64898/2026.12.23.26371389v1?rss=1",
+"date": "2026-12-25T00:00:00+00:00",
+"source": "medRxiv",
+"source_group": "medRxiv",
+"home": "",
+"evidence_hint": "预印本",
+"thin_src": false,
+"thin": false,
+"badge": "DOI 10.64898/2026.12.23.26371389",
+"pop": null,
+"id": "c51eb8478845",
+"keep": true,
+"zh_title": "DR. INFO Synapse 在 RheumBench 与 HealthBench 评测",
+"summary": "预印本报告 DR. INFO Synapse 在风湿病基准 RheumBench 十系统中总分 51.5 排第二，并质疑基准提示模板不代表真实提问。",
+"key_points": [
+"RheumBench 含 70 例诊断与 30 道管理题",
+"管理题简洁提示得分 72.6% 为十系统最高",
+"医生真实提问中位长度仅 9 词"
+],
+"section": "大模型与智能体",
+"type": "论文",
+"tags": [
+"基准",
+"医学大模型"
+],
+"evidence": "预印本",
+"score": 5,
+"reason": "对基准效度提出有信息量的批评，但为预印本且属厂商自评，证据有限",
+"processing": "model-enriched",
+"abstract": "On RheumBench, a rheumatology benchmark of 70 diagnostic cases and 30 management questions, DR. INFO Synapse, the current release of DR. INFO, scores 51.5 overall, second of ten AI systems. Its management score under the benchmark's concise prompt, 72.6%, is the highest of the ten systems. We argue that such a score describes performance on the benchmark, not clinical utility. RheumBench poses each management question inside an instruction template. Its longer, thorough template adds 360 words, including a role, scoring rules, a worked example and a word limit. These templates do not reflect the nature of questions in practice: in DR. INFO's usage data, physicians' questions had a median of 9 words. The difference matters more for agentic systems than for language models, because an agentic system follows its own instructions as well as the benchmark's. Where the two conflict, the score is confounded by the system's prioritisation of instructions and no longer measures clinical knowledge alone. In the study, the management score of the previous version, DR. INFO 1.5, fell from 47.8% to 25.3% under the thorough template. For DR. INFO Synapse, the effect was smaller but in the same direction: its thorough management score was 8.7 points lower under the benchmark's template than under a physician-style prompt requesting the same content. Our results were obtained on a reconstruction of RheumBench, scored by three AI judges as in the study. Asked for the same content in the way a physician would ask, DR. INFO Synapse reached a thorough management score of 78.1%, above the highest published score under the benchmark's template (72.9%), although the other systems were not tested this way. On HealthBench Professional, a benchmark of real clinical questions that physicians asked AI assistants, DR. INFO Synapse scored 70.6% across all questions and 71.5% on single turn questions, comparable with Claude Fable 5 (70.6% on single turn questions) and above GPT-6.3 Astra (68.2%). We conclude that DR. INFO is among the strongest clinical AI systems, both in rheumatology (RheumBench) and on HealthBench Professional. The evaluation on RheumBench identified gaps in the product, and it also showed that agentic clinical systems, which are designed for the way physicians ask, should be evaluated with questions in that form. Under a benchmark's own template, their results reflect the benchmark's conditions rather than clinical practice, and benchmarks for agentic systems should",
+"zh_abstract": "在RheumBench（一个包含70个诊断病例和30个管理问题的风湿病学基准）上，DR. INFO的当前版本DR. INFO Synapse总分为51.5，在十个人工智能系统中排名第二。其在基准简洁提示词下的管理评分为72.6%，是十个系统中最高的。我们认为，这样的分数描述的是在基准上的表现，而非临床效用。RheumBench将每个管理问题置于一个指令模板中。其更长、更详尽的模板增加了360个词，包括角色、评分规则、一个示例和字数限制。这些模板并不反映实践中问题的性质：在DR. INFO的使用数据中，医生提问的词数中位数为9个词。这一差异对智能体系统比对语言模型更重要，因为智能体系统既遵循自身指令，也遵循基准的指令。当二者冲突时，分数会受到系统指令优先排序的混杂影响，不再单独衡量临床知识。在该研究中，前一版本DR. INFO 1.5的管理评分在详尽模板下从47.8%降至25.3%。对于DR. INFO Synapse，效应较小但方向相同：其在基准模板下的详尽管理评分比在请求相同内容的医生风格提示词下低8.7分。我们的结果是在RheumBench的一个重建版本上获得的，并像该研究一样由三名AI评判员评分。当以医生会采用的方式询问相同内容时，DR. INFO Synapse的详尽管理评分达到78.1%，高于该基准模板下已发表的最高分（72.9%），尽管其他系统未以这种方式接受测试。在HealthBench Professional这一由医生向AI助手提出的真实临床问题构成的基准上，DR. INFO Synapse在所有问题上得分为70.6%，在单轮问题上为71.5%，与Claude Fable 5（单轮问题70.6%）相当，并高于GPT-6.3 Astra（68.2%）。我们得出结论，DR. INFO是风湿病学（RheumBench）和HealthBench Professional上最强的临床AI系统之一。对RheumBench的评估识别出了产品中的差距，也表明，为医生提问方式而设计的智能体临床系统，应当以那种形式的问题进行评估。在基准自身的模板下，它们的结果反映的是基准的条件而非临床实践，而针对智能体系统的基准应当",
 "day": "2026-12-28"
 },
 {
@@ -173,6 +350,76 @@
 "day": "2026-12-28"
 },
 {
+"title": "Prototype-Grounded World Model for Tooth Alignment with Joint-Embedding Predictive Architecture",
+"link": "https://arxiv.org/abs/2612.40207",
+"date": "2026-12-24T02:42:39+00:00",
+"source": "arXiv",
+"source_group": "arXiv",
+"home": "",
+"evidence_hint": "预印本",
+"thin_src": false,
+"thin": false,
+"badge": "arXiv 2612.40207",
+"pop": null,
+"id": "a46360f00154",
+"keep": true,
+"zh_title": "原型锚定的牙齿排列世界模型与联合嵌入预测架构",
+"summary": "arXiv预印本提出原型锚定世界模型，由LLM策略智能体提出治疗意图，预测不同意图下的治疗后牙列并支持医生在环交互。",
+"key_points": [
+"以联合嵌入预测架构做原型锚定目标状态预测",
+"LLM策略智能体生成候选治疗意图",
+"支持医生在推演过程中在环交互调整"
+],
+"section": "影像与病理",
+"type": "论文",
+"tags": [
+"生成模型",
+"智能体"
+],
+"evidence": "预印本",
+"score": 5,
+"reason": "新方法有新意并具临床在环设计，但预印本且无外部验证与对照数据，属值得一看档",
+"processing": "model-enriched",
+"abstract": "3D tooth alignment is a critical task in digital orthodontics, as it has important implications for oral health and quality of life. Existing methods primarily predict a single post-treatment tooth arrangement from initial geometry, overlooking the effects of different treatment intentions on treatment processes and outcomes. In clinical practice, orthodontists draw on previous cases to inform clinical judgments and formulate treatment intentions. Inspired by this practice, we propose a prototype-grounded world model for tooth alignment that rolls out post-treatment tooth arrangements under different treatment intentions, while supporting clinician-in-the-loop interaction during the rollout. Specifically, an LLM-based policy agent proposes candidate treatment intentions. Prototype-grounded dynamics integrates target-state prediction based on the joint-embedding predictive architecture (JEPA) with hierarchical retrieval from a tooth-action prototype bank, leveraging historical action patterns to bridge abstract treatment intentions and concrete tooth actions. Finally, inference independently rolls out post-treatment arrangements under alternative treatment intentions. Extensive ablation and comparative experiments demonstrate the effectiveness and superiority of our method, highlighting its potential in orthodontic treatment.",
+"zh_abstract": "3D 牙齿排列是数字化正畸中的一项关键任务，因为它对口腔健康和生活质量具有重要影响。现有方法主要根据初始几何形态预测单一的治疗后牙齿排列，忽视了不同治疗意图对治疗过程和结果的影响。在临床实践中，正畸医生借鉴既往病例来指导临床判断并制定治疗意图。受此实践启发，我们提出了一种基于原型的世界模型用于牙齿排列，该模型可在不同治疗意图下推演治疗后牙齿排列，同时在推演过程中支持临床医生在环交互。具体而言，一个基于大语言模型（LLM）的策略智能体提出候选治疗意图。基于原型的动力学将基于联合嵌入预测架构（JEPA）的目标状态预测与牙齿动作原型库的分层检索相结合，利用历史动作模式衔接抽象治疗意图与具体牙齿动作。最后，推理阶段在不同治疗意图下独立推演治疗后排列。广泛的消融和对比实验证明了我们方法的有效性和优越性，凸显了其在正畸治疗中的潜力。",
+"day": "2026-12-28"
+},
+{
+"title": "Enhancing High-Dimensional Medical Image Classification via Hybrid Neural Quantum Embedding and Tensor Network Acceleration",
+"link": "https://www.biorxiv.org/content/10.64898/2026.12.17.774947v1?rss=1",
+"date": "2026-12-27T00:00:00+00:00",
+"source": "bioRxiv",
+"source_group": "bioRxiv",
+"home": "",
+"evidence_hint": "预印本",
+"thin_src": false,
+"thin": false,
+"badge": "DOI 10.64898/2026.12.17.774947",
+"pop": null,
+"id": "cb18f45bd0bf",
+"keep": true,
+"zh_title": "混合神经量子嵌入与张量网络加速医学图像分类",
+"summary": "预印本在四个 MedMNIST 数据集上比较四种神经量子嵌入与量子核分类流程，用于高维小样本医学图像分类。",
+"key_points": [
+"评估 NQE 与张量网络加速量子核方法",
+"仅在 Derma、Pneumonia、Retina、Tissue 四个公开数据集测试",
+"PCA 降维应对高维特征与样本不足"
+],
+"section": "影像与病理",
+"type": "论文",
+"tags": [
+"医学影像",
+"基准"
+],
+"evidence": "预印本",
+"score": 4,
+"reason": "小规模公开数据集方法探索，无外部验证与临床结局，属增量档",
+"processing": "model-enriched",
+"abstract": "Accurate medical image classification remains challenging when training datasets are limited and feature spaces are high-dimensional. Under such conditions, both classical and quantum models may suffer from overfitting and unstable generalization. Quantum machine learning provides an alternative framework for feature representation and classification; however, its practical application remains constrained by computational cost and inconsistent predictive performance. In this study, we investigate the effectiveness of Neural Quantum Embedding (NQE) and tensor-network-accelerated quantum kernel methods for medical image classification. Four classification pipelines were evaluated on four MedMNIST datasets, namely DermaMNIST, PneumoniaMNIST, RetinaMNIST, and TissueMNIST: BSP+QSVC, NQE+SVC, NQE+BSP+QSVC, and NQE+BSP+TN+QSVC. Principal component analysis was employed to reduce image dimensionality, and experiments were performed using representations based on six and eight principal components. NQE was used to learn task-specific feature transformations, while NVIDIA cuTensorNet was employed to accelerate quantum-kernel evaluation through tensor-network contraction. The results indicate that incorporating Neural Quantum Embedding (NQE) generally improved classification performance over the BSP+QSVC baseline across the evaluated datasets. Notably, under the six-PC setting, NQE+SVC achieved the highest MCC values across all four datasets. Under the eight-PC setting, NQE+BSP+TN+QSVC achieved higher MCC values in three of the four datasets, suggesting that quantum-kernel methods may benefit from richer feature representations. Moreover, tensor-network simulation substantially reduced quantum-kernel computation time, with speed-up factors ranging from approximately 25x to 54x across datasets. These findings demonstrate that NQE enhances feature representation quality, while tensor-network contraction provides an effective strategy for accelerating simulated quantum-kernel evaluation.",
+"zh_abstract": "当训练数据集有限且特征空间为高维时，准确的医学图像分类仍然具有挑战性。在此类条件下，经典模型和量子模型都可能出现过拟合和不稳定的泛化。量子机器学习为特征表示和分类提供了另一种框架；然而，其实际应用仍受计算成本和预测性能不稳定的制约。在本研究中，我们研究神经量子嵌入（Neural Quantum Embedding, NQE）和张量网络加速的量子核方法对医学图像分类的有效性。在四个MedMNIST数据集（即DermaMNIST、PneumoniaMNIST、RetinaMNIST和TissueMNIST）上评估了四条分类流程：BSP+QSVC、NQE+SVC、NQE+BSP+QSVC和NQE+BSP+TN+QSVC。采用主成分分析降低图像维度，并使用基于6个和8个主成分的表示进行实验。NQE用于学习任务特定的特征变换，而NVIDIA cuTensorNet被用于通过张量网络收缩加速量子核评估。结果表明，在所评估的数据集中，纳入神经量子嵌入（NQE）总体上较BSP+QSVC基线提高了分类性能。值得注意的是，在6个主成分设置下，NQE+SVC在所有四个数据集中均取得了最高的MCC值。在8个主成分设置下，NQE+BSP+TN+QSVC在四个数据集中的三个中取得了更高的MCC值，表明量子核方法可能受益于更丰富的特征表示。此外，张量网络模拟显著缩短了量子核计算时间，各数据集的加速倍数约为25倍至54倍。这些发现表明，NQE提高了特征表示质量，而张量网络收缩为加速模拟量子核评估提供了有效策略。",
+"day": "2026-12-28"
+},
+{
 "title": "SCOUT-Assisted Review of Coronary Heart Disease Records",
 "link": "https://clinicaltrials.gov/study/NCT08008260",
 "date": "2026-12-22T00:00:00+00:00",
@@ -206,6 +453,45 @@
 "processing": "model-enriched",
 "abstract": "[Newly registered clinical trial, no results yet; sponsor: China National Center for Cardiovascular Diseases; conditions: Coronary Heart Disease (CHD); type: INTERVENTIONAL; phase: NA; enrollment: 24; status: NOT_YET_RECRUITING] Artificial intelligence can help classify coronary heart disease from medical records, but checking every result takes physician time. SCOUT selects records for physician review and automatically accepts the remaining model predictions. This study will test whether SCOUT saves review time while maintaining classification accuracy. The study aims for 24 physicians to complete two online review sessions. Each physician will receive two different sets of 55 records: one for full review and one for SCOUT selective review. Review time will be recorded automatically, and final classifications will be compared with expert reference diagnoses.",
 "zh_abstract": "[新注册临床试验，尚无结果；申办方：中国国家心血管病中心；疾病：冠心病（CHD）；类型：干预性；分期：不适用；入组人数：24；状态：尚未招募] 人工智能可帮助根据医疗记录对冠心病进行分类，但核查每一条结果需要耗费医生时间。SCOUT 选择记录供医生复核，并自动接受其余模型预测。本研究将检验 SCOUT 是否能在保持分类准确性的同时节省复核时间。本研究旨在让 24 名医生完成两次在线复核环节。每名医生将收到两组不同的各 55 条记录：一组进行全部复核，另一组进行 SCOUT 选择性复核。复核时间将被自动记录，最终分类将与专家参考诊断进行比较。",
+"day": "2026-12-28"
+},
+{
+"title": "百洋医药集团联合华为云发布垂直大模型创新平台",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBmRUtUS1ZCc3d6ZE9TTUVrQWZZLWdFa0tPWmMyOVB3MVFjZmdJVDV3aDd3ME5MenMtdTJSSXdLWVoxa3F1Y2gxb2F3S1BIYVRPckhmY3Zpa0xSV2NGQVIwYUhOLTM2UQ?oc=5",
+"date": "2026-12-28T04:07:49+00:00",
+"source": "东方财富",
+"source_group": "Google News · 中文医疗AI",
+"home": "https://finance.eastmoney.com",
+"evidence_hint": "",
+"thin_src": true,
+"thin": true,
+"badge": "",
+"pop": null,
+"id": "e29864f912ce",
+"also": [
+{
+"source": "中国科技网",
+"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5DU3JSTmkzbmJvOGVrV2dZZU43N3ZZZXh5bHc5SDhFdk9hY2NJaWhJMnlMSE5xOV9sd2V3eVdmLVUwUTFUMFJVRnpoNW92aFBkY2RNSVNUaHpCaTNZZ2dyUXRHcTc3ZUY3d2ZTRWloeEc?oc=5"
+},
+{
+"source": "新浪网",
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaWdXSXhKWHViaEc0cTBoSmsyTHVQX3RrWUNxc0RiVGltUWF6VHhkRnFaQk0wODJsUEtCa1JzNUNXbTFQVTRTSDMwTE9TUDFReEdvRUNrWU9KUE1sVkdmbi1oYzNfT1R5aXd3QkNPdEQweWxJNzFrNFE1VmF3OGo0dUNuSGhCVDA3T2FFdngxSVpyZkk?oc=5"
+}
+],
+"keep": true,
+"zh_title": "百洋医药集团联合华为云发布医疗垂直大模型平台",
+"summary": "仅有标题：百洋医药集团与华为云联合发布垂直大模型创新平台，未披露模型规模、数据或验证细节。",
+"key_points": [],
+"section": "产业动态",
+"type": "模型",
+"tags": [
+"医学大模型",
+"临床落地"
+],
+"evidence": "新闻",
+"score": 4,
+"reason": "仅标题，属一般性企业产品发布动态，无技术或验证信息，信息量有限。",
+"processing": "model-enriched",
 "day": "2026-12-28"
 },
 {
@@ -263,6 +549,34 @@
 "evidence": "新闻",
 "score": 3,
 "reason": "数千万级小额融资，仅标题信息有限，属增量档",
+"processing": "model-enriched",
+"day": "2026-12-28"
+},
+{
+"title": "美中爱瑞发布医院级人工智能平台 探索构建医疗AI新型基础设施",
+"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1HS19ZdjBTaW8weDdjdGpZUjhGaEVHeDk0ZXdLWGlIOWpxT1FRMzRpYTlkR2JodkhjcndyM2NtYzNzVXVXb3ZQZEIyVThMQ3pYeU5HUkwzSlpVQTktU2E5MWdkM3Y?oc=5",
+"date": "2026-12-28T08:42:10+00:00",
+"source": "泰山财经",
+"source_group": "Google News · 中文医疗AI",
+"home": "http://f.sdnews.com.cn",
+"evidence_hint": "",
+"thin_src": true,
+"thin": true,
+"badge": "",
+"pop": null,
+"id": "abc9d2117457",
+"keep": true,
+"zh_title": "美中爱瑞发布医院级人工智能平台",
+"summary": "仅标题：美中爱瑞发布医院级人工智能平台，称探索构建医疗 AI 新型基础设施。",
+"key_points": [],
+"section": "产业动态",
+"type": "模型",
+"tags": [
+"临床落地"
+],
+"evidence": "新闻",
+"score": 3,
+"reason": "标题仅示单一机构产品发布，无细节与效果数据，属增量档",
 "processing": "model-enriched",
 "day": "2026-12-28"
 }
