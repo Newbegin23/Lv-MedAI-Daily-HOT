@@ -50,33 +50,27 @@
 "id": "b6cf4493a98d",
 "_abs_err": "springer: HTTP Error 503: Backend is unhealthy; page: HTTP Error 503: Backend is unhealthy",
 "keep": true,
-"zh_title": "任务分解多步智能体 LLM 流程从 CT 报告重分类 LI-RADS",
-"summary": "多中心研究：以任务分解的多步智能体 LLM 流程，从自由文本 CT 报告完成 LI-RADS 重分类。",
+"zh_title": "多步智能体LLM流水线实现LI-RADS自由文本CT报告再分类：多中心研究",
+"summary": "npj Digital Medicine发表多中心研究，提出五智能体LLM流水线LiR-MAgent，从自由文本增强CT报告重分类LI-RADS，内部与三个外部测试集共1236份报告验证。",
 "key_points": [
-"任务分解的多步智能体 LLM 流程",
-"输入为自由文本 CT 报告，输出 LI-RADS 重分类",
-"多中心研究设计，同行评审发表于 npj Digital Medicine"
+"五智能体流水线：观察登记、静脉癌栓、LR-M、HCC分类与最终判读",
+"四中心2015–2024年1236份报告，内部618份、外部合计618份",
+"内部集类别准确率GPT-5由0.793升至0.905，DeepSeek-V3.2亦对比"
 ],
 "section": "大模型与智能体",
 "type": "论文",
 "tags": [
-"智能体",
 "医学大模型",
+"智能体",
 "临床NLP"
 ],
 "evidence": "同行评审",
 "score": 7,
-"reason": "多中心设计具外部验证性质，同行评审，属重要档；仅见摘要未报道临床结局",
+"reason": "同行评审多中心研究含三组外部测试集，属重要档；为任务专用流程非基础模型",
 "processing": "model-enriched",
 "day": "2026-12-25",
-"abstract_days": [
-"2026-12-25",
-"2026-12-26",
-"2026-12-27",
-"2026-12-28",
-"2026-12-29"
-],
-"abstract_err": "springer: HTTP Error 503: Backend is unhealthy; page: HTTP Error 503: Backend is unhealthy; europepmc: empty; openalex: HTTP Error 404: Not Found"
+"abstract": "Reliable LI-RADS recategorization remains challenging because of complex rule dependencies and unstructured free-text reports. Conventional large language model (LLM) inference performs suboptimally on this sequential, hierarchical, rule-based reasoning task. We developed LiR-MAgent, a multistep agentic LLM pipeline comprising five prompt-defined agents for observation registry, tumor-in-vein assessment, LR-M classification, HCC-specific classification, and final interpretation. We evaluated LiR-MAgent using 1236 contrast-enhanced CT reports from four centers (2015–2024), comprising an internal test set (n = 618) and three external test sets (combined n = 618), with manual annotation as the reference standard. GPT-5 and DeepSeek-V3.2 were compared using conventional inference and LiR-MAgent. On the internal test set, category accuracy increased from 0.793 to 0.905 for GPT-5 and from 0.513 to 0.715 for DeepSeek-V3.2 (both P &lt; 0.001), with significant category-distribution shifts (P = 0.030 and P &lt; 0.001). Three-run reproducibility improved (κ = 0.893 vs 0.544 and 0.673 vs 0.437, respectively), while management concordance increased from 0.843 to 0.893 and from 0.653 to 0.832. In a crossover reader study, LiR-MAgent-first achieved 81.9% accuracy versus 75.5% for human-first and 68.7% for human-alone (P &lt; 0.001), reducing reading time by 38.1 seconds versus human-alone (P &lt; 0.001). LiR-MAgent improved LI-RADS recategorization from real-world free-text reports across centers, supporting clinically aligned task decomposition for rule-intensive radiologic decision-making.",
+"zh_abstract": "可靠的 LI-RADS 重分类仍具挑战性，原因在于复杂的规则依赖关系和非结构化的自由文本报告。传统大语言模型（LLM）推理在这类序贯、分层、基于规则的推理任务上表现欠佳。我们开发了 LiR-MAgent，这是一种多步骤智能体 LLM 流程，由五个通过提示词定义的智能体组成，分别用于观察对象登记、静脉内癌栓评估、LR-M 分类、HCC 特异性分类和最终解释。我们使用来自四个中心（2015–2024 年）的 1236 份增强 CT 报告对 LiR-MAgent 进行了评估，包括一个内部测试集（n = 618）和三个外部测试集（合计 n = 618），并以人工标注作为参考标准。使用传统推理和 LiR-MAgent 对 GPT-5 与 DeepSeek-V3.2 进行了比较。在内部测试集上，GPT-5 的分类准确率从 0.793 提高至 0.905，DeepSeek-V3.2 从 0.513 提高至 0.715（均 P < 0.001），分类分布发生显著偏移（P = 0.030 和 P < 0.001）。三次运行的可重复性得到改善（κ 分别为 0.893 对 0.544 和 0.673 对 0.437），管理策略一致性分别从 0.843 提高至 0.893 和从 0.653 提高至 0.832。在一项交叉阅片者研究中，LiR-MAgent 先行组准确率为 81.9%，人类先行组为 75.5%，仅人类组为 68.7%（P < 0.001）；与仅人类组相比，阅片时间减少了 38.1 秒（P < 0.001）。LiR-MAgent 改善了跨中心真实世界自由文本报告的 LI-RADS 重分类，支持针对规则密集型放射学决策的临床对齐任务分解。"
 },
 {
 "title": "Unsupervised denoising of diffusion-weighted images with bias and variance corrected noise modeling",
@@ -115,7 +109,8 @@
 "2026-12-26",
 "2026-12-27",
 "2026-12-28",
-"2026-12-29"
+"2026-12-29",
+"2026-12-30"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -194,7 +189,8 @@
 "2026-12-26",
 "2026-12-27",
 "2026-12-28",
-"2026-12-29"
+"2026-12-29",
+"2026-12-30"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },

@@ -1,5 +1,515 @@
 [
  {
+  "title": "GlobalDentBench: a multicontinental benchmark for evaluating LLM clinical reasoning in dentistry",
+  "link": "https://www.nature.com/articles/s41746-026-03572-8",
+  "date": "2026-12-23T00:00:00+00:00",
+  "source": "npj Digital Medicine",
+  "source_group": "npj Digital Medicine",
+  "home": "",
+  "evidence_hint": "同行评审",
+  "thin_src": false,
+  "thin": false,
+  "badge": "DOI 10.1038/s41746-026-03572-8",
+  "pop": null,
+  "id": "4f45ae487295",
+  "_abs_err": "springer: HTTP Error 400: Bad Request",
+  "zh_title": "GlobalDentBench：多洲牙科LLM临床推理基准",
+  "summary": "npj Digital Medicine发表跨六大洲牙科基准，含8978道经6名牙医复核的题目，评测12个前沿大模型。",
+  "key_points": [
+   "覆盖14个牙科专科、88个国家地区，8978题",
+   "分知识回忆、常规推理、个体化推理三级",
+   "12个模型：选择题81.34%降至病例题22.34%"
+  ],
+  "section": "大模型与智能体",
+  "type": "论文",
+  "tags": [
+   "基准",
+   "医学大模型",
+   "数据集"
+  ],
+  "evidence": "同行评审",
+  "score": 7,
+  "reason": "同行评审、大规模跨洲专家校验基准并评测12个前沿模型，属重要档",
+  "processing": "model-enriched",
+  "abstract": "While large language models (LLMs) hold transformative potential for medicine, their reasoning robustness and safety in clinically oriented scenarios remain underexplored, particularly in dentistry. To address this gap, we introduce GlobalDentBench, a multicontinental benchmark comprising 8978 expert-validated questions spanning 14 dental specialties and 88 countries and regions across six continents. It integrates multiple-choice, short-answer and case-based questions across three reasoning levels: knowledge recall (L1), routine reasoning (L2) and individualized reasoning (L3). To ensure data quality, six experienced dentists reviewed all 1590 case-based questions. Using this benchmark, we evaluated 12 frontier LLMs and found that mean performance decreased from 81.34% on multiple-choice to 64.53% on short-answer and 22.34% on case-based questions. Furthermore, covariate-adjusted within-question-type analyses supported inverse associations between reasoning level and performance. More critically, risk analysis showed that 31.01% of case-based LLM-generated responses contained errors, omissions or inappropriate recommendations with potential to introduce additional clinical harm, including 4.51% with potential for irreversible or life-threatening harm. Together, these findings highlight limitations in current LLMs’ medical reasoning and safety. GlobalDentBench thus provides a scalable foundation for trustworthy clinical AI evaluation, underscoring the urgent need for rigorous validation before the safe deployment of these models in healthcare.",
+  "zh_abstract": "尽管大型语言模型（LLM）对医学具有变革潜力，但其在临床导向场景中的推理稳健性和安全性仍研究不足，尤其是在牙科领域。为填补这一空白，我们推出 GlobalDentBench，一个多大陆基准，包含 8978 个经专家验证的问题，涵盖 14 个牙科专科以及六大洲的 88 个国家和地区。它整合了多项选择题、简答题和基于病例的问题，覆盖三个推理层级：知识回忆（L1）、常规推理（L2）和个体化推理（L3）。为确保数据质量，六名经验丰富的牙医审阅了所有 1590 个基于病例的问题。利用该基准，我们评估了 12 个前沿 LLM，发现平均表现从多项选择题的 81.34% 下降到简答题的 64.53% 和基于病例问题的 22.34%。此外，协变量调整的题型内分析支持推理层级与表现之间的负相关。更关键的是，风险分析显示，31.01% 的基于病例的 LLM 生成回答包含错误、遗漏或不恰当建议，可能带来额外临床伤害，其中 4.51% 可能造成不可逆或危及生命的伤害。总之，这些发现凸显了当前 LLM 在医学推理和安全性方面的局限性。因此，GlobalDentBench 为可信临床 AI 评估提供了可扩展的基础，并强调在这些模型安全部署于医疗保健之前迫切需要进行严格验证。",
+  "day": "2026-12-30"
+ },
+ {
+  "title": "Artificial intelligence-based uroflowmetry device: prospective clinical and experimental validation",
+  "link": "https://www.nature.com/articles/s41746-026-03669-0",
+  "date": "2026-12-23T00:00:00+00:00",
+  "source": "npj Digital Medicine",
+  "source_group": "npj Digital Medicine",
+  "home": "",
+  "evidence_hint": "同行评审",
+  "thin_src": false,
+  "thin": false,
+  "badge": "DOI 10.1038/s41746-026-03669-0",
+  "pop": null,
+  "id": "ea764c7ecd16",
+  "_abs_err": "springer: HTTP Error 400: Bad Request",
+  "keep": true,
+  "zh_title": "AI尿流率设备：前瞻性临床与实验验证",
+  "summary": "npj Digital Medicine报道AI尿流率设备，用手机视频与深度学习液位检测重建尿量与尿流，50例下尿路症状男性前瞻性同日对照标准设备。",
+  "key_points": [
+   "玻璃四腔收集器+手机视频+深度学习液位检测",
+   "50例连续男性前瞻性同日对比标准设备",
+   "双手机同步录像评估跨设备可靠性",
+   "无需称重传感器等专用硬件"
+  ],
+  "section": "影像与病理",
+  "type": "论文",
+  "tags": [
+   "生理信号",
+   "医疗器械"
+  ],
+  "evidence": "同行评审",
+  "score": 5,
+  "reason": "前瞻性同日对照设计，但样本仅50例、单中心，属值得一看档",
+  "processing": "model-enriched",
+  "abstract": "Standard clinic-based uroflowmetry is central to evaluating male lower urinary tract symptoms, but conventional gravity- or weight-based devices are clinic-bound and poorly suited to repeated monitoring. We developed an artificial intelligence–based uroflowmetry device (AI-UFD) combining a transparent four-chamber serial collector, smartphone video capture, and deep learning–based liquid-level detection to reconstruct cumulative volume and urinary flow without load cells or dedicated sensing hardware. In this prospective clinical and experimental validation study, 50 consecutive men with lower urinary tract symptoms underwent standard gravity–based uroflowmetry device (SG-UFD) testing followed by same-day AI-UFD assessment after hydration and rest. During AI-UFD testing, two consumer smartphones simultaneously recorded the same void to assess cross-device reliability. Sequential same-day Qmax comparison and low-flow screening were evaluated against SG-UFD, and analytical accuracy was tested in 60 peristaltic-pump bench runs using gravimetric physical truth. The same-void cross-device reliability was excellent for the maximum flow rate (Qmax; Lin’s concordance correlation coefficient [CCC] = 0.990; 95% confidence interval [CI]: 0.981 to 0.995) and voided volume (VV; CCC = 0.999; 95% CI: 0.999 to 1.000). Across sequential clinical voids, the AI-UFD preserved screening-relevant Qmax information, with promising low-flow discrimination (area under the receiver operating characteristic curve = 0.926; 95% CI: 0.836 to 0.988; sensitivity = 94.1%; specificity = 87.5%; accuracy = 92.0%). Bench testing showed very high agreement with physical truth. These findings support the AI-UFD as an investigational, portable, smartphone-enabled supplementary platform for decentralized uroflowmetry monitoring, potentially home-oriented assessment, and low-flow screening.",
+  "zh_abstract": "标准临床尿流率测定是评估男性下尿路症状的核心手段，但传统的基于重力或重量的设备受限于诊室环境，难以适用于重复监测。我们开发了一种基于人工智能的尿流率测定设备（AI-UFD），它结合透明四腔串联收集器、智能手机视频采集和基于深度学习的液面检测，无需称重传感器或专用传感硬件即可重建累积尿量和尿流率。在这项前瞻性临床与实验验证研究中，50例连续就诊的男性下尿路症状患者先接受标准重力式尿流率测定设备（SG-UFD）测试，随后在补液和休息后同日接受AI-UFD评估。在AI-UFD测试期间，两台消费级智能手机同时记录同一排尿过程，以评估跨设备可靠性。以SG-UFD为对照，评估同日序贯Qmax比较和低流率筛查，并使用重量法物理真值在60次蠕动泵台架运行中测试分析准确性。同一排尿的跨设备可靠性对于最大尿流率（Qmax；Lin一致性相关系数[CCC]=0.990；95%置信区间[CI]：0.981至0.995）和排尿量（VV；CCC=0.999；95% CI：0.999至1.000）均极佳。在序贯临床排尿中，AI-UFD保留了筛查相关的Qmax信息，低流率鉴别表现良好（受试者工作特征曲线下面积=0.926；95% CI：0.836至0.988；敏感度=94.1%；特异度=87.5%；准确率=92.0%）。台架测试显示与物理真值高度一致。这些发现支持AI-UFD作为一种研究性、便携式、智能手机赋能的补充平台，用于分散式尿流率监测、可能面向家庭的评估以及低流率筛查。",
+  "day": "2026-12-30"
+ },
+ {
+  "title": "Temporal diffusion bridge model for vessel extraction using physics-informed synthetic data",
+  "link": "https://www.sciencedirect.com/science/article/pii/S1361841526005086?dgcid=rss_sd_all",
+  "date": "2026-12-30T03:36:22.301389+00:00",
+  "source": "Medical Image Analysis",
+  "source_group": "Medical Image Analysis",
+  "home": "",
+  "evidence_hint": "同行评审",
+  "thin_src": false,
+  "thin": false,
+  "badge": "",
+  "pop": null,
+  "id": "75a160c56daf",
+  "_abs_err": "page: HTTP Error 403: Forbidden",
+  "zh_title": "基于物理合成数据的时间扩散桥血管提取模型",
+  "summary": "仅有文献条目信息，题为利用物理信息合成数据构建时间扩散桥模型用于血管提取。",
+  "key_points": [],
+  "section": "影像与病理",
+  "type": "论文",
+  "tags": [
+   "医学影像",
+   "生成模型",
+   "数据集"
+  ],
+  "evidence": "同行评审",
+  "score": 4,
+  "reason": "仅有标题与出处、未提供摘要与结果，信息量有限属增量档",
+  "processing": "model-enriched",
+  "day": "2026-12-30",
+  "abstract_days": [
+   "2026-12-30"
+  ],
+  "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
+ },
+ {
+  "title": "Trust, but Countersign: Building the Laboratory Around Pathology Agents",
+  "link": "https://huggingface.co/papers/2612.37636",
+  "date": "2026-12-22T00:00:00.000Z",
+  "pop": "▲ 2 upvotes",
+  "badge": "arXiv 2612.37636",
+  "source": "Hugging Face Daily Papers",
+  "source_group": "Hugging Face Daily Papers",
+  "home": "",
+  "evidence_hint": "预印本",
+  "thin_src": false,
+  "thin": false,
+  "id": "0799831a7974",
+  "keep": true,
+  "zh_title": "病理智能体的可信度：记录审阅与独立复核",
+  "summary": "预印本提出SlideTwin环境记录病理智能体每次视野，Countersign独立复核框架；15名可评估LLM评判者中12名给含“已完整阅片”无据声明的答案更高分。",
+  "key_points": [
+   "SlideTwin记录智能体的每个视野",
+   "19个系统中正确阴性仅依赖中位1.6%组织",
+   "15名可评估LLM评判者中12名评分被无据声明误导",
+   "Countersign控制抽样顺序并复核争议视野"
+  ],
+  "section": "影像与病理",
+  "type": "论文",
+  "tags": [
+   "病理",
+   "智能体",
+   "基准"
+  ],
+  "evidence": "预印本",
+  "score": 6,
+  "reason": "预印本，提出新环境与agnostic复核框架并跨19个系统评测，证据仍待同行评审",
+  "processing": "model-enriched",
+  "abstract": "When a pathology agent finds a metastasis on a gigapixel slide, it can point to the lesion. But when it reports no metastasis, the evidence lies in how thoroughly it searched. How can we verify that search independently of the agent's own account? With the search record fixed, 12 of 15 evaluable LLM judges gave incorrect answers higher scores on average after we added an unsupported claim of complete screening. To address this problem, we draw on the division of labor in a pathology laboratory, where the reader signs the report and the laboratory oversees the examination. Our environment, SlideTwin, records every view an agent receives. Across nineteen systems, correct negative answers rested on a median 1.6% of the tissue. Our agent-agnostic harness, Countersign, controls the survey order, examines flagged fields at high magnification, and returns disagreements to the agent for review. The agent signs and the laboratory countersigns. Under exchangeability, the 95% upper confidence bound on false certification for slides with macrometastases is 3.8% for any agent policy. On CAMELYON17, Countersign raised mean balanced accuracy across twelve agents from 49.3% to 63.7%. More broadly, across eight standard slide benchmarks, Countersign improved accuracy in 49 of 56 paired comparisons.",
+  "zh_abstract": "当病理智能体在十亿像素切片上发现转移灶时，它可以指出病变。但当它报告无转移时，证据在于其搜索的彻底程度。我们如何独立于智能体自身陈述来验证该搜索？在搜索记录固定的情况下，15名可评估的LLM评判者中有12名在我们添加了一项无依据的“完整筛查”声明后，平均给错误答案打了更高分。为解决该问题，我们借鉴病理实验室的分工：阅片者签署报告，实验室监督检查。我们的环境SlideTwin记录智能体接收到的每个视图。在19个系统中，正确的阴性答案所依据的组织中位比例为1.6%。我们的智能体无关框架Countersign控制巡查顺序，在高倍镜下检查被标记的视野，并将分歧返回给智能体复核。智能体签署，实验室会签。在可交换性假设下，对于任何智能体策略，含大转移灶切片的错误认证95%置信上限为3.8%。在CAMELYON17上，Countersign将12个智能体的平均平衡准确率从49.3%提高到63.7%。更广泛地，在八个标准切片基准中，Countersign在56项配对比较中的49项提高了准确率。",
+  "day": "2026-12-30"
+ },
+ {
+  "title": "A Clinician-Decision Support System for Inherited Retinal Diseases: Retina4IRD Pro",
+  "link": "https://clinicaltrials.gov/study/NCT08017113",
+  "date": "2026-12-29T00:00:00+00:00",
+  "badge": "NCT08017113",
+  "source": "ClinicalTrials.gov",
+  "source_group": "ClinicalTrials.gov",
+  "home": "",
+  "evidence_hint": "",
+  "thin_src": false,
+  "thin": false,
+  "pop": null,
+  "id": "da02b4308cda",
+  "keep": true,
+  "zh_title": "遗传性视网膜病临床决策支持系统Retina4IRD Pro试验注册",
+  "summary": "上海交通大学附属第一人民医院注册一项330例干预性试验，评估多模态AI智能体Retina4IRD Pro整合眼底彩照、OCT、超广角、自发荧光与临床信息预测致病基因，尚未招募。",
+  "key_points": [
+   "多模态AI智能体预测遗传性视网膜病致病基因",
+   "整合CFP、OCT、UWF、FAF与临床信息",
+   "计划入组330例，状态为尚未招募",
+   "为前期Retina4IRD的升级版本"
+  ],
+  "section": "影像与病理",
+  "type": "模型",
+  "tags": [
+   "眼科",
+   "多模态",
+   "智能体"
+  ],
+  "evidence": "新闻",
+  "score": 5,
+  "reason": "前瞻性干预试验注册但尚无结果，属有一定信息量的行业动态",
+  "processing": "model-enriched",
+  "abstract": "[Newly registered clinical trial, no results yet; sponsor: Shanghai General Hospital, Shanghai Jiao Tong University School of Medicine; conditions: Inherited Retinal Diseases; type: INTERVENTIONAL; phase: NA; enrollment: 330; status: NOT_YET_RECRUITING] Retina4IRD Pro is a multimodal artificial intelligence agent for causative gene prediction in inherited retinal diseases (IRDs), and an upgraded version of Retina4IRD, which was previously evaluated in NCT06839170. Retina4IRD Pro integrates color fundus photography (CFP), optical coherence tomography (OCT), ultra-widefield fundus imaging (UWF), fundus autofluorescence (FAF), and clinical information. By matching patient phenotypic representations with semantic knowledge of IRD-associated genes, it generates a ranked list of candidate causative genes, supports scalable prediction of genes not covered during model training, and produces structured diagnostic information to assist physician decision-making. This study comprises three parts: (1) model development and internal validation; (2) external validation; and (3) a prospective, randomized controlled trial (RCT). In the RCT, patients with suspected IRDs will be randomly assigned to either a Retina4IRD Pro-assisted physician arm or a physician-only arm, to evaluate whether Retina4IRD Pro improves physicians' causative gene prediction accuracy. All participants will subsequently undergo NGS, and the NGS results will serve as the reference standard.",
+  "zh_abstract": "[新注册临床试验，尚无结果；申办方：上海交通大学医学院附属上海市第一人民医院；疾病：遗传性视网膜疾病；类型：干预性；分期：不适用；入组人数：330；状态：尚未招募] Retina4IRD Pro是一种用于遗传性视网膜疾病（IRD）致病基因预测的多模态人工智能智能体，是Retina4IRD的升级版，后者此前已在NCT06839170中评估。Retina4IRD Pro整合彩色眼底照相（CFP）、光学相干断层扫描（OCT）、超广角眼底成像（UWF）、眼底自发荧光（FAF）和临床信息。通过将患者表型表征与IRD相关基因的语义知识进行匹配，它生成候选致病基因的排序列表，支持对模型训练期间未覆盖基因的可扩展预测，并生成结构化诊断信息以辅助医生决策。本研究包括三部分：（1）模型开发与内部验证；（2）外部验证；（3）前瞻性随机对照试验（RCT）。在RCT中，疑似IRD患者将被随机分配至Retina4IRD Pro辅助医生组或仅医生组，以评估Retina4IRD Pro是否提高医生的致病基因预测准确性。所有参与者随后将接受NGS，NGS结果将作为参考标准。",
+  "day": "2026-12-30"
+ },
+ {
+  "title": "Comparing Outpatient Visits With and Without Artificial Intelligence Support in Thoracic Surgery Clinics",
+  "link": "https://clinicaltrials.gov/study/NCT08009989",
+  "date": "2026-12-28T00:00:00+00:00",
+  "badge": "NCT08009989",
+  "source": "ClinicalTrials.gov",
+  "source_group": "ClinicalTrials.gov",
+  "home": "",
+  "evidence_hint": "",
+  "thin_src": false,
+  "thin": false,
+  "pop": null,
+  "id": "33571473e665",
+  "zh_title": "胸外科门诊AI辅助就诊随机对照试验注册",
+  "summary": "广州医科大学附属第一医院注册随机试验，600例比较有无AI助手门诊的咨询时长与病历质量。",
+  "key_points": [
+   "按半天门诊时段随机分组，600名患者",
+   "就诊前患者手机填写症状与病史",
+   "尚未招募，无结果公布"
+  ],
+  "section": "大模型与智能体",
+  "type": "论文",
+  "tags": [
+   "智能体",
+   "临床落地",
+   "电子病历"
+  ],
+  "evidence": "新闻",
+  "score": 5,
+  "reason": "前瞻性随机设计并评估工作流指标，但仅注册无结果，属值得一看档",
+  "processing": "model-enriched",
+  "abstract": "[Newly registered clinical trial, no results yet; sponsor: The First Affiliated Hospital of Guangzhou Medical University; conditions: Thoracic Diseases; type: INTERVENTIONAL; phase: NA; enrollment: 600; status: NOT_YET_RECRUITING] This study will compare outpatient visits with and without an artificial intelligence (AI) assistant. It will include adults and their doctors at thoracic surgery and thoracic oncology clinics in China. The researchers want to find out whether using the assistant shortens the time patients spend in consultation with their doctor and improves the quality of the medical notes from the visit. Each doctor's half-day clinic session will be assigned by chance to use the AI assistant or to follow the usual clinic routine. During sessions that use AI, patients will answer questions about their symptoms and medical history on a smartphone before seeing the doctor. A family member may help them use the phone. The assistant will summarize the answers for the doctor, show reminders during the visit, and draft a medical note and a patient summary for the doctor to review. The doctor will make all decisions about care. During sessions without AI, patients will see their doctor as usual. The researchers will measure how long each consultation lasts. Independent clinicians who do not know which sessions used AI will rate the quality of the final medical notes. Patients and doctors will also be asked about their experience.",
+  "zh_abstract": "[新注册的临床试验，尚无结果；申办者：广州医科大学附属第一医院；疾病：胸部疾病；类型：干预性；分期：不适用；入组人数：600；状态：尚未开始招募] 本研究将比较有和无人工智能（AI）助手辅助的门诊就诊。研究将纳入中国胸外科和胸部肿瘤科门诊的成人患者及其医生。研究人员希望了解使用该助手是否能缩短患者与医生问诊的时间，并提高就诊病历记录的质量。每位医生的半天门诊时段将被随机分配为使用 AI 助手或遵循常规门诊流程。在使用 AI 的门诊时段中，患者在见医生前将在智能手机上回答有关其症状和病史的问题。家属可协助他们使用手机。该助手将为医生总结答案，在就诊过程中显示提醒，并起草一份病历记录和一份患者摘要供医生审阅。所有诊疗决策均由医生做出。在不使用 AI 的门诊时段中，患者照常就诊。研究人员将测量每次问诊的持续时间。不知道哪些门诊时段使用了 AI 的独立临床医生将对最终病历记录的质量进行评分。患者和医生也将被询问其体验。",
+  "day": "2026-12-30"
+ },
+ {
+  "title": "Revisiting the noise independence assumption: A frequency-consistent self-supervised framework for LDCT denoising",
+  "link": "https://www.sciencedirect.com/science/article/pii/S1361841526005128?dgcid=rss_sd_all",
+  "date": "2026-12-30T03:36:22.301389+00:00",
+  "source": "Medical Image Analysis",
+  "source_group": "Medical Image Analysis",
+  "home": "",
+  "evidence_hint": "同行评审",
+  "thin_src": false,
+  "thin": false,
+  "badge": "",
+  "pop": null,
+  "id": "8ba36cdb8741",
+  "_abs_err": "page: HTTP Error 403: Forbidden",
+  "keep": true,
+  "zh_title": "重新审视噪声独立性假设：LDCT去噪的自监督框架",
+  "summary": "Medical Image Analysis刊出关于低剂量CT去噪的自监督框架论文，主张频率一致的自监督设计以修正噪声独立性假设；条目仅有题录信息，未获取摘要。",
+  "key_points": [],
+  "section": "影像与病理",
+  "type": "论文",
+  "tags": [
+   "医学影像"
+  ],
+  "evidence": "同行评审",
+  "score": 3,
+  "reason": "仅有题录信息无正文，方法类增量工作，按低分处理",
+  "processing": "model-enriched",
+  "day": "2026-12-30",
+  "abstract_days": [
+   "2026-12-30"
+  ],
+  "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
+ },
+ {
+  "title": "Epiflow: Human-Artificial Intelligence Collaboration for Observational Study Design and Analysis",
+  "link": "https://www.medrxiv.org/content/10.64898/2026.12.22.26371120v1?rss=1",
+  "date": "2026-12-23T00:00:00+00:00",
+  "source": "medRxiv",
+  "source_group": "medRxiv",
+  "home": "",
+  "evidence_hint": "预印本",
+  "thin_src": false,
+  "thin": false,
+  "badge": "DOI 10.64898/2026.12.22.26371120",
+  "pop": null,
+  "id": "52643a6fb434",
+  "keep": true,
+  "zh_title": "Epiflow：观察性研究设计的人机协作框架",
+  "summary": "预印本提出Epiflow人机协作框架，基于Claude Sonnet 4.5辅助UK Biobank队列研究的设计、变量检索与R代码生成。",
+  "key_points": [
+   "四模块：研究设计、变量检索、清单生成、R代码",
+   "基于Claude Sonnet 4.5，设人类在环审核",
+   "在55篇UK Biobank已发表研究中评估可复现性"
+  ],
+  "section": "大模型与智能体",
+  "type": "论文",
+  "tags": [
+   "智能体",
+   "医学大模型"
+  ],
+  "evidence": "预印本",
+  "score": 6,
+  "reason": "预印本，55项研究复现与三人对照，属LLM智能体新方法，证据尚有限",
+  "processing": "model-enriched",
+  "abstract": "Purpose: In epidemiological cohort research, variable selection from large datasets and statistical analysis are labour-intensive and time-consuming for human researchers. We developed and evaluated Epiflow, a human-artificial intelligence (AI) collaborative framework designed to support the cohort study workflow. Methods: Epiflow comprises four modules-Study Designer, Variable Searcher (hybrid retriever), Checklist Generator, and R-Coder-powered by Claude Sonnet 4.5 and coordinated through human-in-the-loop (HITL) review. Using UK Biobank metadata, it generates a research protocol, a Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) checklist, and executable R scripts. We evaluated reproducibility across 55 published UK Biobank studies, retrieval accuracy in an ablation study, agreement with three human researchers in seven studies, and STROBE item completion with and without standardised HITL feedback. Results: Epiflow-derived hazard ratios correlated strongly with published estimates (306 estimates; Pearson's r = 0.825). The hybrid retriever achieved a top-1 accuracy of 78.8%, compared with 62.6% for vector-based retrieval alone. Epiflow's mean absolute error (0.086) was comparable to that of human researchers (0.084; p = 0.540). With standardised HITL feedback, mean STROBE item completion increased from 73.6% to 85.5% (Claude Sonnet 4.5 evaluator) and from 49.4% to 63.9% (GPT-5.5 evaluator). Conclusions: Epiflow can serve as an AI copilot that supports cohort study design and analysis while keeping researchers in control of key methodological decisions. Prospective user studies are needed to quantify its effect on researcher workload in real-world settings.",
+  "zh_abstract": "【目的】在流行病学队列研究中，从大型数据集中进行变量选择和统计分析对人类研究者而言是劳动密集型且耗时的。我们开发并评估了 Epiflow，一个旨在支持队列研究工作流的人机协作框架。【方法】Epiflow 包含四个模块——Study Designer、Variable Searcher（混合检索器）、Checklist Generator 和 R-Coder——由 Claude Sonnet 4.5 提供支持，并通过人在回路（HITL）审查进行协调。利用 UK Biobank 元数据，它生成研究方案、加强观察性流行病学研究报告规范（STROBE）清单和可执行的 R 脚本。我们评估了在 55 项已发表 UK Biobank 研究中的可重复性、消融实验中的检索准确性、在 7 项研究中与三名人类研究者的一致性，以及在有无标准化 HITL 反馈时的 STROBE 条目完成情况。【结果】Epiflow 得出的风险比与已发表估计值强相关（306 个估计值；Pearson r = 0.825）。混合检索器的 top-1 准确率为 78.8%，而仅基于向量的检索为 62.6%。Epiflow 的平均绝对误差（0.086）与人类研究者的平均绝对误差（0.084；p = 0.540）相当。在标准化 HITL 反馈下，平均 STROBE 条目完成率从 73.6% 提高到 85.5%（Claude Sonnet 4.5 评估器），并从 49.4% 提高到 63.9%（GPT-5.5 评估器）。【结论】Epiflow 可作为 AI 副驾驶，支持队列研究设计与分析，同时让研究者掌控关键方法学决策。需要前瞻性用户研究来量化其在真实世界环境中对研究者工作量的影响。",
+  "day": "2026-12-30"
+ },
+ {
+  "title": "From Segmentation to Downstream Tasks: Agentic 3D Segmentation, Refinement, and Application in 3D Slicer",
+  "link": "https://arxiv.org/abs/2612.45585",
+  "date": "2026-12-28T21:37:41+00:00",
+  "source": "arXiv",
+  "source_group": "arXiv",
+  "home": "",
+  "evidence_hint": "预印本",
+  "thin_src": false,
+  "thin": false,
+  "badge": "arXiv 2612.45585",
+  "pop": null,
+  "id": "9e443c56f1f3",
+  "keep": true,
+  "zh_title": "SlicerAgentKit：3D Slicer中智能体化3D分割与下游任务",
+  "summary": "预印本开源工具包SlicerAgentKit让LLM智能体在3D Slicer内完成从文本生成初始分割、去碎片、裁剪与补全解剖，并在Pediatric-CT-SEG上初步评估。",
+  "key_points": [
+   "开源工具包连接外部LLM智能体与3D Slicer",
+   "四类工具：初始分割、去伪影、裁剪、补缺",
+   "支持与现有影像功能组合为可复用工作流",
+   "在Pediatric-CT-SEG数据集上评估"
+  ],
+  "section": "大模型与智能体",
+  "type": "论文",
+  "tags": [
+   "智能体",
+   "医学影像"
+  ],
+  "evidence": "预印本",
+  "score": 5,
+  "reason": "预印本开源工具，方法有新意但证据与评估范围有限",
+  "processing": "model-enriched",
+  "abstract": "Biomedical imaging tasks, ranging from anatomical modeling to surgical planning, often require accurate 3D segmentations tailored to their specific objectives. Existing segmentation agents primarily focus on mask generation and provide limited support for combining task-specific refinement with downstream operations. We present SlicerAgentKit, an open-source toolkit that enables large language model (LLM) agents to perform 3D segmentation, refinement, and downstream tasks within a unified workflow. We develop four complementary tools for generating initial segmentations from free-text requests, removing disconnected artifacts, trimming unwanted regions, and recovering missing anatomy. The framework connects external LLM agents to 3D Slicer through an extensible interface, allowing users to combine these tools with existing imaging functions in reusable workflows. On Pediatric-CT-SEG, island removal followed by filling increased mean Dice from 76.18 to 78.59. Under simulated user input, refinement improved the mean Dice across all five evaluation datasets, with the largest relative gain of 15.43% on AortaSeg24. The framework was evaluated through four workflows involving cardiac modeling, lung tumor assessment, catheter navigation simulation, and liver resection planning. Distinct LLM agent frameworks executed the workflow, with all 80 runs satisfying predefined task-specific criteria. The four agentic tools supported task-specific segmentation and refinement across datasets, and different agent frameworks successfully completed representative biomedical imaging tasks. SlicerAgentKit bridges the gap between automated segmentation and downstream biomedical imaging applications, enabling LLM agents to orchestrate segmentation, refinement, and task-specific operations within a unified imaging environment. The source code is available at https://github.com/BM2Lab/SlicerAgentKit.",
+  "zh_abstract": "生物医学成像任务，从解剖建模到手术规划，通常需要针对其特定目标量身定制的准确3D分割。现有分割智能体主要关注掩膜生成，对将任务特定细化与下游操作相结合的支持有限。我们提出 SlicerAgentKit，一个开源工具包，使大型语言模型（LLM）智能体能够在统一工作流中执行3D分割、细化和下游任务。我们开发了四个互补工具，用于根据自由文本请求生成初始分割、去除不连通伪影、修剪不需要的区域以及恢复缺失的解剖结构。该框架通过可扩展接口将外部 LLM 智能体连接到 3D Slicer，使用户能够将这些工具与现有成像功能组合成可复用工作流。在 Pediatric-CT-SEG 上，去除孤岛后填充使平均 Dice 从 76.18 提高到 78.59。在模拟用户输入下，细化提高了所有五个评估数据集的平均 Dice，其中在 AortaSeg24 上的最大相对增益为 15.43%。该框架通过四个工作流进行评估，涉及心脏建模、肺肿瘤评估、导管导航模拟和肝切除规划。不同的 LLM 智能体框架执行了该工作流，全部 80 次运行均满足预定义的任务特定标准。这四个智能体工具支持跨数据集的任务特定分割和细化，不同的智能体框架成功完成了代表性的生物医学成像任务。SlicerAgentKit 弥合了自动分割与下游生物医学成像应用之间的差距，使 LLM 智能体能够在统一成像环境中编排分割、细化和任务特定操作。源代码可在 https://github.com/BM2Lab/SlicerAgentKit 获取。",
+  "day": "2026-12-30"
+ },
+ {
+  "title": "Artificial intelligence in gynecologic cancer pathology.",
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43249106/",
+  "date": "2026-12-16T00:00:00+00:00",
+  "badge": "DOI 10.1016/j.gore.2026.102280",
+  "source": "PubMed · Gynecologic oncology reports",
+  "source_group": "PubMed",
+  "home": "",
+  "evidence_hint": "同行评审",
+  "thin_src": false,
+  "thin": false,
+  "pop": null,
+  "id": "6772692d9d82",
+  "zh_title": "妇科肿瘤病理中的人工智能（综述）",
+  "summary": "综述了深度学习与CNN在子宫内膜癌、宫颈癌和卵巢癌数字全切片病理中的应用进展。",
+  "key_points": [
+   "涵盖子宫内膜、宫颈、卵巢肿瘤病理",
+   "涉及增生与癌检测分类、细胞学筛查",
+   "从常规病理切片预测卵巢肿瘤分子亚型"
+  ],
+  "section": "影像与病理",
+  "type": "论文",
+  "tags": [
+   "病理",
+   "医学影像"
+  ],
+  "evidence": "同行评审",
+  "score": 4,
+  "reason": "叙述型迷你综述，无新数据与外部验证，属常规综述档",
+  "processing": "model-enriched",
+  "abstract": "[Gynecologic oncology reports] Gynecologic pathology is being transformed by digital pathology and artificial intelligence (AI) by enhancing diagnostic accuracy and reproducibility. Gynecologic cancers-including endometrial, cervical, and ovarian malignancies-present significant diagnostic challenges due to intra-observer variability, complex morphological features, and evolving molecular classifications. Our mini-review examines the impact of AI, including examples of deep learning and convolutional neural networks (CNNs), in the evaluation of digital whole-slide images (WSIs) within gynecologic pathology. Recent advancements demonstrate that AI algorithms can successfully assist in the detection and classification of endometrial hyperplasia and carcinomas; improve the accuracy of cervical cytologic screening, and predict molecular subtypes of ovarian tumors directly from routine hematoxylin and eosin (H&E) stained slides. Some models can examine the role of microbiomes in carcinogenesis, spatial modeling and examine stromal tumor interaction, and lymphoid response. AI serves as a powerful assistive tool for practicing pathologists. Future research must focus on prospective clinical validation and the integration of multimodal data-combining histopathology with genomics and clinical history-to deliver robust, explainable AI solutions that ultimately improve patient experience and outcomes.",
+  "zh_abstract": "【Gynecologic oncology reports】妇科病理学正因数字病理学和人工智能（AI）而经历变革，诊断准确性和可重复性得到提升。妇科癌症——包括子宫内膜、宫颈和卵巢恶性肿瘤——由于观察者内变异、复杂形态特征以及不断演变的分子分类而带来显著诊断挑战。本小型综述考察了 AI（包括深度学习和卷积神经网络（CNN）的实例）在妇科病理学数字全切片图像（WSI）评估中的影响。近期进展表明，AI 算法能够成功辅助检测和分类子宫内膜增生和癌；提高宫颈细胞学筛查的准确性，并直接从常规苏木精-伊红（H&E）染色切片预测卵巢肿瘤的分子亚型。一些模型能够考察微生物组在癌变中的作用、空间建模，并考察基质-肿瘤相互作用以及淋巴反应。AI 是执业病理学家的强大辅助工具。未来研究必须聚焦于前瞻性临床验证以及多模态数据的整合——将组织病理学与基因组学和临床病史相结合——以提供稳健、可解释的 AI 解决方案，最终改善患者体验和结局。",
+  "day": "2026-12-30"
+ },
+ {
+  "title": "STAT+: As health AI exploded in 2026, here’s how researchers met the moment with evidence",
+  "link": "https://www.statnews.com/2026/12/29/most-important-health-ai-medicine-research-2026/?utm_campaign=rss",
+  "date": "2026-12-29T09:30:00+00:00",
+  "source": "STAT News",
+  "source_group": "STAT News",
+  "home": "",
+  "evidence_hint": "",
+  "thin_src": false,
+  "thin": false,
+  "badge": "",
+  "pop": null,
+  "id": "9b94e9a1e625",
+  "_abs_err": "page: no abstract in meta (179397 bytes; title: Health AI exploded in 2026. Here's research that met the mom; text: Health AI exploded in 2026. Here's research that met the moment with evidence | STAT Skip to Main Co)",
+  "keep": true,
+  "zh_title": "STAT盘点2026年健康AI研究与证据",
+  "summary": "STAT邀请健康领域专家提名2026年临床AI领域最重要已发表研究，并说明提名理由。",
+  "key_points": [
+   "专家提名2026年临床AI最重要论文",
+   "报道附各论文的提名理由",
+   "属年度研究盘点类报道"
+  ],
+  "section": "落地与监管",
+  "type": "观点",
+  "tags": [
+   "临床落地"
+  ],
+  "evidence": "新闻",
+  "score": 3,
+  "reason": "新闻盘点与观点，信息为二次汇总，属增量档",
+  "processing": "model-enriched",
+  "day": "2026-12-30"
+ },
+ {
+  "title": "再战商业化：医保“不加价”硬约束下，医学影像AI能否改写旧剧本？",
+  "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5xbTE0OU00b1lwdkNpdm0tanZ0Ml9KSkNfMzBTRjdmVVpCR2dfVXBLRkZ3LVF5eVRlNDNUbzdJNDBzSnZLZzBVaXl6SVU?oc=5",
+  "date": "2026-12-29T08:30:00+00:00",
+  "source": "凤凰网科技",
+  "source_group": "Google News · NMPA AI",
+  "home": "https://tech.ifeng.com",
+  "evidence_hint": "",
+  "thin_src": true,
+  "thin": true,
+  "badge": "",
+  "pop": null,
+  "id": "4ed8ce9cbd74",
+  "keep": true,
+  "zh_title": "医保按项目付费模式下影像AI的商业化",
+  "summary": "仅有标题的报道讨论在医保按项目付费模式下，医学影像AI商业化面临约束。",
+  "key_points": [],
+  "section": "产业动态",
+  "type": "观点",
+  "tags": [
+   "医疗器械",
+   "临床落地"
+  ],
+  "evidence": "新闻",
+  "score": 4,
+  "reason": "行业分析、关系影像AI支付与商业化动态；未提供数据",
+  "processing": "model-enriched",
+  "day": "2026-12-30"
+ },
+ {
+  "title": "Clinical artificial intelligence research in Kazakhstan: a scoping review of applications, methods, and validation.",
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43247123/",
+  "date": "2026-12-11T00:00:00+00:00",
+  "badge": "DOI 10.3389/fdgth.2026.2006985",
+  "source": "PubMed · Frontiers in digital health",
+  "source_group": "PubMed",
+  "home": "",
+  "evidence_hint": "同行评审",
+  "thin_src": false,
+  "thin": false,
+  "pop": null,
+  "id": "a8fe0169391c",
+  "keep": true,
+  "zh_title": "哈萨克斯坦临床AI研究：应用、方法与验证范围综述",
+  "summary": "范围综述按PRISMA-ScR检索232条记录，纳入18项哈萨克斯坦AI/ML医疗研究（2019—2026），梳理领域、任务、验证与转化情况。",
+  "key_points": [
+   "232条记录中纳入18项研究",
+   "13项（72.2%）发表于2024—2026年",
+   "异质性过大无法做meta分析",
+   "梳理验证、可解释性与临床转化现状"
+  ],
+  "section": "落地与监管",
+  "type": "论文",
+  "tags": [
+   "临床落地",
+   "公平与安全"
+  ],
+  "evidence": "同行评审",
+  "score": 3,
+  "reason": "范围综述，纳入仅18项研究，结论为描述性映射，属增量档",
+  "processing": "model-enriched",
+  "abstract": "[Frontiers in digital health] Artificial intelligence (AI) and machine learning (ML) are increasingly applied in healthcare, but the scope, methods, and clinical maturity of AI research in Kazakhstan have not been systematically mapped. This scoping review characterized AI/ML applications in medicine and healthcare in Kazakhstan, focusing on medical domains, clinical tasks, methods, validation, explainability, and clinical translation. Following Joanna Briggs Institute guidance and PRISMA-ScR, we searched PubMed, Scopus, and Google Scholar for original studies applying identifiable AI/ML methods to Kazakhstan-based populations, data, or healthcare settings. Two reviewers independently selected studies. Data were synthesized descriptively in R 4.5.1; heterogeneity precluded meta-analysis. Of 232 records, 18 studies (2019-2026) were included; 13 (72.2%) were published in 2024-2026. Fifteen (83.3%) used exclusively Kazakhstan-based data. Infectious diseases were the most frequent domain (16.7%); the remaining studies spanned cardiology, hepatology, orthopedics, public health, endocrinology, laboratory medicine, mental health, obstetrics, oncology, ophthalmology, and rehabilitation. Traditional ML predominated (55.6%), followed by deep learning (27.8%), generative AI/large language models (11.1%), and federated learning (5.6%). The main applications were prediction/risk stratification (44.4%) and diagnosis/classification (33.3%). Formal quantitative validation, predominantly internal (train-test splitting or cross-validation), was reported in 16 studies (88.9%); only 2 (11.1%) reported external validation, 1 (5.6%) prospective clinical evaluation, and 2 (11.1%) real-world clinical implementation. Explainability approaches were used in 5 studies (27.8%). AI research in medicine and healthcare in Kazakhstan has grown in recent years and spans diverse specialties and methods, although the number of studies remains small. The evidence base remains predominantly development- and internal-validation-oriented. Future research should prioritize multicenter external validation, prospective evaluation in clinical workflows, explainable modeling, and rigorous implementation assessment to support safe and generalizable AI applications in Kazakhstan. https://osf.io/a2mz6/, Identifier a2mz6.",
+  "zh_abstract": "[Frontiers in digital health] 人工智能（AI）和机器学习（ML）在医疗保健中的应用日益增多，但哈萨克斯坦AI研究的范围、方法和临床成熟度尚未得到系统梳理。本范围综述描述了AI/ML在哈萨克斯坦医学和医疗保健中的应用，重点关注医学领域、临床任务、方法、验证、可解释性和临床转化。遵循Joanna Briggs Institute指南和PRISMA-ScR，我们检索了PubMed、Scopus和Google Scholar，纳入将可识别的AI/ML方法应用于哈萨克斯坦人群、数据或医疗保健环境的原始研究。两名评价者独立筛选研究。数据在R 4.5.1中进行描述性综合；异质性排除了荟萃分析。在232条记录中，纳入18项研究（2019—2026年）；其中13项（72.2%）发表于2024—2026年。15项（83.3%）仅使用哈萨克斯坦本地数据。传染病是最常见的领域（16.7%）；其余研究涉及心脏病学、肝病学、骨科学、公共卫生、内分泌学、检验医学、精神卫生、产科学、肿瘤学、眼科学和康复医学。传统ML占主导（55.6%），其次为深度学习（27.8%）、生成式AI/大语言模型（11.1%）和联邦学习（5.6%）。主要应用为预测/风险分层（44.4%）和诊断/分类（33.3%）。16项研究（88.9%）报告了正式的定量验证，主要为内部验证（训练-测试拆分或交叉验证）；仅2项（11.1%）报告外部验证，1项（5.6%）报告前瞻性临床评价，2项（11.1%）报告真实世界临床实施。5项研究（27.8%）使用了可解释性方法。近年来，哈萨克斯坦医学和医疗保健领域的AI研究有所增长，涵盖多种专科和方法，但研究数量仍然较少。证据基础仍以开发和内部验证为导向。未来研究应优先开展多中心外部验证、临床工作流程中的前瞻性评价、可解释建模和严格的实施评估，以支持哈萨克斯坦安全且可推广的AI应用。https://osf.io/a2mz6/，标识符 a2mz6。",
+  "day": "2026-12-30"
+ },
+ {
+  "title": "Federal AI Preemption Could Leave Health Systems Monitoring Models",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQ3F6QTJ6M2NoNEdIQnJHM2tnWEVZUk4zcGxyMElxRUIyWTJicjNHdzc2anFFUDRqR1BfUW9zVElPQTVNb1VSUklGUEdzYVRvajlrTElMbExOY0dtbUZRN1ZhaVlpbF9qODBKWmNUMmQ5QlVuSU5heW4zYlVqdU5zVEtLVkRuRS0wUkJKb05HMGphUmJXbHc?oc=5",
+  "date": "2026-12-29T22:54:41+00:00",
+  "source": "Bioengineer.org",
+  "source_group": "Google News · FDA AI",
+  "home": "https://bioengineer.org",
+  "evidence_hint": "",
+  "thin_src": true,
+  "thin": true,
+  "badge": "",
+  "pop": null,
+  "id": "966f2ca1ef66",
+  "keep": true,
+  "zh_title": "联邦AI优先权或使医疗系统需自行监测模型",
+  "summary": "仅有标题的报道称，若联邦规则优先适用，医疗系统可能需自行监测AI模型。",
+  "key_points": [],
+  "section": "落地与监管",
+  "type": "监管",
+  "tags": [
+   "监管政策",
+   "临床落地"
+  ],
+  "evidence": "新闻",
+  "score": 3,
+  "reason": "标题仅涉监管议题方向，无具体内容，属增量档",
+  "processing": "model-enriched",
+  "day": "2026-12-30"
+ },
+ {
+  "title": "视频丨“医生，你说的怎么和AI不一样” 详解人工智能问诊有何风险",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5mZ2lkYTl2RkkxRFYxMmNSV1k3YUw0SVQtMXpiSS1YTDRHNnF6aERMb3pGdklwRmtaTnBaZEpHbWNRTUVPX2VZNnRkUkY2Q0Y3Qi1fdzVKSzBJV0EyNlpCNC1Dei1rQjM0aDAtclkzNDVseGZkNkE?oc=5",
+  "date": "2026-12-29T05:52:00+00:00",
+  "source": "新浪新闻_手机新浪网",
+  "source_group": "Google News · 中文医疗AI",
+  "home": "https://news.sina.com.cn",
+  "evidence_hint": "",
+  "thin_src": true,
+  "thin": true,
+  "badge": "",
+  "pop": null,
+  "id": "928d29ae73fb",
+  "keep": true,
+  "zh_title": "详解AI问诊有何风险",
+  "summary": "仅有标题的新闻视频称，当医生说法与AI不一致时，需了解AI问诊可能带来的风险。",
+  "key_points": [],
+  "section": "落地与监管",
+  "type": "观点",
+  "tags": [
+   "临床落地",
+   "公平与安全"
+  ],
+  "evidence": "新闻",
+  "score": 3,
+  "reason": "标题仅提示AI问诊风险科普，信息量有限，属增量档",
+  "processing": "model-enriched",
+  "day": "2026-12-30"
+ },
+ {
   "title": "SegScale: Exploring Scaling Laws for Generalizable Medical Image Segmentation",
   "link": "https://huggingface.co/papers/2612.39464",
   "date": "2026-12-23T00:00:00.000Z",
@@ -395,7 +905,8 @@
   "day": "2026-12-28",
   "abstract_days": [
    "2026-12-28",
-   "2026-12-29"
+   "2026-12-29",
+   "2026-12-30"
   ],
   "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
  },
@@ -535,7 +1046,8 @@
   "day": "2026-12-28",
   "abstract_days": [
    "2026-12-28",
-   "2026-12-29"
+   "2026-12-29",
+   "2026-12-30"
   ],
   "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
  },
@@ -1016,7 +1528,8 @@
   "abstract_days": [
    "2026-12-27",
    "2026-12-28",
-   "2026-12-29"
+   "2026-12-29",
+   "2026-12-30"
   ],
   "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
  },
@@ -1093,7 +1606,8 @@
   "abstract_days": [
    "2026-12-27",
    "2026-12-28",
-   "2026-12-29"
+   "2026-12-29",
+   "2026-12-30"
   ],
   "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID",
   "also": [
@@ -1728,7 +2242,8 @@
    "2026-12-26",
    "2026-12-27",
    "2026-12-28",
-   "2026-12-29"
+   "2026-12-29",
+   "2026-12-30"
   ],
   "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID",
   "also": [
@@ -1775,7 +2290,8 @@
    "2026-12-26",
    "2026-12-27",
    "2026-12-28",
-   "2026-12-29"
+   "2026-12-29",
+   "2026-12-30"
   ],
   "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
  },
@@ -1816,7 +2332,8 @@
    "2026-12-26",
    "2026-12-27",
    "2026-12-28",
-   "2026-12-29"
+   "2026-12-29",
+   "2026-12-30"
   ],
   "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
  },
@@ -2422,33 +2939,27 @@
   "id": "b6cf4493a98d",
   "_abs_err": "springer: HTTP Error 503: Backend is unhealthy; page: HTTP Error 503: Backend is unhealthy",
   "keep": true,
-  "zh_title": "任务分解多步智能体 LLM 流程从 CT 报告重分类 LI-RADS",
-  "summary": "多中心研究：以任务分解的多步智能体 LLM 流程，从自由文本 CT 报告完成 LI-RADS 重分类。",
+  "zh_title": "多步智能体LLM流水线实现LI-RADS自由文本CT报告再分类：多中心研究",
+  "summary": "npj Digital Medicine发表多中心研究，提出五智能体LLM流水线LiR-MAgent，从自由文本增强CT报告重分类LI-RADS，内部与三个外部测试集共1236份报告验证。",
   "key_points": [
-   "任务分解的多步智能体 LLM 流程",
-   "输入为自由文本 CT 报告，输出 LI-RADS 重分类",
-   "多中心研究设计，同行评审发表于 npj Digital Medicine"
+   "五智能体流水线：观察登记、静脉癌栓、LR-M、HCC分类与最终判读",
+   "四中心2015–2024年1236份报告，内部618份、外部合计618份",
+   "内部集类别准确率GPT-5由0.793升至0.905，DeepSeek-V3.2亦对比"
   ],
   "section": "大模型与智能体",
   "type": "论文",
   "tags": [
-   "智能体",
    "医学大模型",
+   "智能体",
    "临床NLP"
   ],
   "evidence": "同行评审",
   "score": 7,
-  "reason": "多中心设计具外部验证性质，同行评审，属重要档；仅见摘要未报道临床结局",
+  "reason": "同行评审多中心研究含三组外部测试集，属重要档；为任务专用流程非基础模型",
   "processing": "model-enriched",
   "day": "2026-12-25",
-  "abstract_days": [
-   "2026-12-25",
-   "2026-12-26",
-   "2026-12-27",
-   "2026-12-28",
-   "2026-12-29"
-  ],
-  "abstract_err": "springer: HTTP Error 503: Backend is unhealthy; page: HTTP Error 503: Backend is unhealthy; europepmc: empty; openalex: HTTP Error 404: Not Found"
+  "abstract": "Reliable LI-RADS recategorization remains challenging because of complex rule dependencies and unstructured free-text reports. Conventional large language model (LLM) inference performs suboptimally on this sequential, hierarchical, rule-based reasoning task. We developed LiR-MAgent, a multistep agentic LLM pipeline comprising five prompt-defined agents for observation registry, tumor-in-vein assessment, LR-M classification, HCC-specific classification, and final interpretation. We evaluated LiR-MAgent using 1236 contrast-enhanced CT reports from four centers (2015–2024), comprising an internal test set (n = 618) and three external test sets (combined n = 618), with manual annotation as the reference standard. GPT-5 and DeepSeek-V3.2 were compared using conventional inference and LiR-MAgent. On the internal test set, category accuracy increased from 0.793 to 0.905 for GPT-5 and from 0.513 to 0.715 for DeepSeek-V3.2 (both P &lt; 0.001), with significant category-distribution shifts (P = 0.030 and P &lt; 0.001). Three-run reproducibility improved (κ = 0.893 vs 0.544 and 0.673 vs 0.437, respectively), while management concordance increased from 0.843 to 0.893 and from 0.653 to 0.832. In a crossover reader study, LiR-MAgent-first achieved 81.9% accuracy versus 75.5% for human-first and 68.7% for human-alone (P &lt; 0.001), reducing reading time by 38.1 seconds versus human-alone (P &lt; 0.001). LiR-MAgent improved LI-RADS recategorization from real-world free-text reports across centers, supporting clinically aligned task decomposition for rule-intensive radiologic decision-making.",
+  "zh_abstract": "可靠的 LI-RADS 重分类仍具挑战性，原因在于复杂的规则依赖关系和非结构化的自由文本报告。传统大语言模型（LLM）推理在这类序贯、分层、基于规则的推理任务上表现欠佳。我们开发了 LiR-MAgent，这是一种多步骤智能体 LLM 流程，由五个通过提示词定义的智能体组成，分别用于观察对象登记、静脉内癌栓评估、LR-M 分类、HCC 特异性分类和最终解释。我们使用来自四个中心（2015–2024 年）的 1236 份增强 CT 报告对 LiR-MAgent 进行了评估，包括一个内部测试集（n = 618）和三个外部测试集（合计 n = 618），并以人工标注作为参考标准。使用传统推理和 LiR-MAgent 对 GPT-5 与 DeepSeek-V3.2 进行了比较。在内部测试集上，GPT-5 的分类准确率从 0.793 提高至 0.905，DeepSeek-V3.2 从 0.513 提高至 0.715（均 P < 0.001），分类分布发生显著偏移（P = 0.030 和 P < 0.001）。三次运行的可重复性得到改善（κ 分别为 0.893 对 0.544 和 0.673 对 0.437），管理策略一致性分别从 0.843 提高至 0.893 和从 0.653 提高至 0.832。在一项交叉阅片者研究中，LiR-MAgent 先行组准确率为 81.9%，人类先行组为 75.5%，仅人类组为 68.7%（P < 0.001）；与仅人类组相比，阅片时间减少了 38.1 秒（P < 0.001）。LiR-MAgent 改善了跨中心真实世界自由文本报告的 LI-RADS 重分类，支持针对规则密集型放射学决策的临床对齐任务分解。"
  },
  {
   "title": "Unsupervised denoising of diffusion-weighted images with bias and variance corrected noise modeling",
@@ -2487,7 +2998,8 @@
    "2026-12-26",
    "2026-12-27",
    "2026-12-28",
-   "2026-12-29"
+   "2026-12-29",
+   "2026-12-30"
   ],
   "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
  },
@@ -2566,7 +3078,8 @@
    "2026-12-26",
    "2026-12-27",
    "2026-12-28",
-   "2026-12-29"
+   "2026-12-29",
+   "2026-12-30"
   ],
   "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
  },
@@ -3239,7 +3752,8 @@
    "2026-12-26",
    "2026-12-27",
    "2026-12-28",
-   "2026-12-29"
+   "2026-12-29",
+   "2026-12-30"
   ],
   "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
  },
@@ -10964,7 +11478,13 @@
   "processing": "model-enriched",
   "abstract": "Hugging Face model; tags: gguf, medical, clinical, reasoning, preview, experimental, qwen3.8, openmed, llama-cpp, text-generation, en, base_model:OpenMed/OpenMed-Medical-27B-Preview-03, base_model:quantized:OpenMed/OpenMed-Medical-27B-Preview-03, license:apache-2.0, endpoints_compatible",
   "zh_abstract": "Hugging Face 模型；标签：gguf、medical、clinical、reasoning、preview、experimental、qwen3.8、openmed、llama-cpp、text-generation、en，base_model:OpenMed/OpenMed-Medical-27B-Preview-03，base_model:quantized:OpenMed/OpenMed-Medical-27B-Preview-03，license:apache-2.0，endpoints_compatible",
-  "day": "2026-12-12"
+  "day": "2026-12-12",
+  "also": [
+   {
+    "source": "Hugging Face",
+    "link": "https://huggingface.co/OpenMed/OpenMed-Medical-27B-Preview-03-MLX-4bit"
+   }
+  ]
  },
  {
   "title": "An academic perspective on the hidden risks of hospital AI",
@@ -15888,430 +16408,5 @@
   "abstract": "AI voice agents are increasingly being incorporated into healthcare workflows. Now, Innovaccer has announced the integration of its Gravity Voice AI with SpaceXSI’s Grok Voice, with the aim of doing more than just fielding calls and scheduling appointments. The post Innovaccer Integrates Grok Voice Into AI Agents to Automate Patient Engagement Workflows appeared first on MedCity News .",
   "zh_abstract": "AI 语音代理正越来越多地被纳入医疗工作流程。如今，Innovaccer 宣布将其 Gravity Voice AI 与 SpaceXSI 的 Grok Voice 集成，目标不仅是接听电话和安排预约。题为《Innovaccer Integrates Grok Voice Into AI Agents to Automate Patient Engagement Workflows》的文章最初发表于 MedCity News。",
   "day": "2026-11-30"
- },
- {
-  "title": "Safety and accuracy diverge across deployment conditions in clinical large language models",
-  "link": "https://www.nature.com/articles/s41746-026-03455-y",
-  "date": "2026-11-27T00:00:00+00:00",
-  "source": "npj Digital Medicine",
-  "source_group": "npj Digital Medicine",
-  "home": "",
-  "evidence_hint": "同行评审",
-  "thin_src": false,
-  "thin": false,
-  "badge": "DOI 10.1038/s41746-026-03455-y",
-  "pop": null,
-  "id": "bfc088058543",
-  "keep": true,
-  "zh_title": "临床大模型的安全性与准确性在部署条件下背离",
-  "summary": "npj Digital Medicine 提出 SaFE-Scale 评测框架与 RadSaFE-200 放射选择题基准，评测 34 个本地大模型。",
-  "key_points": [
-   "RadSAFE-200 含 200 道文本放射选择题，由临床医生定义证据",
-   "标注分清洁证据与冲突证据两类，并给出选项级高风险错误标签",
-   "34 个本地模型跨 6 种部署条件评测，覆盖闭卷、RAG 与智能体检索"
-  ],
-  "section": "大模型与智能体",
-  "type": "论文",
-  "tags": [
-   "医学大模型",
-   "基准",
-   "公平与安全"
-  ],
-  "evidence": "同行评审",
-  "score": 7,
-  "reason": "同行评审，新建带临床标注的安全评测基准并横向评测34个模型，属重要档。",
-  "processing": "model-enriched",
-  "abstract": "Clinical large language models (LLMs) are commonly scaled by increasing model size, context length, retrieval complexity, or inference-time compute, on the assumption that higher accuracy implies safer behavior. In medicine, where a few confident or evidence-contradicting errors can outweigh average performance, this assumption may be incomplete. We introduce Safety-Focused Evaluation of Scaling (SaFE-Scale) and instantiate it on RadSaFE-200, a 200-question text-based radiology multiple-choice benchmark with clinician-defined clean evidence, conflict evidence, and option-level labels for high-risk error, unsafe answer, and evidence contradiction. Thirty-four local LLMs were evaluated across six deployment conditions spanning closed-book, evidence-grounded, standard and agentic retrieval-augmented generation (RAG), and max-context prompting. Clean clinician-written evidence, used as an upper-bound, produced the strongest joint gain, raising mean accuracy from 73.5% to 94.1% and reducing high-risk error from 12.0% to 2.6% and dangerous overconfidence from 8.0% to 1.6%. Standard and agentic RAG, max-context prompting, and inference-time compute improved selected metrics but did not reproduce this safety profile. Clinically consequential errors concentrated in a small subset of questions, and variance decomposition placed deployment condition above model family on every safety metric. Within this evaluation, clinical LLM safety did not track accuracy scaling but emerged as a deployment-level property.",
-  "zh_abstract": "临床大语言模型（LLMs）通常通过增大模型规模、上下文长度、检索复杂度或推理时计算量来扩展，其假设是更高的准确性意味着更安全的行为。在医学领域，少数自信或与证据相矛盾的错误可能比平均性能更重要，因此这一假设可能并不完整。我们提出以安全为中心的扩展评估（Safety-Focused Evaluation of Scaling，SaFE-Scale），并在 RadSaFE-200 上实例化；RadSaFE-200 是一个包含 200 道题的基于文本的放射学多项选择基准，具有临床医生定义的干净证据、冲突证据，以及针对高风险错误、不安全答案和证据矛盾的选项级标签。我们评估了 34 个本地 LLM，涵盖六种部署条件：闭卷、基于证据、标准与智能体式检索增强生成（RAG），以及最大上下文提示。作为上限使用的临床医生撰写的干净证据产生了最强的联合增益，将平均准确率从 73.5% 提高到 94.1%，并将高风险错误从 12.0% 降至 2.6%，将危险过度自信从 8.0% 降至 1.6%。标准与智能体式 RAG、最大上下文提示以及推理时计算改善了部分选定指标，但未能重现这种安全性特征。具有临床后果的错误集中在少部分问题上，方差分解显示，在每个安全性指标上，部署条件的重要性均高于模型家族。在本评估中，临床 LLM 的安全性并未随准确性扩展而同步变化，而是表现为一种部署层面的属性。",
-  "day": "2026-11-29"
- },
- {
-  "title": "Multimodal AI for bacterial vs viral upper respiratory tract infection multicentre development and internal validation",
-  "link": "https://www.nature.com/articles/s41746-026-03492-7",
-  "date": "2026-11-25T00:00:00+00:00",
-  "source": "npj Digital Medicine",
-  "source_group": "npj Digital Medicine",
-  "home": "",
-  "evidence_hint": "同行评审",
-  "thin_src": false,
-  "thin": false,
-  "badge": "DOI 10.1038/s41746-026-03492-7",
-  "pop": null,
-  "id": "45d8161e85b7",
-  "keep": true,
-  "zh_title": "多模态AI鉴别细菌性与病毒性上呼吸道感染",
-  "summary": "基于44家机构6666次就诊和12万张咽部图像开发多模态AI，内部验证AUC 0.917。",
-  "key_points": [
-   "融合咽部图像与临床元数据",
-   "内部验证AUC 0.917，优于单模态",
-   "模拟显示抗生素处方可减少23–56%"
-  ],
-  "section": "影像与病理",
-  "type": "论文",
-  "tags": [
-   "医学影像",
-   "多模态",
-   "临床决策支持"
-  ],
-  "evidence": "同行评审",
-  "score": 6,
-  "reason": "多中心大样本但仅内部验证，无外部验证或临床结局，属规范回顾性研究档。",
-  "processing": "model-enriched",
-  "abstract": "Distinguishing Group A streptococcus (GAS) pharyngitis from viral upper respiratory tract infections (URTIs) is critical for appropriate antibiotic use but remains difficult on symptoms alone. We developed and internally validated a multimodal artificial intelligence (AI) model fusing pharyngeal images (Swin Transformer) with clinical metadata via gradient boosting decision trees, using 6666 visits and 119,988 images from 44 facilities collected March 2023–August 2025. For discriminating GAS from non-GAS (influenza A/B, COVID-19), the fusion model achieved area under the curve (AUC) 0.917 (95% confidence interval 0.907–0.926), outperforming image-only (0.902), metadata-only (0.871) and proxy Centor/McIsaac scores. At a pre-specified high-specificity threshold (≥0.90) sensitivity was 0.761; simulations indicated antibiotic-prescription reductions of 23–56% across GAS prevalences of 5–20%. External validation and prospective evaluation are needed.",
-  "zh_abstract": "将 A 组链球菌（GAS）咽炎与病毒性上呼吸道感染（URTIs）区分开来对于合理使用抗生素至关重要，但仅凭症状仍然很难。我们开发并内部验证了一种多模态人工智能（AI）模型，通过梯度提升决策树将咽部图像（Swin Transformer）与临床元数据融合，使用 2023 年 3 月至 2025 年 8 月期间从 44 家机构收集的 6666 次就诊和 119,988 张图像。在区分 GAS 与非 GAS（甲/乙型流感、COVID-19）方面，融合模型达到曲线下面积（AUC）0.917（95% 置信区间 0.907–0.926），优于仅图像（0.902）、仅元数据（0.871）和替代性 Centor/McIsaac 评分。在预先设定的高特异度阈值（≥0.90）下，灵敏度为 0.761；模拟表明，在 GAS 患病率 5–20% 范围内，抗生素处方可减少 23–56%。仍需外部验证和前瞻性评估。",
-  "day": "2026-11-29"
- },
- {
-  "title": "Confocal microscopy segmentation via prototype-driven semi-supervised learning",
-  "link": "https://www.sciencedirect.com/science/article/pii/S1361841526004640?dgcid=rss_sd_all",
-  "date": "2026-11-29T03:52:20.390713+00:00",
-  "source": "Medical Image Analysis",
-  "source_group": "Medical Image Analysis",
-  "home": "",
-  "evidence_hint": "同行评审",
-  "thin_src": false,
-  "thin": false,
-  "badge": "",
-  "pop": null,
-  "id": "43f2fafc7602",
-  "_abs_err": "page: HTTP Error 403: Forbidden",
-  "keep": true,
-  "zh_title": "原型驱动半监督学习用于共聚焦显微镜分割",
-  "summary": "医学图像分析刊发共聚焦显微镜分割研究，提出原型驱动半监督学习方法。",
-  "key_points": [],
-  "section": "影像与病理",
-  "type": "论文",
-  "tags": [
-   "医学影像"
-  ],
-  "evidence": "同行评审",
-  "score": 4,
-  "reason": "仅有标题与期刊信息，方法细节和验证规模未知，属增量方法研究。",
-  "processing": "model-enriched",
-  "day": "2026-11-29",
-  "abstract_days": [
-   "2026-11-29",
-   "2026-11-30",
-   "2026-12-01",
-   "2026-12-03",
-   "2026-12-04",
-   "2026-12-05",
-   "2026-12-06"
-  ],
-  "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
- },
- {
-  "title": "Federated Learning-Based Privacy-Preserving Healthcare Prediction Using Multimodal Transformer Networks.",
-  "link": "https://pubmed.ncbi.nlm.nih.gov/43105081/",
-  "date": "2026-11-26T00:00:00+00:00",
-  "badge": "DOI 10.1002/snz2.70094",
-  "source": "PubMed · Journal of the Royal Society of New Zealand",
-  "source_group": "PubMed",
-  "home": "",
-  "evidence_hint": "同行评审",
-  "thin_src": false,
-  "thin": false,
-  "pop": null,
-  "id": "d962ca59c3f6",
-  "keep": true,
-  "zh_title": "联邦学习多模态Transformer用于隐私保护医疗预测",
-  "summary": "提出基于联邦学习与模态专属Transformer编码器的多模态框架，在保护隐私前提下整合电子病历、影像与生理信号做临床预测。",
-  "key_points": [
-   "联邦学习避免集中式训练的数据泄露风险",
-   "模态专属Transformer编码器提取三类数据上下文",
-   "针对跨机构敏感医疗数据合规问题设计"
-  ],
-  "section": "临床预测与决策",
-  "type": "论文",
-  "tags": [
-   "隐私与联邦学习",
-   "多模态",
-   "临床预测"
-  ],
-  "evidence": "同行评审",
-  "score": 5,
-  "reason": "方法新颖但摘要未给外部验证与样本量，属规范方法研究档",
-  "processing": "model-enriched",
-  "abstract": "[Journal of the Royal Society of New Zealand] The growing accessibility of multimodal healthcare data through electronic health records (EHRs), medical images, and physiological signals has opened up new possibilities for artificial intelligence (AI)-based clinical decision support systems. The use of centralized deep learning (DL) methods creates significant problems because they compromise patient privacy and data protection and fail to meet required compliance standards when sensitive medical information is exchanged between different healthcare facilities. The study introduces a federated multimodal transformer framework for privacy-preserving healthcare prediction using federated learning (FL) and modality-specific transformer encoders. The system uses modality-specific transformer encoders to obtain contextual information from three types of data sources, which include structured clinical/tabular data, chest X-ray images, and ECG signals. The modality-adaptive attention calibration (MAAC) system uses reliable data from different modalities to assess their current value. The hierarchical attention fusion (HAF) module creates a multimodal representation through its ability to handle both intramodal and intermodal relationships. The self-improved secant optimization algorithm enables fusion and classification layer optimization through its ability to create stable convergence patterns across different federated systems. The proposed framework achieves 99%-100% global accuracy, 96%-97% precision, 96% recall, 95%-96% F1-score, 97%-98% specificity, and an area under the curve (AUC) of 0.98, while also demonstrating faster convergence and reduced communication rounds during federated training. The results demonstrate that the proposed framework functions as an effective solution that scales up to handle privacy-preserving multimodal healthcare prediction needs within distributed clinical settings.",
-  "zh_abstract": "[Journal of the Royal Society of New Zealand] 通过电子健康记录（EHRs）、医学图像和生理信号获取多模态医疗数据的可及性日益提高，为基于人工智能（AI）的临床决策支持系统开辟了新的可能性。使用集中式深度学习（DL）方法会带来重大问题，因为其在不同医疗机构之间交换敏感医疗信息时会损害患者隐私和数据保护，并且无法满足所需的合规标准。本研究引入了一个联邦多模态 Transformer 框架，利用联邦学习（FL）和模态特定的 Transformer 编码器实现隐私保护型医疗预测。该系统使用模态特定的 Transformer 编码器从三类数据来源获取上下文信息，包括结构化临床/表格数据、胸部 X 射线图像和心电图（ECG）信号。模态自适应注意力校准（MAAC）系统利用来自不同模态的可靠数据来评估其当前价值。分层注意力融合（HAF）模块通过处理模态内和模态间关系的能力创建多模态表示。自改进割线优化算法通过在不同联邦系统中创建稳定收敛模式的能力，实现融合层和分类层的优化。所提出的框架达到 99%-100% 的全局准确率、96%-97% 的精确率、96% 的召回率、95%-96% 的 F1 分数、97%-98% 的特异度，以及 0.98 的曲线下面积（AUC），同时在联邦训练期间还表现出更快的收敛和更少的通信轮次。结果表明，所提出的框架是一种有效的解决方案，可扩展以满足分布式临床环境中隐私保护型多模态医疗预测需求。",
-  "day": "2026-11-29"
- },
- {
-  "title": "MASLD-Bench evaluating language models on liver omics and fibrosis endpoints",
-  "link": "https://www.biorxiv.org/content/10.64898/2026.11.20.768002v1?rss=1",
-  "date": "2026-11-28T00:00:00+00:00",
-  "source": "bioRxiv",
-  "source_group": "bioRxiv",
-  "home": "",
-  "evidence_hint": "预印本",
-  "thin_src": false,
-  "thin": false,
-  "badge": "DOI 10.64898/2026.11.20.768002",
-  "pop": null,
-  "id": "5caed2b9c51d",
-  "keep": true,
-  "zh_title": "MASLD-Bench评测语言模型在肝脏组学与纤维化终点表现",
-  "summary": "预印本构建19个肝脏组学任务、10万余条提示，评测17个语言模型预测纤维化相关终点，均未超过多数类基线。",
-  "key_points": [
-   "19个任务数据集、106,688条提示",
-   "163个二分类条目无模型超过基线0.656",
-   "三分类准确率0.276接近随机水平"
-  ],
-  "section": "大模型与智能体",
-  "type": "模型",
-  "tags": [
-   "基准",
-   "医学大模型"
-  ],
-  "evidence": "预印本",
-  "score": 6,
-  "reason": "规模较大的负结果基准，但为预印本且回顾性复用存档输出",
-  "processing": "model-enriched",
-  "abstract": "Language models may provide an interface to molecular measurements, but their ability to predict fibrosis remains uncertain. MASLD-Bench retrospectively evaluates archived model outputs from fixed liver-omics datasets. We examined 19 task datasets containing 106,688 prompts across liver transcriptomics, staged cohorts, progression, perturbation transfer and plasma cell-free RNA. Evaluated subsets comprised 15-414 items per model-task combination from 21-179 samples per family. Metrics included accuracy, mean absolute error (MAE), response-parsing coverage, 95% confidence intervals, paired differences and exact McNemar tests. The tissue analysis included 17 eligible models. On 163 common binary items, six matched majority accuracy (0.656); none exceeded it. Nemotrons five-class accuracy was 0.276 versus majority accuracy of 0.264 and uniform-choice chance of 0.200. Regression MAEs among parsed responses were 1.142 for Qwen3-1.7B v5 (162/162 parsed) and 1.517 for Llama 3.3 70B (150/162 parsed); corresponding MAEs on 150 jointly parsed items were 1.127 and 1.517. Rankings varied across formats and populations. In the second plasma cell-free RNA cohort, logistic regression achieved accuracy of 0.609 (95% CI, 0.536-0.676) with training-only per-gene preprocessing, versus majority accuracy of 0.531. With per-sample preprocessing, the interval included the majority rate. A five-gene panel selected in the reference cohort achieved external accuracy of 0.615 without established paired superiority over the majority classifier (McNemar p = 0.133). Baseline definition, training exposure, output validity and preprocessing affect interpretation. These retrospective findings establish neither clinical utility nor a general language-model advantage in fibrosis staging. Plain Language SummaryArtificial intelligence (AI) systems, including large language models, are increasingly being tested to see if they can read complex medical data and help predict disease. In this study, we evaluated several popular AI systems to see if they could predict liver scarring (fibrosis) in patients with MASLD, a common chronic liver disease. We presented the AI models with gene activity data from liver biopsies and blood samples and asked them to stage the disease. We found that none of the AI models outperformed a simple \"majority rule\" -- meaning no model was more accurate than simply predicting the most common outcome seen across all patients. While some models appeared to have very low e",
-  "zh_abstract": "语言模型可能为分子测量提供接口，但其预测纤维化的能力仍不确定。MASLD-Bench 回顾性评估来自固定肝脏组学数据集的归档模型输出。我们检查了 19 个任务数据集，这些数据集包含 106,688 条提示，涵盖肝脏转录组学、分期队列、疾病进展、扰动迁移和血浆无细胞 RNA。每个模型-任务组合的评估子集包含 15-414 个项目，来自每个数据族的 21-179 个样本。指标包括准确率、平均绝对误差（MAE）、响应解析覆盖率、95% 置信区间、配对差异和精确 McNemar 检验。组织分析包括 17 个符合条件的模型。在 163 个共同二分类项目上，六个模型达到多数类准确率（0.656）；没有模型超过该值。Nemotron 的五分类准确率为 0.276，而多数类准确率为 0.264，均匀选择随机概率为 0.200。在已解析响应中，Qwen3-1.7B v5 的回归 MAE 为 1.142（162/162 已解析），Llama 3.3 70B 为 1.517（150/162 已解析）；在 150 个联合解析项目上，相应的 MAE 分别为 1.127 和 1.517。排名随格式和人群而变化。在第二个血浆无细胞 RNA 队列中，采用仅训练集的逐基因预处理时，逻辑回归达到 0.609 的准确率（95% CI，0.536-0.676），而多数类准确率为 0.531。采用逐样本预处理时，该区间包含多数类率。在参考队列中选择的五基因面板达到 0.615 的外部准确率，但未确立其相对于多数类分类器的配对优效性（McNemar p = 0.133）。基线定义、训练暴露、输出有效性和预处理会影响解释。这些回顾性发现既不能确立临床效用，也不能确立语言模型在纤维化分期中的普遍优势。通俗语言摘要：人工智能（AI）系统，包括大语言模型，正越来越多地接受测试，以判断它们是否能阅读复杂医学数据并帮助预测疾病。在本研究中，我们评估了几种流行 AI 系统，以判断它们是否能预测 MASLD 患者——一种常见慢性肝病——的肝脏瘢痕（纤维化）。我们向 AI 模型提供来自肝活检和血液样本的基因活性数据，并要求它们对疾病进行分期。我们发现，没有任何 AI 模型优于简单的“多数规则”——即没有任何模型比仅预测所有患者中最常见结局更准确。尽管一些模型似乎具有非常低的 e",
-  "day": "2026-11-29"
- },
- {
-  "title": "DiabetIA: A Longitudinal Electronic Health Record Dataset for Diabetes Research from Mexico",
-  "link": "https://www.medrxiv.org/content/10.64898/2026.11.24.26368871v1?rss=1",
-  "date": "2026-11-26T00:00:00+00:00",
-  "source": "medRxiv",
-  "source_group": "medRxiv",
-  "home": "",
-  "evidence_hint": "预印本",
-  "thin_src": false,
-  "thin": false,
-  "badge": "DOI 10.64898/2026.11.24.26368871",
-  "pop": null,
-  "id": "a464aa93b9c1",
-  "keep": true,
-  "zh_title": "DiabetIA：墨西哥糖尿病纵向电子病历数据集",
-  "summary": "medRxiv 预印本公开 IMSS 基层医疗 136,674 名成人的纵向电子病历，用于 2 型糖尿病预测。",
-  "key_points": [
-   "覆盖六个家庭医学单位 2005–2020 年，逾 320 万次就诊",
-   "含 ICD-10 诊断、人体测量、生命体征、化验与处方",
-   "以次年 2 型糖尿病诊断作为预测目标"
-  ],
-  "section": "临床预测与决策",
-  "type": "论文",
-  "tags": [
-   "电子病历",
-   "数据集",
-   "临床预测"
-  ],
-  "evidence": "预印本",
-  "score": 6,
-  "reason": "大规模公开纵向 EHR 数据集，补充拉美基层数据空白，属值得一看档。",
-  "processing": "model-enriched",
-  "abstract": "Longitudinal electronic health records (EHRs) from primary care are scarce in low- and middle-income countries, and few have been made available to researchers in Latin America. We present DiabetIA, a longitudinal dataset derived from the primary care records of the Mexican Institute of Social Security (IMSS). The first release comprises 136,674 adults followed in six IMSS family medicine units in the state of Michoacan between 2005 and 2020, with more than 3.2 million visits summarized in 414,770 two-year windows with at least one visit. Each window includes demographics, ICD-10 diagnoses, anthropometry, vital signs, laboratory results and prescriptions, and type 2 diabetes diagnoses in the following year as prediction targets. At baseline, 24.4% of the patients had type 2 diabetes, 37.1% hypertension and 32.3% obesity. Technical validation assessed completeness, plausibility, consistency, temporal coverage and agreement with a state health survey. DiabetIA is freely available for download to support research on chronic disease trajectories and prediction in an underrepresented population.",
-  "zh_abstract": "来自初级保健的纵向电子健康记录（EHRs）在低收入和中等收入国家很稀缺，且拉丁美洲很少有数据可供研究人员使用。我们介绍 DiabetIA，这是一个源自墨西哥社会保障研究所（IMSS）初级保健记录的纵向数据集。首个发布版本包含 2005 年至 2020 年间在米却肯州六个 IMSS 家庭医疗单位随访的 136,674 名成人，超过 320 万次就诊被汇总为 414,770 个至少有一次就诊的两年窗口。每个窗口包括人口统计学信息、ICD-10 诊断、人体测量、生命体征、实验室结果和处方，并将下一年度的 2 型糖尿病诊断作为预测目标。基线时，24.4% 的患者患有 2 型糖尿病，37.1% 患有高血压，32.3% 患有肥胖。技术验证评估了完整性、合理性、一致性、时间覆盖范围以及与一项州健康调查的一致性。DiabetIA 可免费下载，以支持在代表性不足人群中开展慢性病轨迹和预测研究。",
-  "day": "2026-11-29"
- },
- {
-  "title": "DosePET: An Open-Source Dataset with 2100 Radiation Dose Maps for PET/CT",
-  "link": "https://arxiv.org/abs/2611.34008",
-  "date": "2026-11-25T08:55:37+00:00",
-  "source": "arXiv",
-  "source_group": "arXiv",
-  "home": "",
-  "evidence_hint": "预印本",
-  "thin_src": false,
-  "thin": false,
-  "badge": "arXiv 2611.34008",
-  "pop": null,
-  "id": "f8e9b4a90b08",
-  "keep": true,
-  "zh_title": "DosePET：2100例PET/CT辐射剂量图开源数据集",
-  "summary": "arXiv 预印本发布 2100 例蒙特卡洛模拟吸收剂量图开源数据集，来自五家机构七种扫描仪。",
-  "key_points": [
-   "由 1503 例 FDG 与 597 例 PSMA 显像检查构成",
-   "以 GATE 9.4 蒙特卡洛模拟生成体素级剂量图",
-   "CT 器官与组织掩膜由 TotalSegmentator 生成"
-  ],
-  "section": "影像与病理",
-  "type": "论文",
-  "tags": [
-   "数据集",
-   "医学影像",
-   "肿瘤"
-  ],
-  "evidence": "预印本",
-  "score": 6,
-  "reason": "开放的大规模剂量图数据集且跨机构，但为预印本，属值得一看档。",
-  "processing": "model-enriched",
-  "abstract": "Large collections of three-dimensional radiation dose maps linked to patient anatomy are needed to develop artificial intelligence (AI) models for personalized internal dosimetry in nuclear medicine, but access to such data remains limited. Here we present DosePET, an open-source dataset of 2,100 patient-specific absorbed-dose maps generated by Monte Carlo simulation of publicly available PET/CT examinations: 1,503 [18F]FDG examinations from ENHANCE.PET and 369 [18F]PSMA-1007 and 228 [68Ga]Ga-PSMA-11 examinations from PSMA-PET-CT-Lesions, acquired at five institutions with seven scanner models. For each examination, the CT was resampled to the native PET grid to build a voxelized patient phantom, the quantitative PET image defined the radionuclide source, and radiation transport was simulated with GATE version 9.4. Organ and tissue masks were generated from the CT with TotalSegmentator. Each study folder contains a NIfTI dose map integrated from scan time to infinity, 117 binary organ/tissue masks, a report of regional dosimetric quantities, including mean absorbed doses, dose conversion factors and scan-time dose rates, and simulation metadata. The total processing time was 1,542.4 hours. Python tools support selective downloading and conversion to scan-time dose-rate or dose-per-decay maps, and an agent skill guides pairing with the source PET/CT images. DosePET is publicly available at https://huggingface.co/datasets/eltzanis/DosePET.",
-  "zh_abstract": "开发用于核医学个体化内照射剂量学的人工智能（AI）模型，需要与患者解剖结构相关联的大规模三维辐射剂量图集合，但此类数据的获取仍然有限。我们在此提出 DosePET，这是一个开源数据集，包含 2,100 幅患者特异性吸收剂量图，这些图通过蒙特卡罗模拟公开可用的 PET/CT 检查生成：其中 1,503 例 [18F]FDG 检查来自 ENHANCE.PET，369 例 [18F]PSMA-1007 检查和 228 例 [68Ga]Ga-PSMA-11 检查来自 PSMA-PET-CT-Lesions；这些检查在五家机构使用七种扫描仪型号采集。对每项检查，将 CT 重采样至原生 PET 网格以构建体素化患者体模，定量 PET 图像定义放射性核素源，并使用 GATE 9.4 版模拟辐射输运。使用 TotalSegmentator 从 CT 生成器官和组织掩膜。每个研究文件夹包含：从扫描时间积分至无穷大的 NIfTI 剂量图、117 个二值器官/组织掩膜、一份区域剂量学量报告（包括平均吸收剂量、剂量转换因子和扫描时剂量率）以及模拟元数据。总处理时间为 1,542.4 小时。Python 工具支持选择性下载，并转换为扫描时剂量率图或每次衰变剂量图；一项智能体技能可指导与源 PET/CT 图像配对。DosePET 公开可用，网址为 https://huggingface.co/datasets/eltzanis/DosePET。",
-  "day": "2026-11-29"
- },
- {
-  "title": "RadOncGym: An Agent-Based Framework for Radiotherapy Dose-Mimicking Optimization",
-  "link": "https://arxiv.org/abs/2611.33821",
-  "date": "2026-11-25T05:50:03+00:00",
-  "source": "arXiv",
-  "source_group": "arXiv",
-  "home": "",
-  "evidence_hint": "预印本",
-  "thin_src": false,
-  "thin": false,
-  "badge": "arXiv 2611.33821",
-  "pop": null,
-  "id": "271dd9ffffc1",
-  "keep": true,
-  "zh_title": "RadOncGym：放疗剂量模拟优化的智能体框架",
-  "summary": "预印本提出LLM智能体框架，迭代调整12项计划目标权重以完成放疗剂量模拟优化，并在60例头颈患者数据上评估。",
-  "key_points": [
-   "智能体迭代调节12个计划目标权重",
-   "代理验证器降低迭代求解开销",
-   "基于OpenKBP 60例患者、600组病例评估"
-  ],
-  "section": "大模型与智能体",
-  "type": "模型",
-  "tags": [
-   "智能体",
-   "肿瘤"
-  ],
-  "evidence": "预印本",
-  "score": 6,
-  "reason": "方法有新意且有公开数据集对比，但为预印本、证据有限",
-  "processing": "model-enriched",
-  "abstract": "AI dose-prediction models generate patient-specific 3D dose distributions from patient anatomy, providing an important intermediate representation for automated radiotherapy planning. However, an AI-predicted dose must undergo downstream optimization to produce a physically constrained treatment plan, a process that requires balancing competing planning objectives. We present RadOncGym, an agent-based framework that enables an LLM agent to iteratively tune 12 planning-objective weights for dose-mimicking optimization. To reduce iterative evaluation cost, RadOncGym incorporates a surrogate verifier that provides rapid feedback while allowing the agent to decide when to request a full planning solve within a fixed solve budget. We evaluate RadOncGym on 60 OpenKBP head-and-neck patients, each paired with 10 predictions from OpenKBP-Opt dose-prediction sets, yielding 600 patient-prediction contexts per experimental configuration. Under RadOncGym's 16-turn setting with a three-solve budget, a GPT-5.6 Sol agent reduces mean clinical-criterion violation by 0.6131 Gy and improves DVH and dose scores by 0.5986 and 0.2204 Gy relative to leaving all 12 weights fixed at 1, outperforming all evaluated non-agent weight-tuning methods under the same solve budget. It remains competitive with the 16-solve variants of these methods while requiring 75.0-77.6% less normalized runtime. RadOncGym demonstrates the potential of LLM agents as optimization planners in downstream radiotherapy plan optimization and provides a public testbed for their systematic evaluation. Code and configurations are available at https://github.com/miaot-usc/RadOncGym.",
-  "zh_abstract": "AI 剂量预测模型根据患者解剖结构生成患者特异性三维剂量分布，为自动化放疗计划提供重要的中间表示。然而，AI 预测剂量必须经过下游优化，才能生成受物理约束的治疗计划，这一过程需要平衡相互竞争的计划目标。我们提出 RadOncGym，这是一个基于智能体的框架，使大语言模型（LLM）智能体能够迭代调整 12 个计划目标权重，以进行剂量模仿优化。为降低迭代评估成本，RadOncGym 集成了一个代理验证器，它提供快速反馈，同时允许智能体在固定求解预算内决定何时请求完整计划求解。我们在 60 名 OpenKBP 头颈患者上评估 RadOncGym，每名患者配对 10 个来自 OpenKBP-Opt 剂量预测集的预测，每个实验配置产生 600 个患者-预测上下文。在 RadOncGym 的 16 轮设置和三次求解预算下，GPT-5.6 Sol 智能体相对于将全部 12 个权重固定为 1，将平均临床标准违反降低 0.6131 Gy，并将 DVH 评分和剂量评分分别改善 0.5986 和 0.2204 Gy，在相同求解预算下优于所有评估的非智能体权重调优方法。它与这些方法的 16 次求解变体相比仍具竞争力，同时所需归一化运行时间减少 75.0-77.6%。RadOncGym 展示了大语言模型智能体作为下游放疗计划优化中优化规划器的潜力，并为其系统评估提供了公共测试平台。代码和配置可在 https://github.com/miaot-usc/RadOncGym 获取。",
-  "day": "2026-11-29"
- },
- {
-  "title": "Artificial Intelligence-based CTV Segmentation in Breast Radiotherapy: Exploration of Large-scale Deployable Models, Including Intra- and Inter-center Probability Maps",
-  "link": "https://clinicaltrials.gov/study/NCT07962162",
-  "date": "2026-11-27T00:00:00+00:00",
-  "badge": "NCT07962162",
-  "source": "ClinicalTrials.gov",
-  "source_group": "ClinicalTrials.gov",
-  "home": "",
-  "evidence_hint": "",
-  "thin_src": false,
-  "thin": false,
-  "pop": null,
-  "id": "5fcbe6315bcd",
-  "keep": true,
-  "zh_title": "AI乳腺癌放疗CTV分割大规模多中心观察研究",
-  "summary": "圣拉斐尔医院登记 1500 例观察性研究，评估 AI 自动勾画乳腺癌放疗靶区与医生的一致性。",
-  "key_points": [
-   "观察性研究，计划纳入 1500 例全乳放疗乳腺癌患者",
-   "评估 AI 勾画与医生批准靶区的一致性，含建模外医院数据",
-   "关注院内与院间勾画差异，并探索概率图建模方法"
-  ],
-  "section": "影像与病理",
-  "type": "论文",
-  "tags": [
-   "医学影像",
-   "肿瘤",
-   "临床落地"
-  ],
-  "evidence": "新闻",
-  "score": 5,
-  "reason": "多中心1500例观察性登记设计可观，但尚无结果，属值得一看档。",
-  "processing": "model-enriched",
-  "abstract": "[Newly registered clinical trial, no results yet; sponsor: IRCCS Ospedale San Raffaele; conditions: Breast Cancer; type: OBSERVATIONAL; enrollment: 1500; status: ACTIVE_NOT_RECRUITING] The goal of this observational study is to evaluate artificial intelligence (AI) models that automatically outline the target area for radiotherapy, called the clinical target volume (CTV), in adult women treated with whole-breast radiotherapy for breast cancer. Outlining this area by hand is time-consuming and can differ between doctors and between hospitals. The main questions it aims to answer are: 1. How closely do AI-generated outlines agree with outlines approved by doctors, including in patients from hospitals not used to build the models? 2. How much do outlines vary within and between hospitals, and can AI help quantify and reduce this variability? 3. Which methods work best to build probability maps, which show for each point of the image how likely it is to belong to the target area? Researchers will use planning CT images and target outlines already collected during routine care at eight Italian hospitals, in fully anonymized form. No new tests or treatments are performed and patients are not contacted. AI models will be developed and tested on these data and compared with the contours used for treatment and with a subset drawn independently by several expert radiation oncologists on the same images in one/more institutes. The results are intended to support quality assurance, professional training and standardization of breast radiotherapy within the Italian National Health Service, including the development of a web-based educational platform for breast radiotherapy contouring.",
-  "zh_abstract": "[新注册临床试验，尚无结果；申办者：IRCCS Ospedale San Raffaele；疾病：乳腺癌；类型：OBSERVATIONAL（观察性）；入组：1500；状态：ACTIVE_NOT_RECRUITING] 这项观察性研究的目标是评估人工智能（AI）模型，这些模型可自动勾画放疗靶区，即临床靶区（CTV），用于接受乳腺癌全乳放疗的成年女性。手工勾画该区域耗时，且医生之间和医院之间可能存在差异。其旨在回答的主要问题是：1. AI 生成的勾画与医生批准的勾画一致性如何，包括来自未参与模型构建的医院的病人？2. 医院内和医院间勾画变异有多大，AI 能否帮助量化和减少这种变异？3. 哪些方法最适合构建概率图，概率图显示图像中每个点属于靶区的可能性？研究人员将使用八家意大利医院常规诊疗中已收集的计划 CT 图像和靶区勾画，以完全匿名化形式进行。不进行新的检查或治疗，也不联系患者。AI 模型将在这些数据上开发和测试，并与治疗所用的轮廓以及由一家或多家机构的数名专家放射肿瘤学家在同一图像上独立勾画的子集进行比较。结果旨在支持意大利国家卫生服务体系内乳腺癌放疗的质量保证、专业培训和标准化，包括开发基于网络的乳腺癌放疗勾画教育平台。",
-  "day": "2026-11-29"
- },
- {
-  "title": "OncoVarAgent: An Autonomous Research Agent for Discovering Potential Therapeutic Strategies for Somatic Cancer Variants Lacking Established Guidance",
-  "link": "https://www.biorxiv.org/content/10.64898/2026.11.24.769026v1?rss=1",
-  "date": "2026-11-28T00:00:00+00:00",
-  "source": "bioRxiv",
-  "source_group": "bioRxiv",
-  "home": "",
-  "evidence_hint": "预印本",
-  "thin_src": false,
-  "thin": false,
-  "badge": "DOI 10.64898/2026.11.24.769026",
-  "pop": null,
-  "id": "48f3adf0c8bb",
-  "keep": true,
-  "zh_title": "OncoVarAgent：面向体细胞癌症变异的自主研究智能体",
-  "summary": "bioRxiv 预印本提出基于 GPT-5.4 的自主智能体，检索文献与临床试验库以支持体细胞变异解读。",
-  "key_points": [
-   "采用 ReAct 推理-行动框架动态查询 PubMed 与 ClinicalTrials.gov",
-   "目标为缺乏标准治疗指引的体细胞癌症变异",
-   "为预印本，尚未经同行评审"
-  ],
-  "section": "大模型与智能体",
-  "type": "模型",
-  "tags": [
-   "智能体",
-   "医学大模型",
-   "肿瘤"
-  ],
-  "evidence": "预印本",
-  "score": 5,
-  "reason": "预印本提出新智能体方法，但未见外部验证或临床结局，属值得一看档。",
-  "processing": "model-enriched",
-  "abstract": "BackgroundVariant interpretation remains a major challenge in precision oncology, particularly for somatic cancer variants that lack established standard-of-care therapeutic guidance. However, relevant evidence is often dispersed across biomedical literature and clinical trial databases, making manual identification and synthesis labor-intensive and difficult to scale. This study aims to develop an efficient LLM-based agent to automatically identify and synthesize evidence to support somatic cancer variant interpretation in precision oncology. MethodsWe developed OncoVarAgent, powered by GPT-5.4, an autonomous artificial intelligence agent designed to discover potential therapeutic strategies for somatic cancer variants without standard-of-care drugs. OncoVarAgent uses the ReAct reasoning-and-acting framework to dynamically query PubMed and ClinicalTrials.gov, analyze heterogeneous evidence, and generate structured reports. We evaluated OncoVarAgent using a benchmark cohort of 30 AMP Tier II-III somatic cancer variants across nine tumor types. Generated reports were independently reviewed by domain experts across predefined dimensions, including scientific accuracy, evidence relevance, therapeutic hypothesis plausibility, clinical utility, and completeness. ResultsAmong the 30 evaluated variants, OncoVarAgent identified candidate therapeutic evidence for 19 variants. Across these 19 variants, it reported a median of 9 drugs per variant, supported by a median of 7 publications and 4 clinical trials. The median runtime was 2.46 minutes and the median total cost was $0.72 per variant. Independent expert review showed generally favorable evaluations across five predefined dimensions, with mean scores ranging from 3.68 to 4.11 on a five-point scale and statistically significant positive inter-expert concordance across all dimensions. ConclusionsOncoVarAgent demonstrates the feasibility of using an autonomous AI agent for structured therapeutic evidence retrieval and synthesis to assist somatic variant interpretation in precision oncology.",
-  "zh_abstract": "【背景】变异解读仍然是精准肿瘤学中的一项重大挑战，尤其是对于缺乏既定标准治疗指导的体细胞癌症变异。然而，相关证据往往分散在生物医学文献和临床试验数据库中，使得人工识别和综合劳动密集且难以规模化。本研究旨在开发一种高效的基于 LLM 的智能体，以自动识别和综合证据，支持精准肿瘤学中的体细胞癌症变异解读。【方法】我们开发了 OncoVarAgent，由 GPT-5.4 驱动，是一种自主人工智能智能体，旨在为缺乏标准治疗药物的体细胞癌症变异发现潜在治疗策略。OncoVarAgent 使用 ReAct 推理与行动框架动态查询 PubMed 和 ClinicalTrials.gov，分析异质性证据并生成结构化报告。我们使用一个基准队列评估 OncoVarAgent，该队列包含 30 个 AMP Tier II-III 体细胞癌症变异，涵盖九种肿瘤类型。生成的报告由领域专家按照预定义维度独立评审，包括科学准确性、证据相关性、治疗假设合理性、临床实用性和完整性。【结果】在评估的 30 个变异中，OncoVarAgent 为 19 个变异识别出候选治疗证据。在这 19 个变异中，每个变异报告的药物中位数为 9 种，由中位数 7 篇出版物和 4 项临床试验支持。中位运行时间为 2.46 分钟，每个变异的中位总成本为 0.72 美元。独立专家评审显示，在五个预定义维度上总体评价良好，五分制量表上的平均分范围为 3.68 至 4.11，并且所有维度上专家间一致性均为统计学显著的正向一致。【结论】OncoVarAgent 证明了使用自主 AI 智能体进行结构化治疗证据检索与综合，以辅助精准肿瘤学中体细胞变异解读的可行性。",
-  "day": "2026-11-29"
- },
- {
-  "title": "How AI Advice Influences Physicians' Decisions to Start Blood Pressure Medication",
-  "link": "https://clinicaltrials.gov/study/NCT07953231",
-  "date": "2026-11-23T00:00:00+00:00",
-  "badge": "NCT07953231",
-  "source": "ClinicalTrials.gov",
-  "source_group": "ClinicalTrials.gov",
-  "home": "",
-  "evidence_hint": "",
-  "thin_src": false,
-  "thin": false,
-  "pop": null,
-  "id": "d4c1e5c324af",
-  "keep": true,
-  "zh_title": "AI建议如何影响医生启动降压药的决策",
-  "summary": "北京安贞医院注册一项观察性研究，拟纳入15–20名医生，考察大模型建议对其是否启动降压药决策的影响。",
-  "key_points": [
-   "观察性设计，拟入组15–20名执业医师",
-   "两轮病例判读，第二轮展示既往决策与模型建议",
-   "注册登记阶段，尚无结果数据"
-  ],
-  "section": "大模型与智能体",
-  "type": "论文",
-  "tags": [
-   "医学大模型",
-   "临床决策支持"
-  ],
-  "evidence": "新闻",
-  "score": 4,
-  "reason": "仅临床试验注册、样本极小且无结果，属增量信息",
-  "processing": "model-enriched",
-  "abstract": "[Newly registered clinical trial, no results yet; sponsor: Beijing Anzhen Hospital; conditions: Hypertension; type: OBSERVATIONAL; enrollment: 20; status: ACTIVE_NOT_RECRUITING] This study examines how physicians use advice from a large language model when deciding whether to start blood pressure medication. The study team plans to enroll 15 to 20 licensed physicians who care for adults with hypertension in China, including at least five from each of three hospital levels. Each physician will complete two rounds of online case review in one session lasting about one hour. In the first round, physicians will independently decide whether to start blood pressure medication for 30 cases. They can consult a guideline summary and a cardiovascular risk calculator. In the second round, they will review the same cases in a different order. The platform will show their earlier decision and a previously generated AI recommendation for each case. The main analysis will focus on cases with blood pressure below 130/80 mm Hg and at least one high-risk feature. Among the cases judged correctly in the first round, the study will compare how often decisions change to incorrect medication initiation in cases with incorrect versus correct AI advice. The cases use publicly available, de-identified data from the U.S. National Health and Nutrition Examination Survey. The decisions are recorded for research and have no role in patient care.",
-  "zh_abstract": "[新注册临床试验，尚无结果；申办方：北京安贞医院；疾病：高血压；类型：OBSERVATIONAL（观察性）；入组人数：20；状态：ACTIVE_NOT_RECRUITING] 本研究考察医生在决定是否启动降压药物治疗时如何使用大语言模型的建议。研究团队计划入组 15 至 20 名在中国诊疗高血压成人的执业医师，包括来自三个医院级别中每个级别至少五名。每名医师将在一次持续约一小时的会话中完成两轮在线病例审阅。在第一轮中，医师将针对 30 个病例独立决定是否启动降压药物治疗。他们可以查阅指南摘要和心血管风险计算器。在第二轮中，他们将以不同顺序审阅相同病例。平台将显示他们先前的决定以及针对每个病例先前生成的 AI 建议。主要分析将聚焦于血压低于 130/80 mm Hg 且至少具有一项高风险特征的病例。在第一轮中被正确判断的病例中，研究将比较在 AI 建议不正确与正确的病例中，决策转变为错误地启动药物治疗的频率。这些病例使用来自美国国家健康与营养调查（NHANES）的公开去标识化数据。这些决策仅为研究记录，不参与患者诊疗。",
-  "day": "2026-11-29"
- },
- {
-  "title": "医疗大模型，频现超千万元订单！",
-  "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9WVlAtMXZ6a3A1QVhTWUhLTDRuUm90MjFfdFVENVZJUzF1X3RRVVRPN3dGbkpXU1ZZSE9Yb0V6TVd1MUlDUkp3?oc=5",
-  "date": "2026-11-29T00:00:00+00:00",
-  "source": "动脉网",
-  "source_group": "Google News · 中文医疗AI",
-  "home": "https://www.vbdata.cn",
-  "evidence_hint": "",
-  "thin_src": true,
-  "thin": true,
-  "badge": "",
-  "pop": null,
-  "id": "3769b56ec990",
-  "keep": true,
-  "zh_title": "医疗大模型频现超千万元订单",
-  "summary": "动脉网报道医疗大模型频现超千万元订单，反映采购与商业化动态。",
-  "key_points": [],
-  "section": "产业动态",
-  "type": "新闻",
-  "tags": [
-   "医学大模型",
-   "临床落地"
-  ],
-  "evidence": "新闻",
-  "score": 4,
-  "reason": "仅标题披露订单规模，无具体客户与验证信息，属一般行业动态。",
-  "processing": "model-enriched",
-  "day": "2026-11-29"
  }
 ]
