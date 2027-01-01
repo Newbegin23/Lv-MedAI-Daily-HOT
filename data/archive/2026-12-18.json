@@ -789,6 +789,12 @@
 "score": 3,
 "reason": "仅标题的行业报告，无具体数据或方法，属增量档",
 "processing": "model-enriched",
-"day": "2026-12-18"
+"day": "2026-12-18",
+"also": [
+{
+"source": "搜狐网",
+"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQemNGbTNPOUZBWTF1ZmEzTE5hQy01Z0FaYzVKX1YtS0ZZWnlVa05fOEJZYUFJU25rWDZ1ZUcteV9wVEZlTmFLT19mcXdNODNNVEt3U2tOeGNhLXZZV21sY0djQ0ZhU0hzYVFraTNkLVVWcGVMandqUEozbjU4S0l3dGdJMUhPUzZMQ3J3aA?oc=5"
+}
+]
 }
 ]
