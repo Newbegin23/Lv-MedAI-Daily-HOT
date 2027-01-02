@@ -755,7 +755,13 @@
 "score": 4,
 "reason": "仅标题、宣传式数字，无方法细节与对照，title_only封顶6，属增量偏低。",
 "processing": "model-enriched",
-"day": "2026-12-17"
+"day": "2026-12-17",
+"also": [
+{
+"source": "yeeyi",
+"link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aMVFGWkRaOWp2S1lxdTZaQm9Bb241ZUVkRVJWMnJqNWJ3ODZWQkp2THNVRWZOdkNsa3dMcVdISGpzdmEzcjAwMGR6YkdUMl9VZHpLRzF3?oc=5"
+}
+]
 },
 {
 "title": "Abridge brings traditional dictation, clinical AI together in new desktop tool",
